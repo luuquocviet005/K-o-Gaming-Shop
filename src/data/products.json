@@ -6,7 +6,7 @@
       "short": "Chuột",
       "icon": "chuot",
       "blurb": "Chuột gaming hàng cũ và hàng mới — mô tả đúng tình trạng, không tô hồng.",
-      "soLuong": 24
+      "soLuong": 23
     },
     {
       "slug": "ban-phim",
@@ -391,25 +391,6 @@
         "/products/finalmouse-tarik/03.webp?v=ad1fdbd6",
         "/products/finalmouse-tarik/04.webp?v=b696eef5",
         "/products/finalmouse-tarik/05.webp?v=6d2eaa5e"
-      ],
-      "mau": "#7c3aed"
-    },
-    {
-      "id": "logitech-g-pro-wireless",
-      "slug": "logitech-g-pro-wireless",
-      "ten": "G pro wireless",
-      "hang": "Logitech",
-      "danhMuc": "chuot",
-      "gia": 800000,
-      "tinhTrang": "Cũ · đủ hộp",
-      "nhomTinhTrang": "cu",
-      "diaDiem": "Đà Nẵng",
-      "soLuong": 1,
-      "anh": "/products/logitech-g-pro-wireless/01.webp?v=df51f078",
-      "anhs": [
-        "/products/logitech-g-pro-wireless/01.webp?v=df51f078",
-        "/products/logitech-g-pro-wireless/02.webp?v=15947a7b",
-        "/products/logitech-g-pro-wireless/03.webp?v=e9c669c8"
       ],
       "mau": "#7c3aed"
     },
