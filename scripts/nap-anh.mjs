@@ -39,7 +39,7 @@ import { execFile as execFileCb } from "node:child_process";
 import { promisify } from "node:util";
 import sharp from "sharp";
 import { unzipSync } from "fflate";
-import { timSanPham } from "./lib/khop-ten.mjs";
+import { ghepThuMucMau, timSanPham } from "./lib/khop-ten.mjs";
 import { boDau, slugify } from "./lib/normalize.mjs";
 import { THU_MUC_DA_BAN } from "./lib/da-ban.mjs";
 
@@ -402,18 +402,7 @@ async function coWebp(thuMuc) {
   return false;
 }
 
-/** Thư mục màu "Xanh hồ" khớp phân loại nào của món (so theo slug, chấp nhận lệch chữ) */
-function timPhanLoai(tenThuMuc, sp) {
-  const k = slugify(tenThuMuc);
-  if (!k) return null;
-  return (
-    sp.phanLoai.find((v) => v.id === k) ??
-    sp.phanLoai.find((v) => k.includes(v.id) || v.id.includes(k)) ??
-    null
-  );
-}
-
-/** Thư mục màu không khớp phân loại nào trong Sheet — báo để chủ shop đổi tên */
+/** Thư mục màu không ghép được với phân loại nào: không lên web, chỉ báo */
 const loaiLac = [];
 
 const khop = [];
@@ -617,9 +606,9 @@ for (const vao of duongDanVao) {
      */
     // Thư mục màu -> phân loại trong Sheet. Màu nào không khớp thì báo, bỏ qua.
     const loaiKhop = [];
-    for (const l of loais ?? []) {
-      const v = p.phanLoai ? timPhanLoai(l.ten, p) : null;
-      if (v) loaiKhop.push({ ...l, id: v.id });
+    const idLoai = ghepThuMucMau((loais ?? []).map((l) => l.ten), p.phanLoai ?? []);
+    for (const [i, l] of (loais ?? []).entries()) {
+      if (idLoai[i]) loaiKhop.push({ ...l, id: idLoai[i] });
       else loaiLac.push({ ten, thuMuc: l.ten, sanPham: p });
     }
 
@@ -817,11 +806,12 @@ if (loiAnh.length) {
 
 if (loaiLac.length) {
   ghi("");
-  ghi(`⚠ ${loaiLac.length} thư mục màu KHÔNG khớp phân loại nào trong Sheet — CẦN BẠN SỬA:`);
+  ghi(`⚠ ${loaiLac.length} thư mục màu KHÔNG dùng lên web — CẦN BẠN XEM:`);
   for (const k of loaiLac) {
     ghi(`    "${k.ten}/${k.thuMuc}"  →  ${k.sanPham.hang} ${k.sanPham.ten} chỉ có: ${k.sanPham.phanLoai.map((v) => v.ten).join(", ")}`);
   }
-  ghi("  → Đổi tên thư mục màu cho trùng với ô Phân loại trong Sheet.");
+  ghi(`  → Con đã bán: kéo thư mục vào "${THU_MUC_DA_BAN}", ĐỪNG đổi tên cho trùng con đang bán.`);
+  ghi("  → Con còn bán: đặt tên thư mục đúng bằng tên phân loại trong app kho.");
 }
 
 if (khongKhop.length) {
