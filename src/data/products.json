@@ -206,7 +206,6 @@
       "nhomTinhTrang": "cu",
       "diaDiem": "Đà Nẵng",
       "soLuong": 3,
-      "anh": "/products/atk-x1-ultimate-v2/do/01.webp?v=f116b274",
       "mau": "#4338ca",
       "phanLoai": [
         {
@@ -219,9 +218,7 @@
           "anh": "/products/atk-x1-ultimate-v2/do/01.webp?v=f116b274",
           "anhs": [
             "/products/atk-x1-ultimate-v2/do/01.webp?v=f116b274",
-            "/products/atk-x1-ultimate-v2/do/02.webp?v=4fed0462",
-            "/products/atk-x1-ultimate-v2/01.webp?v=af5d3834",
-            "/products/atk-x1-ultimate-v2/02.webp?v=3d7fbc3d"
+            "/products/atk-x1-ultimate-v2/do/02.webp?v=4fed0462"
           ]
         },
         {
@@ -231,14 +228,10 @@
           "tinhTrang": "Mới, nguyên seal",
           "nhomTinhTrang": "moi",
           "soLuong": 1,
-          "anh": "/products/atk-x1-ultimate-v2/do-newseal/01.webp?v=2dc0c41b",
-          "anhs": [
-            "/products/atk-x1-ultimate-v2/do-newseal/01.webp?v=2dc0c41b",
-            "/products/atk-x1-ultimate-v2/01.webp?v=af5d3834",
-            "/products/atk-x1-ultimate-v2/02.webp?v=3d7fbc3d"
-          ]
+          "anh": "/products/atk-x1-ultimate-v2/do-newseal/01.webp?v=2dc0c41b"
         }
-      ]
+      ],
+      "anh": "/products/atk-x1-ultimate-v2/do/01.webp?v=f116b274"
     },
     {
       "id": "atk-a9-mini-ultimate-2",
