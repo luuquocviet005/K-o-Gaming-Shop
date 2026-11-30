@@ -1,4 +1,4 @@
-import { boDau } from "./normalize.mjs";
+import { boDau, slugify } from "./normalize.mjs";
 
 /**
  * Khớp tên thư mục ảnh với sản phẩm trong bảng hàng.
@@ -138,4 +138,29 @@ export function timSanPham(tenThuMuc, danhSach) {
   }
 
   return { sanPham: tot.sanPham, diem: tot.diem, thua: soTuThua(tu, tot.sanPham), roRang: true, ungVien: [] };
+}
+
+/**
+ * Ghép các thư mục màu của MỘT món với phân loại. Trả về mảng id (null = không khớp),
+ * cùng thứ tự với `tenThuMucs`.
+ *
+ * Trùng đúng tên được nhận trước. Sau đó chỉ nhận tên viết tắt theo từ ("Xanh" cho
+ * "Xanh hồ") khi nó khớp duy nhất một phân loại chưa có thư mục nào. Tên thư mục DÀI
+ * hơn phân loại thì không nhận: "Vàng (lỗi led)" là con khác với "Vàng". Mỗi phân
+ * loại chỉ một thư mục, vì hai thư mục cùng ghi vào một chỗ sẽ đè mất ảnh của nhau.
+ */
+export function ghepThuMucMau(tenThuMucs, phanLoai) {
+  const khoa = tenThuMucs.map((t) => slugify(t));
+  const daNhan = new Set();
+  const nhan = (id) => {
+    if (!id || daNhan.has(id)) return null;
+    daNhan.add(id);
+    return id;
+  };
+  const ketQua = khoa.map((k) => nhan(phanLoai.find((v) => v.id === k)?.id));
+  return ketQua.map((id, i) => {
+    if (id || !khoa[i]) return id;
+    const gan = phanLoai.filter((v) => v.id.startsWith(`${khoa[i]}-`));
+    return gan.length === 1 ? nhan(gan[0].id) : null;
+  });
 }

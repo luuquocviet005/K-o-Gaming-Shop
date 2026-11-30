@@ -60,6 +60,10 @@ phút, NGAY TRONG thư mục dự án chính:
 - Món ĐÃ BÁN khớp chắc hơn thì nhận là món đã bán, không cho thư mục ảnh của
   món đã bán giành ảnh của món đang bán tên na ná.
 - File ảnh đặt theo tên phân loại ("Đen.jpg", "Hồng 2.jpg") thì vào đúng màu.
+- Thư mục màu (`ghepThuMucMau`): trùng đúng tên trước, rồi mới tới tên viết tắt theo
+  từ ("Xanh" cho "Xanh hồ") khi khớp duy nhất một phân loại chưa có thư mục. Thư mục tên
+  dài hơn phân loại ("Vàng (lỗi led)" và "Vàng") là con khác: không lên web, chỉ báo.
+  Đừng nới lại thành "chứa chữ": ảnh con lỗi sẽ đè ảnh con đẹp khi phân loại con lỗi bị gỡ.
 
 ## Dọn ảnh gốc món đã bán
 `nap-anh.mjs` CHUYỂN (không xoá) sang `Ảnh gear/_Đã bán/<đường dẫn cũ>` khi đủ
