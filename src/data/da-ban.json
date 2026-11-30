@@ -13,6 +13,30 @@
       "banLuc": "2026-11-30"
     },
     {
+      "slug": "nexus-nexus61s",
+      "ten": "Nexus61s",
+      "hang": "Nexus",
+      "danhMuc": "ban-phim",
+      "gia": 2500000,
+      "tinhTrang": "",
+      "nhomTinhTrang": "khac",
+      "anh": "/products/nexus-nexus61s/01.webp?v=7a5c5249",
+      "mau": "#15803d",
+      "banLuc": "2026-11-30"
+    },
+    {
+      "slug": "atk-x83",
+      "ten": "X83",
+      "hang": "ATK",
+      "danhMuc": "pad-chuot",
+      "gia": 350000,
+      "tinhTrang": "Mới",
+      "nhomTinhTrang": "moi",
+      "anh": "/products/atk-x83/01.webp?v=81e0c26a",
+      "mau": "#4338ca",
+      "banLuc": "2026-11-30"
+    },
+    {
       "slug": "endgame-gear-op1w-4k-v2",
       "ten": "OP1w 4k V2",
       "hang": "Endgame Gear",
