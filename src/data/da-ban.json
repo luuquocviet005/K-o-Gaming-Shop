@@ -1,6 +1,18 @@
 {
   "daBan": [
     {
+      "slug": "razer-viper-v3-pro-trang",
+      "ten": "Viper V3 Pro Trắng",
+      "hang": "Razer",
+      "danhMuc": "chuot",
+      "gia": 1500000,
+      "tinhTrang": "Cũ · không hộp",
+      "nhomTinhTrang": "cu",
+      "anh": "/products/razer-viper-v3-pro-trang/01.webp?v=90cfaebc",
+      "mau": "#4338ca",
+      "banLuc": "2026-11-30"
+    },
+    {
       "slug": "endgame-gear-op1w-4k-v2",
       "ten": "OP1w 4k V2",
       "hang": "Endgame Gear",
