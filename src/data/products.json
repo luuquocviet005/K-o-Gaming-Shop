@@ -14,7 +14,7 @@
       "short": "Bàn phím",
       "icon": "ban-phim",
       "blurb": "Bàn phím cơ, bàn phím HE, kit và case rời.",
-      "soLuong": 19
+      "soLuong": 18
     },
     {
       "slug": "tai-nghe",
@@ -931,42 +931,6 @@
       "anh": "/products/atk-edge63-ultimate/leviatan/01.webp?v=a86c14fb"
     },
     {
-      "id": "atk-rs6-ultra",
-      "slug": "atk-rs6-ultra",
-      "ten": "Rs6 Ultra",
-      "hang": "ATK",
-      "danhMuc": "ban-phim",
-      "gia": 1300000,
-      "tinhTrang": "Cũ · đủ hộp",
-      "nhomTinhTrang": "cu",
-      "diaDiem": "Đà Nẵng",
-      "soLuong": 1,
-      "mau": "#4338ca",
-      "phanLoai": [
-        {
-          "id": "trang",
-          "ten": "Trắng",
-          "gia": 1300000,
-          "tinhTrang": "Cũ · đủ hộp",
-          "nhomTinhTrang": "cu",
-          "soLuong": 1,
-          "anh": "/products/atk-rs6-ultra/trang/01.webp?v=2d89097b",
-          "anhs": [
-            "/products/atk-rs6-ultra/trang/01.webp?v=2d89097b",
-            "/products/atk-rs6-ultra/trang/02.webp?v=3d742624",
-            "/products/atk-rs6-ultra/trang/03.webp?v=5935fba4",
-            "/products/atk-rs6-ultra/trang/04.webp?v=513ac917",
-            "/products/atk-rs6-ultra/trang/05.webp?v=2f69ce81",
-            "/products/atk-rs6-ultra/trang/06.webp?v=f89d6b13",
-            "/products/atk-rs6-ultra/trang/07.webp?v=b2dd5a56",
-            "/products/atk-rs6-ultra/trang/08.webp?v=84b5d3e0",
-            "/products/atk-rs6-ultra/trang/09.webp?v=400e8ca6"
-          ]
-        }
-      ],
-      "anh": "/products/atk-rs6-ultra/trang/01.webp?v=2d89097b"
-    },
-    {
       "id": "attackshark-x68he",
       "slug": "attackshark-x68he",
       "ten": "X68HE",
@@ -1454,7 +1418,7 @@
       "tinhTrang": "Cũ · không hộp",
       "nhomTinhTrang": "cu",
       "diaDiem": "Đà Nẵng",
-      "soLuong": 22,
+      "soLuong": 21,
       "mau": "#4338ca",
       "phanLoai": [
         {
@@ -1476,7 +1440,7 @@
           "gia": 850000,
           "tinhTrang": "Cũ · không hộp",
           "nhomTinhTrang": "cu",
-          "soLuong": 12,
+          "soLuong": 11,
           "anh": "/products/razer-barracuda-x-2022/trang/01.webp?v=444fb8c4",
           "anhs": [
             "/products/razer-barracuda-x-2022/trang/01.webp?v=444fb8c4",
