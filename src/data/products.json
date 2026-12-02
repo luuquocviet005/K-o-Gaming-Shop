@@ -1273,7 +1273,7 @@
       "ten": "Earbuds 2",
       "hang": "HyperX",
       "danhMuc": "tai-nghe",
-      "gia": 550000,
+      "gia": 500000,
       "tinhTrang": "Mới, nguyên seal",
       "nhomTinhTrang": "moi",
       "diaDiem": "Đà Nẵng",
@@ -1283,7 +1283,7 @@
         {
           "id": "den",
           "ten": "Đen",
-          "gia": 550000,
+          "gia": 500000,
           "tinhTrang": "Mới, nguyên seal",
           "nhomTinhTrang": "moi",
           "soLuong": 22,
@@ -1292,7 +1292,7 @@
         {
           "id": "do",
           "ten": "Đỏ",
-          "gia": 550000,
+          "gia": 500000,
           "tinhTrang": "Mới, nguyên seal",
           "nhomTinhTrang": "moi",
           "soLuong": 22,
@@ -1327,7 +1327,7 @@
       "ten": "Earbuds 3",
       "hang": "HyperX",
       "danhMuc": "tai-nghe",
-      "gia": 750000,
+      "gia": 700000,
       "tinhTrang": "Mới, nguyên seal",
       "nhomTinhTrang": "moi",
       "diaDiem": "Đà Nẵng",
@@ -1337,7 +1337,7 @@
         {
           "id": "do",
           "ten": "Đỏ",
-          "gia": 750000,
+          "gia": 700000,
           "tinhTrang": "Mới, nguyên seal",
           "nhomTinhTrang": "moi",
           "soLuong": 18,
@@ -1346,7 +1346,7 @@
         {
           "id": "den",
           "ten": "Đen",
-          "gia": 750000,
+          "gia": 700000,
           "tinhTrang": "Mới, nguyên seal",
           "nhomTinhTrang": "moi",
           "soLuong": 18,
