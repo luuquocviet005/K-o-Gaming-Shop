@@ -6,7 +6,7 @@
       "short": "Chuột",
       "icon": "chuot",
       "blurb": "Chuột gaming hàng cũ và hàng mới — mô tả đúng tình trạng, không tô hồng.",
-      "soLuong": 22
+      "soLuong": 23
     },
     {
       "slug": "ban-phim",
@@ -640,6 +640,33 @@
       "anh": "/products/atk-a9-ultra-max/den/01.webp?v=8599f51c"
     },
     {
+      "id": "wl-mouse-beast-x-pro",
+      "slug": "wl-mouse-beast-x-pro",
+      "ten": "Beast x Pro",
+      "hang": "WL Mouse",
+      "danhMuc": "chuot",
+      "gia": 2000000,
+      "tinhTrang": "Cũ · đủ hộp",
+      "nhomTinhTrang": "cu",
+      "diaDiem": "Đà Nẵng",
+      "soLuong": 1,
+      "note": "Bảo hành PCX : 5/2027",
+      "anh": "/products/wl-mouse-beast-x-pro/01.webp?v=640a4262",
+      "mau": "#334155",
+      "phanLoai": [
+        {
+          "id": "den",
+          "ten": "Đen",
+          "gia": 2000000,
+          "tinhTrang": "Cũ · đủ hộp",
+          "nhomTinhTrang": "cu",
+          "soLuong": 1,
+          "note": "Bảo hành PCX : 5/2027",
+          "anh": "/products/wl-mouse-beast-x-pro/01.webp?v=640a4262"
+        }
+      ]
+    },
+    {
       "id": "akko-air-01",
       "slug": "akko-air-01",
       "ten": "Air 01",
@@ -1017,8 +1044,8 @@
       "hang": "Nexus",
       "danhMuc": "ban-phim",
       "gia": 2500000,
-      "tinhTrang": "",
-      "nhomTinhTrang": "khac",
+      "tinhTrang": "Cũ · không hộp",
+      "nhomTinhTrang": "cu",
       "diaDiem": "Đà Nẵng",
       "soLuong": 1,
       "moTa": "Case : Holy60 nhựa trong\nSwitch : GT taishan\nStab : Dodo\nPlate : Nhôm",
