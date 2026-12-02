@@ -104,12 +104,7 @@
           "gia": 950000,
           "tinhTrang": "Cũ · đủ hộp",
           "nhomTinhTrang": "cu",
-          "soLuong": 3,
-          "anh": "/products/atk-f1-ultimate-v2/hong/01.webp?v=0688707a",
-          "anhs": [
-            "/products/atk-f1-ultimate-v2/hong/01.webp?v=0688707a",
-            "/products/atk-f1-ultimate-v2/hong/02.webp?v=0c0399c8"
-          ]
+          "soLuong": 3
         },
         {
           "id": "den",
@@ -140,7 +135,7 @@
         }
       ],
       "giaToiDa": 1150000,
-      "anh": "/products/atk-f1-ultimate-v2/hong/01.webp?v=0688707a"
+      "anh": "/products/atk-f1-ultimate-v2/den/01.webp?v=21c541ab"
     },
     {
       "id": "atk-a9-ultimate",
@@ -457,8 +452,7 @@
             "/products/logitech-superlight-2/hong-nobox/03.webp?v=78804542",
             "/products/logitech-superlight-2/hong-nobox/04.webp?v=66c8b993",
             "/products/logitech-superlight-2/hong-nobox/05.webp?v=1856dec5",
-            "/products/logitech-superlight-2/01.webp?v=f43d9dd3",
-            "/products/logitech-superlight-2/02.webp?v=8743d89e"
+            "/products/logitech-superlight-2/01.webp?v=f43d9dd3"
           ]
         }
       ]
@@ -524,17 +518,9 @@
           "gia": 1500000,
           "tinhTrang": "Cũ · đủ hộp",
           "nhomTinhTrang": "cu",
-          "soLuong": 1,
-          "anh": "/products/wl-mouse-beast-g/feirenzai-jw-blue-max/01.webp?v=c0418f1c",
-          "anhs": [
-            "/products/wl-mouse-beast-g/feirenzai-jw-blue-max/01.webp?v=c0418f1c",
-            "/products/wl-mouse-beast-g/feirenzai-jw-blue-max/02.webp?v=0023398a",
-            "/products/wl-mouse-beast-g/feirenzai-jw-blue-max/03.webp?v=8ee8598e",
-            "/products/wl-mouse-beast-g/feirenzai-jw-blue-max/04.webp?v=d976a4e0"
-          ]
+          "soLuong": 1
         }
-      ],
-      "anh": "/products/wl-mouse-beast-g/feirenzai-jw-blue-max/01.webp?v=c0418f1c"
+      ]
     },
     {
       "id": "atk-ghost-ultimate",
@@ -556,22 +542,14 @@
           "tinhTrang": "Cũ · đủ hộp",
           "nhomTinhTrang": "cu",
           "soLuong": 3,
-          "anh": "/products/atk-ghost-ultimate/den/01.webp?v=813e9686",
+          "anh": "/products/atk-ghost-ultimate/den/01.webp?v=146b7329",
           "anhs": [
-            "/products/atk-ghost-ultimate/den/01.webp?v=813e9686",
-            "/products/atk-ghost-ultimate/den/02.webp?v=42ab4f58",
-            "/products/atk-ghost-ultimate/den/03.webp?v=b7626161",
-            "/products/atk-ghost-ultimate/den/04.webp?v=de3cc277",
-            "/products/atk-ghost-ultimate/den/05.webp?v=d9586e7b",
-            "/products/atk-ghost-ultimate/den/06.webp?v=10b52e2f",
-            "/products/atk-ghost-ultimate/den/07.webp?v=f03ef62b",
-            "/products/atk-ghost-ultimate/den/08.webp?v=1c6a45ab",
-            "/products/atk-ghost-ultimate/den/09.webp?v=cdc7ce42",
-            "/products/atk-ghost-ultimate/den/10.webp?v=44390466"
+            "/products/atk-ghost-ultimate/den/01.webp?v=146b7329",
+            "/products/atk-ghost-ultimate/den/04.webp?v=b594c51e"
           ]
         }
       ],
-      "anh": "/products/atk-ghost-ultimate/den/01.webp?v=813e9686"
+      "anh": "/products/atk-ghost-ultimate/den/01.webp?v=146b7329"
     },
     {
       "id": "atk-x1-ultimate-v1-nobox",
@@ -592,15 +570,7 @@
           "gia": 600000,
           "tinhTrang": "Cũ · không hộp",
           "nhomTinhTrang": "cu",
-          "soLuong": 1,
-          "anh": "/products/atk-x1-ultimate-v1-nobox/trang/01.webp?v=7e396ff5",
-          "anhs": [
-            "/products/atk-x1-ultimate-v1-nobox/trang/01.webp?v=7e396ff5",
-            "/products/atk-x1-ultimate-v1-nobox/trang/02.webp?v=b835a640",
-            "/products/atk-x1-ultimate-v1-nobox/trang/03.webp?v=88fb8557",
-            "/products/atk-x1-ultimate-v1-nobox/trang/04.webp?v=7517b6d6",
-            "/products/atk-x1-ultimate-v1-nobox/trang/05.webp?v=cf4b727c"
-          ]
+          "soLuong": 1
         },
         {
           "id": "do",
@@ -608,17 +578,9 @@
           "gia": 600000,
           "tinhTrang": "Cũ · không hộp",
           "nhomTinhTrang": "cu",
-          "soLuong": 1,
-          "anh": "/products/atk-x1-ultimate-v1-nobox/do/01.webp?v=3dfc92e5",
-          "anhs": [
-            "/products/atk-x1-ultimate-v1-nobox/do/01.webp?v=3dfc92e5",
-            "/products/atk-x1-ultimate-v1-nobox/do/02.webp?v=c0d3fdc0",
-            "/products/atk-x1-ultimate-v1-nobox/do/03.webp?v=6cd3ae24",
-            "/products/atk-x1-ultimate-v1-nobox/do/04.webp?v=24290990"
-          ]
+          "soLuong": 1
         }
-      ],
-      "anh": "/products/atk-x1-ultimate-v1-nobox/trang/01.webp?v=7e396ff5"
+      ]
     },
     {
       "id": "atk-x1-air-cam",
@@ -631,13 +593,6 @@
       "nhomTinhTrang": "cu",
       "diaDiem": "Đà Nẵng",
       "soLuong": 2,
-      "anh": "/products/atk-x1-air-cam/01.webp?v=5b19c862",
-      "anhs": [
-        "/products/atk-x1-air-cam/01.webp?v=5b19c862",
-        "/products/atk-x1-air-cam/02.webp?v=f552a321",
-        "/products/atk-x1-air-cam/03.webp?v=842affbc",
-        "/products/atk-x1-air-cam/04.webp?v=4c206615"
-      ],
       "mau": "#4338ca"
     },
     {
@@ -659,13 +614,7 @@
           "gia": 1050000,
           "tinhTrang": "Cũ · đủ hộp",
           "nhomTinhTrang": "cu",
-          "soLuong": 1,
-          "anh": "/products/atk-zero-trang-tim/trang/01.webp?v=7fdde635",
-          "anhs": [
-            "/products/atk-zero-trang-tim/trang/01.webp?v=7fdde635",
-            "/products/atk-zero-trang-tim/trang/02.webp?v=32641c62",
-            "/products/atk-zero-trang-tim/trang/03.webp?v=f42e1cb5"
-          ]
+          "soLuong": 1
         },
         {
           "id": "tim",
@@ -673,16 +622,9 @@
           "gia": 1050000,
           "tinhTrang": "Cũ · đủ hộp",
           "nhomTinhTrang": "cu",
-          "soLuong": 1,
-          "anh": "/products/atk-zero-trang-tim/tim/01.webp?v=74ad4071",
-          "anhs": [
-            "/products/atk-zero-trang-tim/tim/01.webp?v=74ad4071",
-            "/products/atk-zero-trang-tim/tim/02.webp?v=4077595c",
-            "/products/atk-zero-trang-tim/tim/03.webp?v=7f4ab492"
-          ]
+          "soLuong": 1
         }
-      ],
-      "anh": "/products/atk-zero-trang-tim/trang/01.webp?v=7fdde635"
+      ]
     },
     {
       "id": "atk-a9-ultra-max",
@@ -858,12 +800,10 @@
           "tinhTrang": "Cũ · đủ hộp",
           "nhomTinhTrang": "cu",
           "soLuong": 1,
-          "anh": "/products/atk-rs6-air/xanh/01.webp?v=5c079d11",
+          "anh": "/products/atk-rs6-air/xanh/01.webp?v=427a1ab1",
           "anhs": [
-            "/products/atk-rs6-air/xanh/01.webp?v=5c079d11",
-            "/products/atk-rs6-air/xanh/02.webp?v=9cb49291",
-            "/products/atk-rs6-air/xanh/03.webp?v=299a2652",
-            "/products/atk-rs6-air/xanh/04.webp?v=3ecfc29d"
+            "/products/atk-rs6-air/xanh/01.webp?v=427a1ab1",
+            "/products/atk-rs6-air/xanh/02.webp?v=5846c6ab"
           ]
         }
       ],
@@ -1164,7 +1104,7 @@
       "nhomTinhTrang": "cu",
       "diaDiem": "Đà Nẵng",
       "soLuong": 1,
-      "anh": "/products/fgg-mad68-r/01.webp?v=12637b14",
+      "anh": "/products/fgg-mad68-r/01.webp?v=b2782333",
       "mau": "#0f172a",
       "phanLoai": [
         {
@@ -1174,11 +1114,7 @@
           "tinhTrang": "Cũ · đủ hộp",
           "nhomTinhTrang": "cu",
           "soLuong": 1,
-          "anh": "/products/fgg-mad68-r/01.webp?v=12637b14",
-          "anhs": [
-            "/products/fgg-mad68-r/01.webp?v=12637b14",
-            "/products/fgg-mad68-r/02.webp?v=89a781ca"
-          ]
+          "anh": "/products/fgg-mad68-r/01.webp?v=b2782333"
         }
       ]
     },
@@ -1194,7 +1130,7 @@
       "diaDiem": "Đà Nẵng",
       "soLuong": 1,
       "note": "Bảo hành : 22/5/2028",
-      "anh": "/products/corsair-k70-rgb-pro/01.webp?v=97850b78",
+      "anh": "/products/corsair-k70-rgb-pro/01.webp?v=84fcadbe",
       "mau": "#dc2626",
       "phanLoai": [
         {
@@ -1205,11 +1141,11 @@
           "nhomTinhTrang": "cu",
           "soLuong": 1,
           "note": "Bảo hành : 22/5/2028",
-          "anh": "/products/corsair-k70-rgb-pro/01.webp?v=97850b78",
+          "anh": "/products/corsair-k70-rgb-pro/01.webp?v=84fcadbe",
           "anhs": [
-            "/products/corsair-k70-rgb-pro/01.webp?v=97850b78",
-            "/products/corsair-k70-rgb-pro/02.webp?v=daab7767",
-            "/products/corsair-k70-rgb-pro/03.webp?v=e393bd6e"
+            "/products/corsair-k70-rgb-pro/01.webp?v=84fcadbe",
+            "/products/corsair-k70-rgb-pro/02.webp?v=9c056680",
+            "/products/corsair-k70-rgb-pro/03.webp?v=63205508"
           ]
         }
       ]
@@ -1461,7 +1397,6 @@
       "nhomTinhTrang": "cu",
       "diaDiem": "Đà Nẵng",
       "soLuong": 1,
-      "anh": "/products/sony-pulse-3d-wireless/01.webp?v=07815853",
       "mau": "#b45309",
       "phanLoai": [
         {
@@ -1470,15 +1405,7 @@
           "gia": 1200000,
           "tinhTrang": "Cũ · đủ hộp",
           "nhomTinhTrang": "cu",
-          "soLuong": 1,
-          "anh": "/products/sony-pulse-3d-wireless/01.webp?v=07815853",
-          "anhs": [
-            "/products/sony-pulse-3d-wireless/01.webp?v=07815853",
-            "/products/sony-pulse-3d-wireless/02.webp?v=21d8a0f7",
-            "/products/sony-pulse-3d-wireless/03.webp?v=4355ba4c",
-            "/products/sony-pulse-3d-wireless/04.webp?v=ebe1f658",
-            "/products/sony-pulse-3d-wireless/05.webp?v=2a0af49d"
-          ]
+          "soLuong": 1
         }
       ]
     },
@@ -1493,14 +1420,7 @@
       "nhomTinhTrang": "cu",
       "diaDiem": "Đà Nẵng",
       "soLuong": 1,
-      "anh": "/products/logitech-g733/01.webp?v=e48031eb",
-      "anhs": [
-        "/products/logitech-g733/01.webp?v=e48031eb",
-        "/products/logitech-g733/02.webp?v=31afe346",
-        "/products/logitech-g733/03.webp?v=ee8fddee",
-        "/products/logitech-g733/04.webp?v=63861087",
-        "/products/logitech-g733/05.webp?v=7959642e"
-      ],
+      "anh": "/products/logitech-g733/01.webp?v=786ae3d2",
       "mau": "#7c3aed"
     },
     {
