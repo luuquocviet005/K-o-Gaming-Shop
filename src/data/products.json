@@ -14,7 +14,7 @@
       "short": "Bàn phím",
       "icon": "ban-phim",
       "blurb": "Bàn phím cơ, bàn phím HE, kit và case rời.",
-      "soLuong": 18
+      "soLuong": 19
     },
     {
       "slug": "tai-nghe",
@@ -272,23 +272,10 @@
       "tinhTrang": "New + 2nd",
       "nhomTinhTrang": "khac",
       "diaDiem": "Đà Nẵng",
-      "soLuong": 2,
-      "anh": "/products/atk-phantom/den/01.webp?v=cc8fe01e",
+      "soLuong": 1,
+      "anh": "/products/atk-phantom/vang/01.webp?v=a837adcf",
       "mau": "#4338ca",
       "phanLoai": [
-        {
-          "id": "den",
-          "ten": "Đen",
-          "gia": 1900000,
-          "tinhTrang": "New + 2nd",
-          "nhomTinhTrang": "khac",
-          "soLuong": 1,
-          "anh": "/products/atk-phantom/den/01.webp?v=cc8fe01e",
-          "anhs": [
-            "/products/atk-phantom/den/01.webp?v=cc8fe01e",
-            "/products/atk-phantom/01.webp?v=b1cf7712"
-          ]
-        },
         {
           "id": "vang",
           "ten": "Vàng",
@@ -299,7 +286,8 @@
           "anh": "/products/atk-phantom/vang/01.webp?v=a837adcf",
           "anhs": [
             "/products/atk-phantom/vang/01.webp?v=a837adcf",
-            "/products/atk-phantom/01.webp?v=b1cf7712"
+            "/products/atk-phantom/01.webp?v=cc8fe01e",
+            "/products/atk-phantom/02.webp?v=b1cf7712"
           ]
         }
       ]
@@ -532,7 +520,7 @@
       "tinhTrang": "Cũ · đủ hộp",
       "nhomTinhTrang": "cu",
       "diaDiem": "Đà Nẵng",
-      "soLuong": 3,
+      "soLuong": 2,
       "mau": "#4338ca",
       "phanLoai": [
         {
@@ -541,7 +529,7 @@
           "gia": 1100000,
           "tinhTrang": "Cũ · đủ hộp",
           "nhomTinhTrang": "cu",
-          "soLuong": 3,
+          "soLuong": 2,
           "anh": "/products/atk-ghost-ultimate/den/01.webp?v=146b7329",
           "anhs": [
             "/products/atk-ghost-ultimate/den/01.webp?v=146b7329",
@@ -746,7 +734,7 @@
       "tinhTrang": "Cũ · đủ hộp",
       "nhomTinhTrang": "cu",
       "diaDiem": "Đà Nẵng",
-      "soLuong": 8,
+      "soLuong": 7,
       "mau": "#4338ca",
       "phanLoai": [
         {
@@ -791,19 +779,6 @@
             "/products/atk-rs6-air/hong/01.webp?v=5f442f63",
             "/products/atk-rs6-air/hong/02.webp?v=f40b8809",
             "/products/atk-rs6-air/hong/03.webp?v=0e4656e7"
-          ]
-        },
-        {
-          "id": "xanh",
-          "ten": "Xanh",
-          "gia": 1200000,
-          "tinhTrang": "Cũ · đủ hộp",
-          "nhomTinhTrang": "cu",
-          "soLuong": 1,
-          "anh": "/products/atk-rs6-air/xanh/01.webp?v=427a1ab1",
-          "anhs": [
-            "/products/atk-rs6-air/xanh/01.webp?v=427a1ab1",
-            "/products/atk-rs6-air/xanh/02.webp?v=5846c6ab"
           ]
         }
       ],
@@ -1034,6 +1009,21 @@
         "/products/logitech-g515-rapid-tkl/03.webp?v=5caa9475"
       ],
       "mau": "#7c3aed"
+    },
+    {
+      "id": "nexus-nexus61s",
+      "slug": "nexus-nexus61s",
+      "ten": "Nexus61s",
+      "hang": "Nexus",
+      "danhMuc": "ban-phim",
+      "gia": 2500000,
+      "tinhTrang": "",
+      "nhomTinhTrang": "khac",
+      "diaDiem": "Đà Nẵng",
+      "soLuong": 1,
+      "moTa": "Case : Holy60 nhựa trong\nSwitch : GT taishan\nStab : Dodo\nPlate : Nhôm",
+      "anh": "/products/nexus-nexus61s/01.webp?v=7a5c5249",
+      "mau": "#15803d"
     },
     {
       "id": "razer-blackwidow-v4-75-pro",
