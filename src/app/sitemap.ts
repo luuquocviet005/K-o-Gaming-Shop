@@ -1,11 +1,13 @@
 import type { MetadataRoute } from "next";
 import { categories, products, tatCaTrangHang } from "@/lib/products";
 import { site } from "@/lib/site";
+import { tatCaBaiViet } from "@/lib/bai-viet";
 
 export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const staticPages = ["", "/danh-muc", "/lien-he", "/chinh-sach"];
+  const dsBai = tatCaBaiViet();
+  const staticPages = ["", "/danh-muc", "/lien-he", "/chinh-sach", ...(dsBai.length ? ["/bai-viet"] : [])];
 
   return [
     ...staticPages.map((path) => ({
@@ -28,6 +30,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...products.map((p) => ({
       url: `${site.url}/san-pham/${p.slug}/`,
       changeFrequency: "weekly" as const,
+      priority: 0.6,
+    })),
+    ...dsBai.map((b) => ({
+      url: `${site.url}/bai-viet/${b.slug}/`,
+      lastModified: b.updated ?? b.date,
+      changeFrequency: "monthly" as const,
       priority: 0.6,
     })),
   ];

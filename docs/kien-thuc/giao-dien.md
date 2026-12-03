@@ -24,6 +24,7 @@
   khách lại thấy ảnh cũ sau khi thay ảnh.
 - Món đã bán vẫn có trang ("đã bán" + gợi ý món tương tự), link cũ không 404.
 - Trang 404 khai `metadata` ở `src/app/global-not-found.tsx`.
+- Bài viết `/bai-viet/`: xem bai-viet.md.
 
 ## Nút nổi
 - Di động: MỘT nút tròn 🍬, bấm bung Chat AI / Zalo / Messenger ("Hỏi về món

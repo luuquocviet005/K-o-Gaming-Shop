@@ -28,7 +28,10 @@ và `node scripts/kiem-tra-ghi-chu.mjs`.
   `docs/ban-giao/YYYY-MM-DD-<ai>-<viec>.md`. PR chỉ sửa `package.json` / lock
   được miễn (bot Hostinger vá bảo mật). `[bo-qua-ghi-chu]` bỏ qua cả hai.
 - Luật lint riêng ở `eslint/luat-shop.mjs`: cấm chú thích kể lịch sử, cấm viết
-  cứng thông tin liên hệ ngoài `site.ts`.
+  cứng thông tin liên hệ ngoài `site.ts`. Mẫu liên hệ `MAU_LIEN_HE` được export
+  để `kiem-tra-bai-viet.mjs` soi cả file bài viết `.md` (lint không đọc `.md`).
+- `check` còn chạy `kiem-tra-khop-ten.mjs` (bộ khớp tên ảnh) và
+  `kiem-tra-bai-viet.mjs` (link chết trong bài viết, xem bai-viet.md).
 - `package.json` ép `minimatch` lên ^11.0.1 (`overrides`) để hết cảnh báo lỗ hổng
   CVE-2026-118764 trên hPanel. Chỉ ESLint dùng gói này. Khi `eslint` và
   `eslint-config-next` tự dùng minimatch >= 11.0.1 thì bỏ `overrides` đi.

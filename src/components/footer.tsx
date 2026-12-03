@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { categories } from "@/lib/products";
 import { site } from "@/lib/site";
+import { tatCaBaiViet } from "@/lib/bai-viet";
 import { Logo } from "@/components/logo";
 import {
   ClockIcon,
@@ -95,6 +96,16 @@ export function Footer() {
                 </Link>
               </li>
             ))}
+            {tatCaBaiViet().length > 0 && (
+              <li>
+                <Link
+                  href="/bai-viet/"
+                  className="inline-flex min-h-9 items-center text-fg-muted transition-colors hover:text-primary-ink"
+                >
+                  Bài viết
+                </Link>
+              </li>
+            )}
             <li>
               <Link
                 href="/lien-he/"
