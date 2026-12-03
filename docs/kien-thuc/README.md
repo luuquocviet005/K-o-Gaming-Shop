@@ -10,6 +10,7 @@ gặp, việc gì còn dở. Không phải nhật ký — nhật ký nằm ở `
 | [bang-hang-sheet.md](bang-hang-sheet.md) | Google Sheet → `src/data/*.json` | `scripts/sync-sheet.mjs`, `sync.config.json`, `dong-bo-sheet.yml` |
 | [deploy-va-kiem-tra.md](deploy-va-kiem-tra.md) | Hostinger, CI, lint, bộ kiểm tra | `.github/workflows/`, `eslint/`, `next.config.ts`, các script kiểm tra |
 | [giao-dien.md](giao-dien.md) | Các trang web, nút nổi, thông tin shop | `src/app/`, `src/components/`, `src/lib/` |
+| [bai-viet.md](bai-viet.md) | Bài viết `/bai-viet/`: định dạng file, link nội bộ | `src/bai-viet/`, `src/lib/bai-viet.ts`, `src/app/bai-viet/` |
 | [moi-truong-ai.md](moi-truong-ai.md) | Claude trên cloud, Antigravity trên máy shop | `.claude/`, `.agents/` |
 | [chu-shop-da-chot.md](chu-shop-da-chot.md) | Quyết định của chủ shop — đừng đề xuất ngược lại | — |
 

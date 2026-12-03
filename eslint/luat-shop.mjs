@@ -51,7 +51,7 @@ const khongChuThichLichSu = {
  * src/lib/site.ts. Viết cứng ở component thì đổi số là sót chỗ, khách gọi
  * nhầm số cũ.
  */
-const MAU_LIEN_HE = [
+export const MAU_LIEN_HE = [
   /\b0\d{2,3}[ .]?\d{3}[ .]?\d{3}\b/, // số điện thoại
   /tel:[\d+]/,
   /zalo\.me\/\w/,
