@@ -1,6 +1,30 @@
 {
   "daBan": [
     {
+      "slug": "logitech-g703-lightspeed",
+      "ten": "G703 Lightspeed",
+      "hang": "Logitech",
+      "danhMuc": "chuot",
+      "gia": 650000,
+      "tinhTrang": "Cũ · không hộp",
+      "nhomTinhTrang": "cu",
+      "anh": "/products/logitech-g703-lightspeed/01.webp?v=9f38957b",
+      "mau": "#7c3aed",
+      "banLuc": "2026-12-04"
+    },
+    {
+      "slug": "attackshark-x68he",
+      "ten": "X68HE",
+      "hang": "AttackShark",
+      "danhMuc": "ban-phim",
+      "gia": 400000,
+      "tinhTrang": "Cũ · không hộp",
+      "nhomTinhTrang": "cu",
+      "anh": "/products/attackshark-x68he/01.webp?v=768c98ba",
+      "mau": "#be123c",
+      "banLuc": "2026-12-04"
+    },
+    {
       "slug": "razer-viper-v3-pro-trang",
       "ten": "Viper V3 Pro Trắng",
       "hang": "Razer",
