@@ -649,7 +649,6 @@
       "diaDiem": "Đà Nẵng",
       "soLuong": 1,
       "note": "Bảo hành PCX : 5/2027",
-      "anh": "/products/wl-mouse-beast-x-pro/01.webp?v=640a4262",
       "mau": "#334155",
       "phanLoai": [
         {
@@ -660,9 +659,17 @@
           "nhomTinhTrang": "cu",
           "soLuong": 1,
           "note": "Bảo hành PCX : 5/2027",
-          "anh": "/products/wl-mouse-beast-x-pro/01.webp?v=640a4262"
+          "anh": "/products/wl-mouse-beast-x-pro/den/01.webp?v=b2661e66",
+          "anhs": [
+            "/products/wl-mouse-beast-x-pro/den/01.webp?v=b2661e66",
+            "/products/wl-mouse-beast-x-pro/den/02.webp?v=942552f1",
+            "/products/wl-mouse-beast-x-pro/den/03.webp?v=985e2357",
+            "/products/wl-mouse-beast-x-pro/den/04.webp?v=a2cc4893",
+            "/products/wl-mouse-beast-x-pro/den/05.webp?v=21d88d49"
+          ]
         }
-      ]
+      ],
+      "anh": "/products/wl-mouse-beast-x-pro/den/01.webp?v=b2661e66"
     },
     {
       "id": "akko-air-01",
