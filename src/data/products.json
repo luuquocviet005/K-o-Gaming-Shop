@@ -1118,8 +1118,8 @@
       "mau": "#dc2626",
       "phanLoai": [
         {
-          "id": "cherry-mx-red",
-          "ten": "Cherry MX Red",
+          "id": "den-cherry-mx-red",
+          "ten": "Đen Cherry MX Red",
           "gia": 1600000,
           "tinhTrang": "Cũ",
           "nhomTinhTrang": "cu",
@@ -1405,7 +1405,18 @@
       "diaDiem": "Đà Nẵng",
       "soLuong": 1,
       "anh": "/products/logitech-g733/01.webp?v=786ae3d2",
-      "mau": "#7c3aed"
+      "mau": "#7c3aed",
+      "phanLoai": [
+        {
+          "id": "den",
+          "ten": "Đen",
+          "gia": 900000,
+          "tinhTrang": "Cũ · đủ hộp",
+          "nhomTinhTrang": "cu",
+          "soLuong": 1,
+          "anh": "/products/logitech-g733/01.webp?v=786ae3d2"
+        }
+      ]
     },
     {
       "id": "sony-inzone-e9-ier-g900-2",
