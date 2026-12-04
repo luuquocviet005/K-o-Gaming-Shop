@@ -1,7 +1,7 @@
 import type { Viewport } from "next";
 import { Be_Vietnam_Pro, Bricolage_Grotesque, IBM_Plex_Mono } from "next/font/google";
 import "./globals.css";
-import { site, ANH_CHIA_SE } from "@/lib/site";
+import { site, ANH_CHIA_SE, LOGO_THUONG_HIEU } from "@/lib/site";
 import { CartProvider } from "@/lib/cart";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
@@ -74,6 +74,7 @@ const jsonLdCuaHang = {
   description: site.description,
   url: site.url,
   image: `${site.url}${ANH_CHIA_SE}`,
+  logo: `${site.url}${LOGO_THUONG_HIEU}`,
   telephone: site.contact.phone.replace(/\s/g, ""),
   email: site.contact.email,
   address: {

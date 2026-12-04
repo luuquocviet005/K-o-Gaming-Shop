@@ -117,6 +117,14 @@ export const site = {
 export const ANH_CHIA_SE = "/anh-chia-se-3.jpg";
 
 /**
+ * Logo vuông của shop cho Google (trường `logo` trong dữ liệu cấu trúc Store).
+ * Google cần ảnh vuông từ 112px trở lên; `/logo.png` trên thanh đầu trang quá
+ * nhỏ nên dùng file riêng. Đổi logo thì đổi luôn ở Merchant Center > Thông tin
+ * doanh nghiệp, vì khung thương hiệu trên Google lấy logo từ đó trước.
+ */
+export const LOGO_THUONG_HIEU = "/logo-thuong-hieu.jpg";
+
+/**
  * Đổi đường dẫn ảnh trong web thành địa chỉ đầy đủ có tên miền.
  *
  * Zalo và Facebook đọc trang từ máy chủ của họ, KHÔNG phải từ trình duyệt của
