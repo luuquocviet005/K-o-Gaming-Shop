@@ -14,7 +14,7 @@
       "short": "Bàn phím",
       "icon": "ban-phim",
       "blurb": "Bàn phím cơ, bàn phím HE, kit và case rời.",
-      "soLuong": 18
+      "soLuong": 19
     },
     {
       "slug": "tai-nghe",
@@ -513,7 +513,7 @@
       "tinhTrang": "Cũ · không hộp",
       "nhomTinhTrang": "cu",
       "diaDiem": "Đà Nẵng",
-      "soLuong": 2,
+      "soLuong": 3,
       "mau": "#4338ca",
       "phanLoai": [
         {
@@ -522,7 +522,7 @@
           "gia": 600000,
           "tinhTrang": "Cũ · không hộp",
           "nhomTinhTrang": "cu",
-          "soLuong": 1,
+          "soLuong": 2,
           "anh": "/products/atk-x1-ultimate-v1-nobox/trang/01.webp?v=a5921f95",
           "anhs": [
             "/products/atk-x1-ultimate-v1-nobox/trang/01.webp?v=a5921f95",
@@ -1203,6 +1203,29 @@
         }
       ],
       "anh": "/products/rog-falchion-ace75-he/den/01.webp?v=ce7d87c7"
+    },
+    {
+      "id": "rog-azoth",
+      "slug": "rog-azoth",
+      "ten": "Azoth",
+      "hang": "ROG",
+      "danhMuc": "ban-phim",
+      "gia": 3000000,
+      "tinhTrang": "Cũ · đủ hộp",
+      "nhomTinhTrang": "cu",
+      "diaDiem": "Đà Nẵng",
+      "soLuong": 1,
+      "mau": "#334155",
+      "phanLoai": [
+        {
+          "id": "den",
+          "ten": "Đen",
+          "gia": 3000000,
+          "tinhTrang": "Cũ · đủ hộp",
+          "nhomTinhTrang": "cu",
+          "soLuong": 1
+        }
+      ]
     },
     {
       "id": "akko-s9-ultra",
