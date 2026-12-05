@@ -6,7 +6,7 @@
       "short": "Chuột",
       "icon": "chuot",
       "blurb": "Chuột gaming hàng cũ và hàng mới — mô tả đúng tình trạng, không tô hồng.",
-      "soLuong": 22
+      "soLuong": 21
     },
     {
       "slug": "ban-phim",
@@ -390,27 +390,6 @@
       "anhs": [
         "/products/logitech-g-pro-wireless/01.webp?v=f7bfc33a",
         "/products/logitech-g-pro-wireless/02.webp?v=bea1629e"
-      ],
-      "mau": "#7c3aed"
-    },
-    {
-      "id": "logitech-g502-x-plus",
-      "slug": "logitech-g502-x-plus",
-      "ten": "G502 x Plus",
-      "hang": "Logitech",
-      "danhMuc": "chuot",
-      "gia": 1600000,
-      "tinhTrang": "Cũ · đủ hộp",
-      "nhomTinhTrang": "cu",
-      "diaDiem": "Đà Nẵng",
-      "soLuong": 1,
-      "anh": "/products/logitech-g502-x-plus/01.webp?v=5305fea8",
-      "anhs": [
-        "/products/logitech-g502-x-plus/01.webp?v=5305fea8",
-        "/products/logitech-g502-x-plus/02.webp?v=b7e9d60a",
-        "/products/logitech-g502-x-plus/03.webp?v=e3d65d4a",
-        "/products/logitech-g502-x-plus/04.webp?v=e135ff39",
-        "/products/logitech-g502-x-plus/05.webp?v=f01d757d"
       ],
       "mau": "#7c3aed"
     },
