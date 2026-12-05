@@ -158,34 +158,18 @@ async function giaiNen(duongDanZip) {
 }
 
 /**
- * Ảnh .heic (ảnh gốc iPhone): nhờ chính Windows giải mã.
+ * Ảnh .heic (ảnh gốc iPhone): đổi sang JPG bằng ffmpeg.
  *
- * sharp đọc được kích thước file HEIC nên trông như chạy được, nhưng tới lúc
- * giải mã thật thì gục ("bad seek") — libvips kèm theo sharp chỉ GHI được avif
- * chứ không ĐỌC được heic. Windows 11 thì có sẵn bộ giải mã HEIF, gọi qua
- * PowerShell là xong, không phải thêm thư viện nào. Chỉ dùng sharp thì ảnh
- * .heic mất trắng.
+ * sharp không đọc được heic. Bộ giải mã HEIF của Windows cần thêm gói HEVC
+ * (máy này không có), thiếu là lỗi "No suitable transform" và ảnh mất trắng.
+ * ffmpeg 7.1+ ghép đủ các ô của ảnh HEIC và tự xoay đúng chiều.
  */
+const FFMPEG = existsSync("D:/tools/ffmpeg/bin/ffmpeg.exe") ? "D:/tools/ffmpeg/bin/ffmpeg.exe" : "ffmpeg";
 async function heicSangJpeg(nguon) {
   await mkdir(thuMucTam, { recursive: true });
   daDungTam = true;
   const dich = join(thuMucTam, `heic-${randomUUID()}.jpg`);
-  const q = (s) => `'${s.replace(/'/g, "''")}'`;
-  await execFile(
-    "powershell.exe",
-    [
-      "-NoProfile",
-      "-NonInteractive",
-      "-Command",
-      `Add-Type -AssemblyName PresentationCore,WindowsBase;` +
-        `$s=[IO.File]::OpenRead(${q(nguon)});` +
-        `$d=[Windows.Media.Imaging.BitmapDecoder]::Create($s,'None','OnLoad');` +
-        `$e=New-Object Windows.Media.Imaging.JpegBitmapEncoder;$e.QualityLevel=95;` +
-        `$e.Frames.Add([Windows.Media.Imaging.BitmapFrame]::Create($d.Frames[0]));` +
-        `$o=[IO.File]::Open(${q(dich)},'Create');$e.Save($o);$o.Close();$s.Close()`,
-    ],
-    { windowsHide: true },
-  );
+  await execFile(FFMPEG, ["-v", "error", "-y", "-i", nguon, "-frames:v", "1", "-q:v", "2", dich], { windowsHide: true });
   return dich;
 }
 
