@@ -1,6 +1,18 @@
 {
   "daBan": [
     {
+      "slug": "logitech-g-pro-wireless",
+      "ten": "G pro wireless",
+      "hang": "Logitech",
+      "danhMuc": "chuot",
+      "gia": 700000,
+      "tinhTrang": "Cũ · không hộp",
+      "nhomTinhTrang": "cu",
+      "anh": "/products/logitech-g-pro-wireless/01.webp?v=f7bfc33a",
+      "mau": "#7c3aed",
+      "banLuc": "2026-12-06"
+    },
+    {
       "slug": "logitech-g502-x-plus",
       "ten": "G502 x Plus",
       "hang": "Logitech",

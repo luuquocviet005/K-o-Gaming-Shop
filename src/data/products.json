@@ -6,7 +6,7 @@
       "short": "Chuột",
       "icon": "chuot",
       "blurb": "Chuột gaming hàng cũ và hàng mới — mô tả đúng tình trạng, không tô hồng.",
-      "soLuong": 22
+      "soLuong": 21
     },
     {
       "slug": "ban-phim",
@@ -372,24 +372,6 @@
         "/products/finalmouse-tarik/03.webp?v=ad1fdbd6",
         "/products/finalmouse-tarik/04.webp?v=b696eef5",
         "/products/finalmouse-tarik/05.webp?v=6d2eaa5e"
-      ],
-      "mau": "#7c3aed"
-    },
-    {
-      "id": "logitech-g-pro-wireless",
-      "slug": "logitech-g-pro-wireless",
-      "ten": "G pro wireless",
-      "hang": "Logitech",
-      "danhMuc": "chuot",
-      "gia": 700000,
-      "tinhTrang": "Cũ · không hộp",
-      "nhomTinhTrang": "cu",
-      "diaDiem": "Đà Nẵng",
-      "soLuong": 1,
-      "anh": "/products/logitech-g-pro-wireless/01.webp?v=f7bfc33a",
-      "anhs": [
-        "/products/logitech-g-pro-wireless/01.webp?v=f7bfc33a",
-        "/products/logitech-g-pro-wireless/02.webp?v=bea1629e"
       ],
       "mau": "#7c3aed"
     },
@@ -1278,7 +1260,7 @@
       "tinhTrang": "Mới, nguyên seal",
       "nhomTinhTrang": "moi",
       "diaDiem": "Đà Nẵng",
-      "soLuong": 42,
+      "soLuong": 41,
       "mau": "#c2185b",
       "phanLoai": [
         {
@@ -1287,7 +1269,7 @@
           "gia": 500000,
           "tinhTrang": "Mới, nguyên seal",
           "nhomTinhTrang": "moi",
-          "soLuong": 22,
+          "soLuong": 21,
           "anh": "/products/hyperx-earbuds-2/den/01.webp?v=b21cea9d"
         },
         {
