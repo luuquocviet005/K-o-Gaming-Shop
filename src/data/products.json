@@ -6,7 +6,7 @@
       "short": "Chuột",
       "icon": "chuot",
       "blurb": "Chuột gaming hàng cũ và hàng mới — mô tả đúng tình trạng, không tô hồng.",
-      "soLuong": 21
+      "soLuong": 20
     },
     {
       "slug": "ban-phim",
@@ -372,27 +372,6 @@
         "/products/finalmouse-tarik/03.webp?v=ad1fdbd6",
         "/products/finalmouse-tarik/04.webp?v=b696eef5",
         "/products/finalmouse-tarik/05.webp?v=6d2eaa5e"
-      ],
-      "mau": "#7c3aed"
-    },
-    {
-      "id": "logitech-g703-lightspeed",
-      "slug": "logitech-g703-lightspeed",
-      "ten": "G703 Lightspeed",
-      "hang": "Logitech",
-      "danhMuc": "chuot",
-      "gia": 650000,
-      "tinhTrang": "Cũ · không hộp",
-      "nhomTinhTrang": "cu",
-      "diaDiem": "Đà Nẵng",
-      "soLuong": 1,
-      "anh": "/products/logitech-g703-lightspeed/01.webp?v=9f38957b",
-      "anhs": [
-        "/products/logitech-g703-lightspeed/01.webp?v=9f38957b",
-        "/products/logitech-g703-lightspeed/02.webp?v=22a27247",
-        "/products/logitech-g703-lightspeed/03.webp?v=5552dc20",
-        "/products/logitech-g703-lightspeed/04.webp?v=46382275",
-        "/products/logitech-g703-lightspeed/05.webp?v=d957acc8"
       ],
       "mau": "#7c3aed"
     },
