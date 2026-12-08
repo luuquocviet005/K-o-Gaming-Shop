@@ -1,6 +1,18 @@
 {
   "daBan": [
     {
+      "slug": "rog-falchion-ace75-he",
+      "ten": "Falchion Ace75 HE",
+      "hang": "ROG",
+      "danhMuc": "ban-phim",
+      "gia": 3800000,
+      "tinhTrang": "Cũ",
+      "nhomTinhTrang": "cu",
+      "anh": "/products/rog-falchion-ace75-he/den/01.webp?v=8ff6f2e0",
+      "mau": "#334155",
+      "banLuc": "2026-12-08"
+    },
+    {
       "slug": "logitech-g-pro-wireless",
       "ten": "G pro wireless",
       "hang": "Logitech",

@@ -14,7 +14,7 @@
       "short": "Bàn phím",
       "icon": "ban-phim",
       "blurb": "Bàn phím cơ, bàn phím HE, kit và case rời.",
-      "soLuong": 21
+      "soLuong": 20
     },
     {
       "slug": "tai-nghe",
@@ -22,7 +22,7 @@
       "short": "Tai nghe",
       "icon": "tai-nghe",
       "blurb": "Tai nghe chụp tai, in-ear và soundcard.",
-      "soLuong": 10
+      "soLuong": 11
     },
     {
       "slug": "pad-chuot",
@@ -30,7 +30,7 @@
       "short": "Pad chuột",
       "icon": "pad-chuot",
       "blurb": "Pad vải, pad cỡ lớn và pad chơi game — hàng mới và hàng cũ.",
-      "soLuong": 1
+      "soLuong": 3
     },
     {
       "slug": "phu-kien",
@@ -693,9 +693,15 @@
           "gia": 1000000,
           "tinhTrang": "Cũ · không hộp",
           "nhomTinhTrang": "cu",
-          "soLuong": 1
+          "soLuong": 1,
+          "anh": "/products/atk-ghost-ultimate-nobox/den/01.webp?v=960601ce",
+          "anhs": [
+            "/products/atk-ghost-ultimate-nobox/den/01.webp?v=960601ce",
+            "/products/atk-ghost-ultimate-nobox/den/02.webp?v=18e85e65"
+          ]
         }
-      ]
+      ],
+      "anh": "/products/atk-ghost-ultimate-nobox/den/01.webp?v=960601ce"
     },
     {
       "id": "akko-air-01",
@@ -1196,39 +1202,6 @@
       ]
     },
     {
-      "id": "rog-falchion-ace75-he",
-      "slug": "rog-falchion-ace75-he",
-      "ten": "Falchion Ace75 HE",
-      "hang": "ROG",
-      "danhMuc": "ban-phim",
-      "gia": 3800000,
-      "tinhTrang": "Cũ",
-      "nhomTinhTrang": "cu",
-      "diaDiem": "Đà Nẵng",
-      "soLuong": 1,
-      "note": "Bảo hành : 2/7/2028",
-      "mau": "#334155",
-      "phanLoai": [
-        {
-          "id": "den",
-          "ten": "Đen",
-          "gia": 3800000,
-          "tinhTrang": "Cũ",
-          "nhomTinhTrang": "cu",
-          "soLuong": 1,
-          "note": "Bảo hành : 2/7/2028",
-          "anh": "/products/rog-falchion-ace75-he/den/01.webp?v=8ff6f2e0",
-          "anhs": [
-            "/products/rog-falchion-ace75-he/den/01.webp?v=8ff6f2e0",
-            "/products/rog-falchion-ace75-he/den/02.webp?v=ce7d87c7",
-            "/products/rog-falchion-ace75-he/den/03.webp?v=57e0aef6",
-            "/products/rog-falchion-ace75-he/den/04.webp?v=f45a4634"
-          ]
-        }
-      ],
-      "anh": "/products/rog-falchion-ace75-he/den/01.webp?v=8ff6f2e0"
-    },
-    {
       "id": "rog-azoth",
       "slug": "rog-azoth",
       "ten": "Azoth",
@@ -1269,6 +1242,11 @@
       "nhomTinhTrang": "cu",
       "diaDiem": "Đà Nẵng",
       "soLuong": 1,
+      "anh": "/products/geonworks-venom60-rgb/01.webp?v=a0d024fb",
+      "anhs": [
+        "/products/geonworks-venom60-rgb/01.webp?v=a0d024fb",
+        "/products/geonworks-venom60-rgb/02.webp?v=53138cfb"
+      ],
       "mau": "#be123c"
     },
     {
@@ -1290,9 +1268,11 @@
           "gia": 1000000,
           "tinhTrang": "Cũ · không hộp",
           "nhomTinhTrang": "cu",
-          "soLuong": 1
+          "soLuong": 1,
+          "anh": "/products/atk-rs6-air-nobox/xanh/01.webp?v=c8a646c4"
         }
-      ]
+      ],
+      "anh": "/products/atk-rs6-air-nobox/xanh/01.webp?v=c8a646c4"
     },
     {
       "id": "akko-s9-ultra",
@@ -1583,6 +1563,37 @@
       "mau": "#b45309"
     },
     {
+      "id": "atk-n9-ultra-nobox",
+      "slug": "atk-n9-ultra-nobox",
+      "ten": "N9 Ultra nobox",
+      "hang": "ATK",
+      "danhMuc": "tai-nghe",
+      "gia": 600000,
+      "tinhTrang": "Cũ · không hộp",
+      "nhomTinhTrang": "cu",
+      "diaDiem": "Đà Nẵng",
+      "soLuong": 1,
+      "mau": "#4338ca",
+      "phanLoai": [
+        {
+          "id": "cam",
+          "ten": "Cam",
+          "gia": 600000,
+          "tinhTrang": "Cũ · không hộp",
+          "nhomTinhTrang": "cu",
+          "soLuong": 1,
+          "anh": "/products/atk-n9-ultra-nobox/cam/01.webp?v=c29114ae",
+          "anhs": [
+            "/products/atk-n9-ultra-nobox/cam/01.webp?v=c29114ae",
+            "/products/atk-n9-ultra-nobox/cam/02.webp?v=c5a76118",
+            "/products/atk-n9-ultra-nobox/cam/03.webp?v=850315d1",
+            "/products/atk-n9-ultra-nobox/cam/04.webp?v=ca7e5651"
+          ]
+        }
+      ],
+      "anh": "/products/atk-n9-ultra-nobox/cam/01.webp?v=c29114ae"
+    },
+    {
       "id": "atk-99g",
       "slug": "atk-99g",
       "ten": "99G",
@@ -1600,6 +1611,51 @@
         "/products/atk-99g/03.webp?v=187fc966"
       ],
       "mau": "#4338ca"
+    },
+    {
+      "id": "atk-x83-nobox",
+      "slug": "atk-x83-nobox",
+      "ten": "X83 nobox",
+      "hang": "ATK",
+      "danhMuc": "pad-chuot",
+      "gia": 300000,
+      "tinhTrang": "Cũ · không hộp",
+      "nhomTinhTrang": "cu",
+      "diaDiem": "Đà Nẵng",
+      "soLuong": 1,
+      "note": "Size : 490-420-4",
+      "mau": "#4338ca",
+      "phanLoai": [
+        {
+          "id": "den",
+          "ten": "Đen",
+          "gia": 300000,
+          "tinhTrang": "Cũ · không hộp",
+          "nhomTinhTrang": "cu",
+          "soLuong": 1,
+          "note": "Size : 490-420-4",
+          "anh": "/products/atk-x83-nobox/den/01.webp?v=4b3c24c2"
+        }
+      ],
+      "anh": "/products/atk-x83-nobox/den/01.webp?v=4b3c24c2"
+    },
+    {
+      "id": "aimstar-overload-kinh",
+      "slug": "aimstar-overload-kinh",
+      "ten": "Overload kính",
+      "hang": "AimStar",
+      "danhMuc": "pad-chuot",
+      "gia": 1300000,
+      "tinhTrang": "Cũ",
+      "nhomTinhTrang": "cu",
+      "diaDiem": "Đà Nẵng",
+      "soLuong": 1,
+      "anh": "/products/aimstar-overload-kinh/01.webp?v=8812299e",
+      "anhs": [
+        "/products/aimstar-overload-kinh/01.webp?v=8812299e",
+        "/products/aimstar-overload-kinh/02.webp?v=93579689"
+      ],
+      "mau": "#b45309"
     },
     {
       "id": "atk-love-keycap",
