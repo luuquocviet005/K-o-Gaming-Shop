@@ -1224,9 +1224,16 @@
           "gia": 3000000,
           "tinhTrang": "Cũ · đủ hộp",
           "nhomTinhTrang": "cu",
-          "soLuong": 1
+          "soLuong": 1,
+          "anh": "/products/rog-azoth/den/01.webp?v=cf2d9c02",
+          "anhs": [
+            "/products/rog-azoth/den/01.webp?v=cf2d9c02",
+            "/products/rog-azoth/den/02.webp?v=22cc6097",
+            "/products/rog-azoth/den/03.webp?v=225d124c"
+          ]
         }
-      ]
+      ],
+      "anh": "/products/rog-azoth/den/01.webp?v=cf2d9c02"
     },
     {
       "id": "akko-s9-ultra",
