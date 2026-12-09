@@ -14,7 +14,7 @@
       "short": "Bàn phím",
       "icon": "ban-phim",
       "blurb": "Bàn phím cơ, bàn phím HE, kit và case rời.",
-      "soLuong": 20
+      "soLuong": 19
     },
     {
       "slug": "tai-nghe",
@@ -95,7 +95,7 @@
       "tinhTrang": "Cũ · đủ hộp",
       "nhomTinhTrang": "cu",
       "diaDiem": "Đà Nẵng",
-      "soLuong": 6,
+      "soLuong": 5,
       "mau": "#4338ca",
       "phanLoai": [
         {
@@ -119,15 +119,6 @@
           "nhomTinhTrang": "cu",
           "soLuong": 1,
           "anh": "/products/atk-f1-ultimate-v2/den/01.webp?v=21c541ab"
-        },
-        {
-          "id": "trang",
-          "ten": "Trắng",
-          "gia": 950000,
-          "tinhTrang": "Cũ · đủ hộp",
-          "nhomTinhTrang": "cu",
-          "soLuong": 1,
-          "anh": "/products/atk-f1-ultimate-v2/trang/01.webp?v=603afe91"
         },
         {
           "id": "trang-newseal",
@@ -919,7 +910,7 @@
       "tinhTrang": "Cũ · đủ hộp",
       "nhomTinhTrang": "cu",
       "diaDiem": "Đà Nẵng",
-      "soLuong": 2,
+      "soLuong": 1,
       "mau": "#0f172a",
       "phanLoai": [
         {
@@ -928,7 +919,7 @@
           "gia": 700000,
           "tinhTrang": "Cũ · đủ hộp",
           "nhomTinhTrang": "cu",
-          "soLuong": 2,
+          "soLuong": 1,
           "anh": "/products/fgg-titan68-turbo/hong-nhat/01.webp?v=7c8c677c",
           "anhs": [
             "/products/fgg-titan68-turbo/hong-nhat/01.webp?v=7c8c677c",
@@ -942,7 +933,7 @@
           "gia": 700000,
           "tinhTrang": "Cũ · đủ hộp",
           "nhomTinhTrang": "cu",
-          "soLuong": 2,
+          "soLuong": 1,
           "anh": "/products/fgg-titan68-turbo/hong-dam/01.webp?v=91565b1a",
           "anhs": [
             "/products/fgg-titan68-turbo/hong-dam/01.webp?v=91565b1a",
@@ -1022,24 +1013,6 @@
         "/products/hm-lab-kit-hm64z/02.webp?v=bf2d06f4"
       ],
       "mau": "#0f172a"
-    },
-    {
-      "id": "leobog-hi8",
-      "slug": "leobog-hi8",
-      "ten": "Hi8",
-      "hang": "Leobog",
-      "danhMuc": "ban-phim",
-      "gia": 750000,
-      "tinhTrang": "Cũ · đủ hộp",
-      "nhomTinhTrang": "cu",
-      "diaDiem": "Đà Nẵng",
-      "soLuong": 1,
-      "anh": "/products/leobog-hi8/01.webp?v=60c8c5a1",
-      "anhs": [
-        "/products/leobog-hi8/01.webp?v=60c8c5a1",
-        "/products/leobog-hi8/02.webp?v=70b51200"
-      ],
-      "mau": "#4338ca"
     },
     {
       "id": "logitech-g515-rapid-tkl",
@@ -1304,7 +1277,7 @@
       "tinhTrang": "Mới, nguyên seal",
       "nhomTinhTrang": "moi",
       "diaDiem": "Đà Nẵng",
-      "soLuong": 40,
+      "soLuong": 39,
       "mau": "#c2185b",
       "phanLoai": [
         {
@@ -1322,7 +1295,7 @@
           "gia": 500000,
           "tinhTrang": "Mới, nguyên seal",
           "nhomTinhTrang": "moi",
-          "soLuong": 19,
+          "soLuong": 18,
           "anh": "/products/hyperx-earbuds-2/do/01.webp?v=e021b6c0"
         }
       ],
@@ -1752,7 +1725,7 @@
       "tinhTrang": "Mới",
       "nhomTinhTrang": "moi",
       "diaDiem": "Đà Nẵng",
-      "soLuong": 10,
+      "soLuong": 9,
       "anh": "/products/razer-feet-viper-v4-pro/01.webp?v=d39cf1ae",
       "anhs": [
         "/products/razer-feet-viper-v4-pro/01.webp?v=d39cf1ae",
@@ -1770,7 +1743,7 @@
       "tinhTrang": "Mới",
       "nhomTinhTrang": "moi",
       "diaDiem": "Đà Nẵng",
-      "soLuong": 6,
+      "soLuong": 5,
       "anh": "/products/atk-grip-atk/01.webp?v=d87d61bb",
       "anhs": [
         "/products/atk-grip-atk/01.webp?v=d87d61bb",

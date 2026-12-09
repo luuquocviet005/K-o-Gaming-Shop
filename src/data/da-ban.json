@@ -1,6 +1,18 @@
 {
   "daBan": [
     {
+      "slug": "leobog-hi8",
+      "ten": "Hi8",
+      "hang": "Leobog",
+      "danhMuc": "ban-phim",
+      "gia": 750000,
+      "tinhTrang": "Cũ · đủ hộp",
+      "nhomTinhTrang": "cu",
+      "anh": "/products/leobog-hi8/01.webp?v=60c8c5a1",
+      "mau": "#4338ca",
+      "banLuc": "2026-12-09"
+    },
+    {
       "slug": "rog-falchion-ace75-he",
       "ten": "Falchion Ace75 HE",
       "hang": "ROG",
