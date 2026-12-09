@@ -32,8 +32,8 @@ Khi muốn nâng cấp lên độ hoàn thiện tốt hơn, kết nối ổn đ�
 
 Với người chơi đã quen tinh chỉnh điểm nhận phím sâu hoặc muốn trải nghiệm dòng đầu bảng nhưng tiết kiệm hơn mua mới đập hộp:
 
-- **ROG Azoth (3.000.000đ, cũ đủ hộp) và ROG Falchion Ace75 HE (3.800.000đ, cũ):** giữ thiết kế 75% tiện dụng, có đầy đủ phím chức năng lẫn phím mũi tên.
-- **ATK Hex80 (3.700.000đ, cũ đủ hộp) và Razer Blackwidow v4 75% Pro (3.800.000đ, cũ đủ hộp):** hợp anh em thích bàn phím kích thước vừa phải, cảm giác bấm chắc chắn.
+- **ROG Azoth (3.000.000đ, cũ đủ hộp):** thiết kế 75% tiện dụng, có đầy đủ phím chức năng lẫn phím mũi tên.
+- **ATK Hex80 (từ 3.700.000đ tuỳ màu, cũ đủ hộp) và Razer Blackwidow v4 75% Pro (3.800.000đ, cũ đủ hộp):** hợp anh em thích bàn phím kích thước vừa phải, cảm giác bấm chắc chắn.
 - **Wooting 80HE (5.000.000đ, cũ đủ hộp):** mẫu phím HE nổi tiếng về độ ổn định phần mềm và cảm giác gõ mượt, hiện có sẵn tại shop để bạn qua trải nghiệm trực tiếp ở trang [Wooting 80HE](/san-pham/wooting-80he/).
 
 ## Kinh nghiệm test bàn phím cơ cũ tại Đà Nẵng
