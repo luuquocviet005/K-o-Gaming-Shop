@@ -16,7 +16,6 @@ Thay vì chọn theo cảm tính hay chỉ nhìn thông số quảng cáo, cách
 
 - **FGG Mad60 v2 (500.000đ, có cả hàng mới và hàng cũ):** layout 60% nhỏ gọn dễ bỏ balo mang đi học hoặc ra quán net, phù hợp người chơi FPS cần nhiều khoảng trống rê chuột. Xem chi tiết tại trang [FGG Mad60 v2](/san-pham/fgg-mad60-v2/).
 - **FGG Mad68 R (500.000đ, cũ đủ hộp) và FGG Titan68 Turbo (700.000đ, cũ đủ hộp):** giữ lại cụm phím mũi tên rất tiện nếu bạn vừa chơi game vừa làm bài tập hay code.
-- **Leobog Hi8 (750.000đ, cũ đủ hộp):** lựa chọn thiên về cảm giác gõ đầm tay với vỏ nhôm, hợp anh em thích âm gõ chắc thay vì đua tốc độ Rapid Trigger.
 - **ATK RS6 Air (1.200.000đ, cũ đủ hộp):** một trong những mẫu [bàn phím ATK](/hang/atk/) được hỏi nhiều nhất tại shop, đang có sẵn nhiều chiếc để anh em qua gõ thử và chọn màu ưng ý. Xem thêm tại [ATK RS6 Air](/san-pham/atk-rs6-air/).
 
 ### Tầm 1.500.000đ đến 2.600.000đ cho nhu cầu try-hard
@@ -26,7 +25,7 @@ Khi muốn nâng cấp lên độ hoàn thiện tốt hơn, kết nối ổn đ�
 - **Akko Air 01 (1.500.000đ, hàng mới):** phù hợp bạn thích dáng phím mỏng gọn nhưng vẫn giữ phản hồi rõ ràng.
 - **Logitech G515 Rapid TKL (1.500.000đ, cũ đủ hộp):** form TKL low-profile quen thuộc với anh em quen dùng đồ Logitech, thao tác nhanh và đỡ mỏi cổ tay khi ngồi lâu. Tham khảo tại [Logitech G515 Rapid TKL](/san-pham/logitech-g515-rapid-tkl/).
 - **Corsair K70 RGB Pro (1.600.000đ, cũ) và Titan Nation Titan68 pro (1.600.000đ, cũ đủ hộp):** hai hướng đi khác nhau, một bên fullsize truyền thống, một bên gọn gàng cho bàn máy tính nhỏ.
-- **ATK Edge63 Ultimate (2.500.000đ, cũ đủ hộp) và ATK RS6 Aspas (2.600.000đ, cũ đủ hộp):** dành cho anh em cần độ nhạy cao, build cứng cáp để leo rank dài hơi.
+- **ATK Edge63 Ultimate (từ 2.500.000đ tuỳ phân loại, cũ đủ hộp) và ATK RS6 Aspas (2.600.000đ, cũ đủ hộp):** dành cho anh em cần độ nhạy cao, build cứng cáp để leo rank dài hơi.
 
 ### Tầm 3.000.000đ đến 5.000.000đ phân khúc cao cấp
 
