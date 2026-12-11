@@ -38,7 +38,7 @@
       "short": "Phụ kiện",
       "icon": "do-khac",
       "blurb": "Keycap, bungee, đế sạc, tai nghe không dây và đồ chơi lẻ đi kèm.",
-      "soLuong": 9
+      "soLuong": 10
     }
   ],
   "sanPham": [
@@ -1824,6 +1824,20 @@
         "/products/epz-ts01/02.webp?v=3383fe0c"
       ],
       "mau": "#15803d"
+    },
+    {
+      "id": "logitech-feet-superlight-2-superstrike-x2-superstrike-x3",
+      "slug": "logitech-feet-superlight-2-superstrike-x2-superstrike-x3",
+      "ten": "Feet Superlight 2, SuperStrike X2, SuperStrike X3",
+      "hang": "Logitech",
+      "danhMuc": "phu-kien",
+      "gia": 50000,
+      "tinhTrang": "Mới",
+      "nhomTinhTrang": "moi",
+      "diaDiem": "Đà Nẵng",
+      "soLuong": 99,
+      "anh": "/products/logitech-feet-superlight-2-superstrike-x2-superstrike-x3/01.webp?v=7aa0bfed",
+      "mau": "#7c3aed"
     }
   ]
 }
