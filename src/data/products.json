@@ -22,7 +22,7 @@
       "short": "Tai nghe",
       "icon": "tai-nghe",
       "blurb": "Tai nghe chụp tai, in-ear và soundcard.",
-      "soLuong": 11
+      "soLuong": 12
     },
     {
       "slug": "pad-chuot",
@@ -38,7 +38,7 @@
       "short": "Phụ kiện",
       "icon": "do-khac",
       "blurb": "Keycap, bungee, đế sạc, tai nghe không dây và đồ chơi lẻ đi kèm.",
-      "soLuong": 8
+      "soLuong": 9
     }
   ],
   "sanPham": [
@@ -258,10 +258,23 @@
       "tinhTrang": "New + 2nd",
       "nhomTinhTrang": "khac",
       "diaDiem": "Đà Nẵng",
-      "soLuong": 1,
-      "anh": "/products/atk-phantom/vang/01.webp?v=a837adcf",
+      "soLuong": 2,
+      "anh": "/products/atk-phantom/trang/01.webp?v=b1cf7712",
       "mau": "#4338ca",
       "phanLoai": [
+        {
+          "id": "trang",
+          "ten": "Trắng",
+          "gia": 1900000,
+          "tinhTrang": "New + 2nd",
+          "nhomTinhTrang": "khac",
+          "soLuong": 1,
+          "anh": "/products/atk-phantom/trang/01.webp?v=b1cf7712",
+          "anhs": [
+            "/products/atk-phantom/trang/01.webp?v=b1cf7712",
+            "/products/atk-phantom/01.webp?v=cc8fe01e"
+          ]
+        },
         {
           "id": "vang",
           "ten": "Vàng",
@@ -272,8 +285,7 @@
           "anh": "/products/atk-phantom/vang/01.webp?v=a837adcf",
           "anhs": [
             "/products/atk-phantom/vang/01.webp?v=a837adcf",
-            "/products/atk-phantom/01.webp?v=cc8fe01e",
-            "/products/atk-phantom/02.webp?v=b1cf7712"
+            "/products/atk-phantom/01.webp?v=cc8fe01e"
           ]
         }
       ]
@@ -1556,6 +1568,24 @@
       "anh": "/products/atk-n9-ultra-nobox/cam/01.webp?v=c29114ae"
     },
     {
+      "id": "misheng-gemini",
+      "slug": "misheng-gemini",
+      "ten": "Gemini",
+      "hang": "Misheng",
+      "danhMuc": "tai-nghe",
+      "gia": 300000,
+      "tinhTrang": "Cũ · đủ hộp",
+      "nhomTinhTrang": "cu",
+      "diaDiem": "Đà Nẵng",
+      "soLuong": 1,
+      "anh": "/products/misheng-gemini/01.webp?v=e548a618",
+      "anhs": [
+        "/products/misheng-gemini/01.webp?v=e548a618",
+        "/products/misheng-gemini/02.webp?v=bb695e93"
+      ],
+      "mau": "#1f2937"
+    },
+    {
       "id": "atk-99g",
       "slug": "atk-99g",
       "ten": "99G",
@@ -1776,6 +1806,24 @@
         "/products/razer-ke-tay-size-tkl/03.webp?v=71820993"
       ],
       "mau": "#4338ca"
+    },
+    {
+      "id": "epz-ts01",
+      "slug": "epz-ts01",
+      "ten": "TS01",
+      "hang": "EPZ",
+      "danhMuc": "phu-kien",
+      "gia": 400000,
+      "tinhTrang": "Cũ · đủ hộp",
+      "nhomTinhTrang": "cu",
+      "diaDiem": "Đà Nẵng",
+      "soLuong": 1,
+      "anh": "/products/epz-ts01/01.webp?v=6bb366d8",
+      "anhs": [
+        "/products/epz-ts01/01.webp?v=6bb366d8",
+        "/products/epz-ts01/02.webp?v=3383fe0c"
+      ],
+      "mau": "#15803d"
     }
   ]
 }
