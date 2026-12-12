@@ -1,6 +1,18 @@
 {
   "daBan": [
     {
+      "slug": "geonworks-venom60-rgb",
+      "ten": "Venom60 RGB",
+      "hang": "GEONWORKS",
+      "danhMuc": "ban-phim",
+      "gia": 3300000,
+      "tinhTrang": "Cũ",
+      "nhomTinhTrang": "cu",
+      "anh": "/products/geonworks-venom60-rgb/01.webp?v=a0d024fb",
+      "mau": "#be123c",
+      "banLuc": "2026-12-12"
+    },
+    {
       "slug": "leobog-hi8",
       "ten": "Hi8",
       "hang": "Leobog",
