@@ -14,6 +14,7 @@ import {
 } from "@/lib/products";
 import { site, ANH_CHIA_SE, anhDayDu, anhChiaSeSanPham } from "@/lib/site";
 import { Breadcrumbs } from "@/components/breadcrumbs";
+import { BaiVietNhacToi } from "@/components/bai-viet-nhac-toi";
 import { ProductCard } from "@/components/product-card";
 
 export const dynamicParams = false;
@@ -57,7 +58,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 
   const tieuDe = tieuDeHang(t);
   const moTa = t.duMon
-    ? `${tieuDe} tại ${site.name}. ${gioiThieuNhom(t.dsMon)}`
+    ? `${tieuDe}, có sẵn ở ${site.name}. ${gioiThieuNhom(t.dsMon)}`
     : `Gear ${t.ten} tại ${site.name} đang tạm hết. Xem những món tương tự đang có, ghi rõ tình trạng thật, cho test trước khi trả tiền.`;
   const monCoAnh = t.dsMon.find((p) => p.anh);
   const anh = monCoAnh ? anhChiaSeSanPham(monCoAnh) : anhDayDu(ANH_CHIA_SE);
@@ -142,6 +143,8 @@ export default async function TrangHangPage(props: Props) {
           </div>
         </section>
       )}
+
+      <BaiVietNhacToi duongDan={`/hang/${t.slug}/`} />
 
       <p className="mt-12">
         <Link

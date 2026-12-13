@@ -94,6 +94,13 @@
   " | Kẹo Gaming Gear" ≤ 70 (`scripts/audit.mjs` chặn); dài quá thì tự bỏ dần
   loại hàng rồi tình trạng. Phụ kiện không có chữ loại hàng đứng đầu.
 - Tiêu đề danh mục: "<tên danh mục> cũ và mới tại Đà Nẵng".
+- Trang món đã bán: "<hãng> <tên> (đã bán)", có hãng vì khách tìm kèm hãng
+  ("everglide ae61"). Trang vẫn index vì nhiều trang đã bán còn hạng tốt.
+- JSON-LD `BreadcrumbList` do `components/breadcrumbs.tsx` tự sinh từ đúng các
+  mục đang hiện. Trang có thanh đường dẫn thì KHÔNG tự khai BreadcrumbList nữa.
+- `components/bai-viet-nhac-toi.tsx`: trang danh mục, hãng, món hiện "Bài viết
+  liên quan" = các bài có link tới chính trang đó. Link hai chiều giúp Google
+  tìm ra bài và gom cụm tìm kiếm chung (vd "bàn phím cơ đà nẵng") về bài trụ.
 - Dưới tiêu đề danh mục có đoạn giới thiệu `gioiThieuDanhMuc()` ghép từ hàng
   đang bán (số món, hãng nhiều nhất, khoảng giá, ship COD toàn quốc), tự đúng
   khi Sheet đổi. Đừng thay bằng chữ viết tay có con số cố định.

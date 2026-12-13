@@ -15,6 +15,7 @@ import {
 import { formatGia } from "@/lib/format";
 import { site, ANH_CHIA_SE, anhDayDu, anhChiaSeSanPham } from "@/lib/site";
 import { Breadcrumbs } from "@/components/breadcrumbs";
+import { BaiVietNhacToi } from "@/components/bai-viet-nhac-toi";
 import { ThuVienAnh } from "@/components/thu-vien-anh";
 import { ProductCard } from "@/components/product-card";
 import { ProductPurchase } from "@/components/product-purchase";
@@ -50,13 +51,18 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
   if (!product) {
     const daBan = getSoldProduct(slug);
     if (daBan) {
+      // Có hãng trong tiêu đề: khách gõ "everglide ae61" chứ ít ai gõ mỗi "ae61 pro".
+      // ≤ 43 ký tự để cả câu kèm " (đã bán)" và tên shop vẫn ≤ 70.
+      const coHang = daBan.hang && !/không rõ/i.test(daBan.hang) && !daBan.ten.toLowerCase().includes(daBan.hang.toLowerCase());
+      const tenDayDu = coHang ? `${daBan.hang} ${daBan.ten}` : daBan.ten;
+      const tieuDeDaBan = `${tenDayDu.length <= 43 ? tenDayDu : daBan.ten} (đã bán)`;
       const moTaDaBan = `${daBan.hang} ${daBan.ten} đã bán rồi. Xem những món tương tự đang còn tại ${site.name} — hàng cũ và mới, ghi rõ tình trạng thật, cho test trước khi trả tiền.`;
       return {
-        title: `${daBan.ten} — đã bán`,
+        title: tieuDeDaBan,
         description: moTaDaBan,
         alternates: { canonical: `/san-pham/${daBan.slug}/` },
         openGraph: {
-          title: `${daBan.ten} — đã bán`,
+          title: tieuDeDaBan,
           description: moTaDaBan,
           url: `${site.url}/san-pham/${daBan.slug}/`,
           images: [
@@ -70,7 +76,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
             },
           ],
         },
-        twitter: { card: "summary_large_image", title: `${daBan.ten} — đã bán` },
+        twitter: { card: "summary_large_image", title: tieuDeDaBan },
       };
     }
     return { title: "Không tìm thấy sản phẩm" };
@@ -229,46 +235,11 @@ export default async function ProductPage(props: Props) {
     }),
   };
 
-  /*
-   * Đường dẫn phân cấp cho Google.
-   *
-   * Nhờ nó, kết quả tìm kiếm hiện "keogaminggear.com › Chuột gaming › Naga v2"
-   * thay vì một chuỗi URL dài loằng ngoằng — khách nhìn là biết mình sắp vào
-   * đâu, và tỉ lệ bấm vào cao hơn hẳn.
-   */
-  const jsonLdDuongDan = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Trang chủ", item: `${site.url}/` },
-      ...(category
-        ? [
-            {
-              "@type": "ListItem",
-              position: 2,
-              name: category.name,
-              item: `${site.url}/danh-muc/${category.slug}/`,
-            },
-          ]
-        : []),
-      {
-        "@type": "ListItem",
-        position: category ? 3 : 2,
-        name: `${product.hang} ${product.ten}`,
-        item: `${site.url}/san-pham/${product.slug}/`,
-      },
-    ],
-  };
-
   return (
     <div className="container-page py-8 lg:py-12">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdDuongDan) }}
       />
 
       <Breadcrumbs
@@ -277,7 +248,7 @@ export default async function ProductPage(props: Props) {
           ...(category
             ? [{ label: category.name, href: `/danh-muc/${category.slug}/` }]
             : []),
-          { label: product.ten },
+          { label: `${product.hang} ${product.ten}` },
         ]}
       />
 
@@ -385,6 +356,8 @@ export default async function ProductPage(props: Props) {
           </div>
         </section>
       )}
+
+      <BaiVietNhacToi duongDan={`/san-pham/${product.slug}/`} />
 
       {/* Nút Messenger + Zalo nổi trên di động đã gộp vào nút chat chung
           (ai-chatbox/nut-noi.tsx) — ba nút xếp chồng che mất nút "Thêm vào giỏ hàng". */}
