@@ -22,7 +22,7 @@
       "short": "Tai nghe",
       "icon": "tai-nghe",
       "blurb": "Tai nghe chụp tai, in-ear và soundcard.",
-      "soLuong": 12
+      "soLuong": 11
     },
     {
       "slug": "pad-chuot",
@@ -30,7 +30,7 @@
       "short": "Pad chuột",
       "icon": "pad-chuot",
       "blurb": "Pad vải, pad cỡ lớn và pad chơi game — hàng mới và hàng cũ.",
-      "soLuong": 4
+      "soLuong": 3
     },
     {
       "slug": "phu-kien",
@@ -1240,7 +1240,7 @@
       "tinhTrang": "Mới, nguyên seal",
       "nhomTinhTrang": "moi",
       "diaDiem": "Đà Nẵng",
-      "soLuong": 17,
+      "soLuong": 15,
       "note": "Khi mua sẽ nhận được hàng NEWSEAL, shop chỉ mở ra chụp ảnh demo",
       "anh": "/products/akko-s9-ultra/01.webp?v=7badd308",
       "anhs": [
@@ -1260,7 +1260,7 @@
       "tinhTrang": "Mới, nguyên seal",
       "nhomTinhTrang": "moi",
       "diaDiem": "Đà Nẵng",
-      "soLuong": 38,
+      "soLuong": 37,
       "mau": "#c2185b",
       "phanLoai": [
         {
@@ -1278,7 +1278,7 @@
           "gia": 500000,
           "tinhTrang": "Mới, nguyên seal",
           "nhomTinhTrang": "moi",
-          "soLuong": 17,
+          "soLuong": 16,
           "anh": "/products/hyperx-earbuds-2/do/01.webp?v=e021b6c0"
         }
       ],
@@ -1544,24 +1544,6 @@
       "anh": "/products/atk-n9-ultra-nobox/cam/01.webp?v=c29114ae"
     },
     {
-      "id": "misheng-gemini",
-      "slug": "misheng-gemini",
-      "ten": "Gemini",
-      "hang": "Misheng",
-      "danhMuc": "tai-nghe",
-      "gia": 300000,
-      "tinhTrang": "Cũ · đủ hộp",
-      "nhomTinhTrang": "cu",
-      "diaDiem": "Đà Nẵng",
-      "soLuong": 1,
-      "anh": "/products/misheng-gemini/01.webp?v=e548a618",
-      "anhs": [
-        "/products/misheng-gemini/01.webp?v=e548a618",
-        "/products/misheng-gemini/02.webp?v=bb695e93"
-      ],
-      "mau": "#1f2937"
-    },
-    {
       "id": "atk-99g",
       "slug": "atk-99g",
       "ten": "99G",
@@ -1624,20 +1606,6 @@
         "/products/aimstar-overload-kinh/02.webp?v=93579689"
       ],
       "mau": "#b45309"
-    },
-    {
-      "id": "zowie-h-sr-se-rouge-ii",
-      "slug": "zowie-h-sr-se-rouge-ii",
-      "ten": "H-SR-SE ROUGE II",
-      "hang": "Zowie",
-      "danhMuc": "pad-chuot",
-      "gia": 600000,
-      "tinhTrang": "Cũ · không hộp",
-      "nhomTinhTrang": "cu",
-      "diaDiem": "Đà Nẵng",
-      "soLuong": 1,
-      "anh": "/products/zowie-h-sr-se-rouge-ii/01.webp?v=6c81c90c",
-      "mau": "#0d9488"
     },
     {
       "id": "atk-love-keycap",

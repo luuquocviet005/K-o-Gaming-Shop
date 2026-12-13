@@ -1,6 +1,30 @@
 {
   "daBan": [
     {
+      "slug": "misheng-gemini",
+      "ten": "Gemini",
+      "hang": "Misheng",
+      "danhMuc": "tai-nghe",
+      "gia": 300000,
+      "tinhTrang": "Cũ · đủ hộp",
+      "nhomTinhTrang": "cu",
+      "anh": "/products/misheng-gemini/01.webp?v=e548a618",
+      "mau": "#1f2937",
+      "banLuc": "2026-12-13"
+    },
+    {
+      "slug": "zowie-h-sr-se-rouge-ii",
+      "ten": "H-SR-SE ROUGE II",
+      "hang": "Zowie",
+      "danhMuc": "pad-chuot",
+      "gia": 600000,
+      "tinhTrang": "Cũ · không hộp",
+      "nhomTinhTrang": "cu",
+      "anh": "/products/zowie-h-sr-se-rouge-ii/01.webp?v=6c81c90c",
+      "mau": "#0d9488",
+      "banLuc": "2026-12-13"
+    },
+    {
       "slug": "geonworks-venom60-rgb",
       "ten": "Venom60 RGB",
       "hang": "GEONWORKS",
