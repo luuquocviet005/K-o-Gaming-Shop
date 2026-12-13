@@ -14,7 +14,7 @@
       "short": "Bàn phím",
       "icon": "ban-phim",
       "blurb": "Bàn phím cơ, bàn phím HE, kit và case rời.",
-      "soLuong": 18
+      "soLuong": 20
     },
     {
       "slug": "tai-nghe",
@@ -1230,6 +1230,42 @@
         }
       ],
       "anh": "/products/atk-rs6-air-nobox/xanh/01.webp?v=c8a646c4"
+    },
+    {
+      "id": "everglide-kit-mach-ae64-pro",
+      "slug": "everglide-kit-mach-ae64-pro",
+      "ten": "Kit Mạch AE64 Pro",
+      "hang": "Everglide",
+      "danhMuc": "ban-phim",
+      "gia": 500000,
+      "tinhTrang": "",
+      "nhomTinhTrang": "khac",
+      "diaDiem": "Đà Nẵng",
+      "soLuong": 1,
+      "note": "plate alu",
+      "anh": "/products/everglide-kit-mach-ae64-pro/01.webp?v=338a0b35",
+      "mau": "#b45309"
+    },
+    {
+      "id": "custom-flux60-he",
+      "slug": "custom-flux60-he",
+      "ten": "Flux60 HE",
+      "hang": "Custom",
+      "danhMuc": "ban-phim",
+      "gia": 8000000,
+      "tinhTrang": "",
+      "nhomTinhTrang": "khac",
+      "diaDiem": "Đà Nẵng",
+      "soLuong": 1,
+      "moTa": "Case: Stars60\nMạch: Flux60 (babao60)\nSwitch: WS Flux Ocean Whisper\nKeycap: Fallen Angel",
+      "anh": "/products/custom-flux60-he/01.webp?v=ef4474be",
+      "anhs": [
+        "/products/custom-flux60-he/01.webp?v=ef4474be",
+        "/products/custom-flux60-he/02.webp?v=0b4a5fb9",
+        "/products/custom-flux60-he/03.webp?v=62d30ae9",
+        "/products/custom-flux60-he/04.webp?v=34f5ebcf"
+      ],
+      "mau": "#1f2937"
     },
     {
       "id": "akko-s9-ultra",
