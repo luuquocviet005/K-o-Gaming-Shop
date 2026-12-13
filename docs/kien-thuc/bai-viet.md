@@ -58,14 +58,16 @@ Frontmatter sai, `#`, link sai dạng thì `src/lib/bai-viet.ts` ném lỗi ngay
   Không import `@/` hay Next trong file này: script kiểm tra nạp thẳng bằng Node.
 - `src/components/noi-dung-bai.tsx` dựng khối thành phần tử React.
 - Trang: `src/app/bai-viet/page.tsx` (danh sách) và `[slug]/page.tsx` (metadata,
-  canonical, openGraph, breadcrumb, JSON-LD `Article`, "Bài liên quan" = 3 bài
+  canonical, openGraph, breadcrumb (JSON-LD do component `Breadcrumbs` sinh), JSON-LD `Article`, "Bài liên quan" = 3 bài
   mới nhất khác).
 - Chưa có bài nào: danh sách `noindex`, không vào sitemap, chân trang không có
   link "Bài viết". `output: "export"` không cho `generateStaticParams` rỗng nên
   sinh trang giữ chỗ `/bai-viet/chua-co-bai/` (`noindex`, không ai link tới);
   có bài đầu tiên là trang đó tự mất.
 - Có bài: danh sách và từng bài vào `sitemap.xml`, chân trang mục "Hỗ trợ" có
-  link "Bài viết". Header là component client nên không có link ở đó.
+  link "Bài viết". Bài link tới danh mục/hãng/món nào thì trang đó tự hiện
+  link ngược về bài (`components/bai-viet-nhac-toi.tsx`), nên mỗi bài nên có
+  link tới danh mục và hãng đúng chủ đề. Header là component client nên không có link ở đó.
 
 ## Còn dở
 - Bài liên quan chưa chọn theo chủ đề, chỉ lấy bài mới nhất.

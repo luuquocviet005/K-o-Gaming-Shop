@@ -5,6 +5,7 @@ import { TU_VAN_DANH_MUC } from "@/lib/tu-van-danh-muc";
 import { categories, getCategory, gioiThieuNhom, productsByCategory, toCard } from "@/lib/products";
 import { site, ANH_CHIA_SE, anhDayDu, anhChiaSeSanPham } from "@/lib/site";
 import { Breadcrumbs } from "@/components/breadcrumbs";
+import { BaiVietNhacToi } from "@/components/bai-viet-nhac-toi";
 import { ProductBrowser } from "@/components/product-browser";
 import { CategoryIcon } from "@/components/icons";
 
@@ -156,6 +157,8 @@ export default async function CategoryPage(props: Props) {
           </div>
         </section>
       )}
+
+      <BaiVietNhacToi duongDan={`/danh-muc/${category.slug}/`} />
     </div>
   );
 }
