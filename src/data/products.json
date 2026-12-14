@@ -14,7 +14,7 @@
       "short": "Bàn phím",
       "icon": "ban-phim",
       "blurb": "Bàn phím cơ, bàn phím HE, kit và case rời.",
-      "soLuong": 20
+      "soLuong": 19
     },
     {
       "slug": "tai-nghe",
@@ -956,7 +956,7 @@
       "tinhTrang": "New + 2nd",
       "nhomTinhTrang": "khac",
       "diaDiem": "Đà Nẵng",
-      "soLuong": 3,
+      "soLuong": 2,
       "mau": "#0f172a",
       "phanLoai": [
         {
@@ -965,7 +965,7 @@
           "gia": 500000,
           "tinhTrang": "New + 2nd",
           "nhomTinhTrang": "khac",
-          "soLuong": 2,
+          "soLuong": 1,
           "anh": "/products/fgg-mad60-v2/den-new/01.webp?v=82437333",
           "anhs": [
             "/products/fgg-mad60-v2/den-new/01.webp?v=82437333",
@@ -1141,38 +1141,6 @@
           "anhs": [
             "/products/fgg-mad68-r/01.webp?v=80b79eb6",
             "/products/fgg-mad68-r/02.webp?v=b970cb15"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "corsair-k70-rgb-pro",
-      "slug": "corsair-k70-rgb-pro",
-      "ten": "K70 RGB Pro",
-      "hang": "Corsair",
-      "danhMuc": "ban-phim",
-      "gia": 1600000,
-      "tinhTrang": "Cũ",
-      "nhomTinhTrang": "cu",
-      "diaDiem": "Đà Nẵng",
-      "soLuong": 1,
-      "note": "Bảo hành : 22/5/2028",
-      "anh": "/products/corsair-k70-rgb-pro/01.webp?v=84fcadbe",
-      "mau": "#dc2626",
-      "phanLoai": [
-        {
-          "id": "den-cherry-mx-silent-red",
-          "ten": "Đen Cherry MX Silent Red",
-          "gia": 1600000,
-          "tinhTrang": "Cũ",
-          "nhomTinhTrang": "cu",
-          "soLuong": 1,
-          "note": "Bảo hành : 22/5/2028",
-          "anh": "/products/corsair-k70-rgb-pro/01.webp?v=84fcadbe",
-          "anhs": [
-            "/products/corsair-k70-rgb-pro/01.webp?v=84fcadbe",
-            "/products/corsair-k70-rgb-pro/02.webp?v=9c056680",
-            "/products/corsair-k70-rgb-pro/03.webp?v=63205508"
           ]
         }
       ]

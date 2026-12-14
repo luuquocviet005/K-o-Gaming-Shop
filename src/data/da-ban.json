@@ -1,6 +1,18 @@
 {
   "daBan": [
     {
+      "slug": "corsair-k70-rgb-pro",
+      "ten": "K70 RGB Pro",
+      "hang": "Corsair",
+      "danhMuc": "ban-phim",
+      "gia": 1600000,
+      "tinhTrang": "Cũ",
+      "nhomTinhTrang": "cu",
+      "anh": "/products/corsair-k70-rgb-pro/01.webp?v=84fcadbe",
+      "mau": "#dc2626",
+      "banLuc": "2026-12-14"
+    },
+    {
       "slug": "misheng-gemini",
       "ten": "Gemini",
       "hang": "Misheng",
