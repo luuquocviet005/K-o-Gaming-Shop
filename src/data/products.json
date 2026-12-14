@@ -956,22 +956,9 @@
       "tinhTrang": "New + 2nd",
       "nhomTinhTrang": "khac",
       "diaDiem": "Đà Nẵng",
-      "soLuong": 2,
+      "soLuong": 1,
       "mau": "#0f172a",
       "phanLoai": [
-        {
-          "id": "den-new",
-          "ten": "Đen (new)",
-          "gia": 500000,
-          "tinhTrang": "New + 2nd",
-          "nhomTinhTrang": "khac",
-          "soLuong": 1,
-          "anh": "/products/fgg-mad60-v2/den-new/01.webp?v=82437333",
-          "anhs": [
-            "/products/fgg-mad60-v2/den-new/01.webp?v=82437333",
-            "/products/fgg-mad60-v2/den-new/02.webp?v=02043e0a"
-          ]
-        },
         {
           "id": "trang",
           "ten": "Trắng",
@@ -996,7 +983,7 @@
           "anh": "/products/fgg-mad60-v2/trang-new/01.webp?v=29d0fc6b"
         }
       ],
-      "anh": "/products/fgg-mad60-v2/den-new/01.webp?v=82437333"
+      "anh": "/products/fgg-mad60-v2/trang/01.webp?v=e09abec9"
     },
     {
       "id": "hm-lab-kit-hm64z",
