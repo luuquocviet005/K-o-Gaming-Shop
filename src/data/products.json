@@ -22,7 +22,7 @@
       "short": "Tai nghe",
       "icon": "tai-nghe",
       "blurb": "Tai nghe chụp tai, in-ear và soundcard.",
-      "soLuong": 11
+      "soLuong": 13
     },
     {
       "slug": "pad-chuot",
@@ -540,23 +540,9 @@
       "tinhTrang": "Cũ · đủ hộp",
       "nhomTinhTrang": "cu",
       "diaDiem": "Đà Nẵng",
-      "soLuong": 2,
+      "soLuong": 1,
       "mau": "#4338ca",
       "phanLoai": [
-        {
-          "id": "trang",
-          "ten": "Trắng",
-          "gia": 1050000,
-          "tinhTrang": "Cũ · đủ hộp",
-          "nhomTinhTrang": "cu",
-          "soLuong": 1,
-          "anh": "/products/atk-zero-trang-tim/trang/01.webp?v=44637f95",
-          "anhs": [
-            "/products/atk-zero-trang-tim/trang/01.webp?v=44637f95",
-            "/products/atk-zero-trang-tim/trang/02.webp?v=6d18cd53",
-            "/products/atk-zero-trang-tim/trang/03.webp?v=da3ea53c"
-          ]
-        },
         {
           "id": "tim",
           "ten": "Tím",
@@ -572,7 +558,7 @@
           ]
         }
       ],
-      "anh": "/products/atk-zero-trang-tim/trang/01.webp?v=44637f95"
+      "anh": "/products/atk-zero-trang-tim/tim/01.webp?v=f78b757e"
     },
     {
       "id": "atk-a9-ultra-max",
@@ -697,18 +683,18 @@
       "anh": "/products/atk-ghost-ultimate-nobox/den/01.webp?v=960601ce"
     },
     {
-      "id": "logitech-superstrike-x3",
-      "slug": "logitech-superstrike-x3",
-      "ten": "SuperStrike X3",
+      "id": "logitech-g-pro-x3-superstrike",
+      "slug": "logitech-g-pro-x3-superstrike",
+      "ten": "G Pro X3 SuperStrike",
       "hang": "Logitech",
       "danhMuc": "chuot",
       "gia": 3500000,
-      "tinhTrang": "",
-      "nhomTinhTrang": "khac",
+      "tinhTrang": "Cũ",
+      "nhomTinhTrang": "cu",
       "diaDiem": "Đà Nẵng",
       "soLuong": 1,
       "note": "Bảo hành : 22/11/2028",
-      "anh": "/products/logitech-superstrike-x3/01.webp?v=c1b3e812",
+      "anh": "/products/logitech-g-pro-x3-superstrike/01.webp?v=c1b3e812",
       "mau": "#7c3aed"
     },
     {
@@ -1535,6 +1521,32 @@
         }
       ],
       "anh": "/products/atk-n9-ultra-nobox/cam/01.webp?v=c29114ae"
+    },
+    {
+      "id": "hyperx-soundcard-cloud-3",
+      "slug": "hyperx-soundcard-cloud-3",
+      "ten": "Soundcard cloud 3",
+      "hang": "HyperX",
+      "danhMuc": "tai-nghe",
+      "gia": 450000,
+      "tinhTrang": "Cũ · không hộp",
+      "nhomTinhTrang": "cu",
+      "diaDiem": "Đà Nẵng",
+      "soLuong": 1,
+      "mau": "#c2185b"
+    },
+    {
+      "id": "atk-n9-pro",
+      "slug": "atk-n9-pro",
+      "ten": "N9 Pro",
+      "hang": "ATK",
+      "danhMuc": "tai-nghe",
+      "gia": 500000,
+      "tinhTrang": "Cũ · đủ hộp",
+      "nhomTinhTrang": "cu",
+      "diaDiem": "Đà Nẵng",
+      "soLuong": 1,
+      "mau": "#4338ca"
     },
     {
       "id": "atk-99g",

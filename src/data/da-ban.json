@@ -1,6 +1,18 @@
 {
   "daBan": [
     {
+      "slug": "logitech-superstrike-x3",
+      "ten": "SuperStrike X3",
+      "hang": "Logitech",
+      "danhMuc": "chuot",
+      "gia": 3500000,
+      "tinhTrang": "",
+      "nhomTinhTrang": "khac",
+      "anh": "/products/logitech-superstrike-x3/01.webp?v=c1b3e812",
+      "mau": "#7c3aed",
+      "banLuc": "2026-12-15"
+    },
+    {
       "slug": "corsair-k70-rgb-pro",
       "ten": "K70 RGB Pro",
       "hang": "Corsair",
