@@ -1,6 +1,18 @@
 {
   "daBan": [
     {
+      "slug": "atk-rs6-air-nobox",
+      "ten": "RS6 Air nobox",
+      "hang": "ATK",
+      "danhMuc": "ban-phim",
+      "gia": 1000000,
+      "tinhTrang": "Cũ · không hộp",
+      "nhomTinhTrang": "cu",
+      "anh": "/products/atk-rs6-air-nobox/xanh/01.webp?v=c8a646c4",
+      "mau": "#4338ca",
+      "banLuc": "2026-12-16"
+    },
+    {
       "slug": "logitech-superstrike-x3",
       "ten": "SuperStrike X3",
       "hang": "Logitech",
