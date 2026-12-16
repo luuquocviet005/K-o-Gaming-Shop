@@ -14,7 +14,7 @@
       "short": "Bàn phím",
       "icon": "ban-phim",
       "blurb": "Bàn phím cơ, bàn phím HE, kit và case rời.",
-      "soLuong": 19
+      "soLuong": 20
     },
     {
       "slug": "tai-nghe",
@@ -1224,6 +1224,21 @@
       "mau": "#1f2937"
     },
     {
+      "id": "ajazz-mk87",
+      "slug": "ajazz-mk87",
+      "ten": "MK87",
+      "hang": "Ajazz",
+      "danhMuc": "ban-phim",
+      "gia": 550000,
+      "tinhTrang": "Cũ · đủ hộp",
+      "nhomTinhTrang": "cu",
+      "diaDiem": "Đà Nẵng",
+      "soLuong": 1,
+      "moTa": "Switch: Outemu Silent Peach\n3 mode",
+      "anh": "/products/ajazz-mk87/01.webp?v=d762727d",
+      "mau": "#0ea5e9"
+    },
+    {
       "id": "akko-s9-ultra",
       "slug": "akko-s9-ultra",
       "ten": "S9 Ultra",
@@ -1547,6 +1562,7 @@
       "nhomTinhTrang": "cu",
       "diaDiem": "Đà Nẵng",
       "soLuong": 1,
+      "anh": "/products/hyperx-soundcard-cloud-3/01.webp?v=83d78c1b",
       "mau": "#c2185b"
     },
     {
@@ -1560,6 +1576,12 @@
       "nhomTinhTrang": "cu",
       "diaDiem": "Đà Nẵng",
       "soLuong": 1,
+      "anh": "/products/atk-n9-pro/01.webp?v=2ae50d82",
+      "anhs": [
+        "/products/atk-n9-pro/01.webp?v=2ae50d82",
+        "/products/atk-n9-pro/02.webp?v=8645f574",
+        "/products/atk-n9-pro/03.webp?v=bef44dc1"
+      ],
       "mau": "#4338ca"
     },
     {
