@@ -1,6 +1,30 @@
 {
   "daBan": [
     {
+      "slug": "finalmouse-tarik",
+      "ten": "Tarik",
+      "hang": "FinalMouse",
+      "danhMuc": "chuot",
+      "gia": 2500000,
+      "tinhTrang": "Cũ · đủ hộp",
+      "nhomTinhTrang": "cu",
+      "anh": "/products/finalmouse-tarik/01.webp?v=eaf3829c",
+      "mau": "#7c3aed",
+      "banLuc": "2026-12-18"
+    },
+    {
+      "slug": "atk-x1-ultimate-v1-nobox",
+      "ten": "X1 Ultimate v1 nobox",
+      "hang": "ATK",
+      "danhMuc": "chuot",
+      "gia": 600000,
+      "tinhTrang": "Cũ · không hộp",
+      "nhomTinhTrang": "cu",
+      "anh": "/products/atk-x1-ultimate-v1-nobox/trang/01.webp?v=a5921f95",
+      "mau": "#4338ca",
+      "banLuc": "2026-12-18"
+    },
+    {
       "slug": "atk-rs6-air-nobox",
       "ten": "RS6 Air nobox",
       "hang": "ATK",
