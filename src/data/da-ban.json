@@ -1,6 +1,18 @@
 {
   "daBan": [
     {
+      "slug": "atk-edge63-ultimate",
+      "ten": "Edge63 Ultimate",
+      "hang": "ATK",
+      "danhMuc": "ban-phim",
+      "gia": 2500000,
+      "tinhTrang": "Cũ · đủ hộp",
+      "nhomTinhTrang": "cu",
+      "anh": "/products/atk-edge63-ultimate/leviatan/01.webp?v=a86c14fb",
+      "mau": "#4338ca",
+      "banLuc": "2026-12-21"
+    },
+    {
       "slug": "finalmouse-tarik",
       "ten": "Tarik",
       "hang": "FinalMouse",

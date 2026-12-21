@@ -6,7 +6,7 @@
       "short": "Chuột",
       "icon": "chuot",
       "blurb": "Chuột gaming hàng cũ và hàng mới — mô tả đúng tình trạng, không tô hồng.",
-      "soLuong": 22
+      "soLuong": 23
     },
     {
       "slug": "ban-phim",
@@ -14,7 +14,7 @@
       "short": "Bàn phím",
       "icon": "ban-phim",
       "blurb": "Bàn phím cơ, bàn phím HE, kit và case rời.",
-      "soLuong": 22
+      "soLuong": 21
     },
     {
       "slug": "tai-nghe",
@@ -686,6 +686,31 @@
       "mau": "#1f2937"
     },
     {
+      "id": "atk-f1-ultimate-v3-newseal",
+      "slug": "atk-f1-ultimate-v3-newseal",
+      "ten": "F1 Ultimate v3 Newseal",
+      "hang": "ATK",
+      "danhMuc": "chuot",
+      "gia": 1250000,
+      "tinhTrang": "Mới, nguyên seal",
+      "nhomTinhTrang": "moi",
+      "diaDiem": "Đà Nẵng",
+      "soLuong": 1,
+      "mau": "#4338ca",
+      "phanLoai": [
+        {
+          "id": "hong",
+          "ten": "Hồng",
+          "gia": 1250000,
+          "tinhTrang": "Mới, nguyên seal",
+          "nhomTinhTrang": "moi",
+          "soLuong": 1,
+          "anh": "/products/atk-f1-ultimate-v3-newseal/hong/01.webp?v=362db4e5"
+        }
+      ],
+      "anh": "/products/atk-f1-ultimate-v3-newseal/hong/01.webp?v=362db4e5"
+    },
+    {
       "id": "akko-air-01",
       "slug": "akko-air-01",
       "ten": "Air 01",
@@ -836,46 +861,6 @@
         "/products/atk-rs6-aspas/05.webp?v=e9d0d7aa"
       ],
       "mau": "#4338ca"
-    },
-    {
-      "id": "atk-edge63-ultimate",
-      "slug": "atk-edge63-ultimate",
-      "ten": "Edge63 Ultimate",
-      "hang": "ATK",
-      "danhMuc": "ban-phim",
-      "gia": 2500000,
-      "giaToiDa": 2700000,
-      "tinhTrang": "Cũ · đủ hộp",
-      "nhomTinhTrang": "cu",
-      "diaDiem": "Đà Nẵng",
-      "soLuong": 1,
-      "mau": "#4338ca",
-      "phanLoai": [
-        {
-          "id": "leviatan",
-          "ten": "Leviatan",
-          "gia": 2500000,
-          "tinhTrang": "Cũ · đủ hộp",
-          "nhomTinhTrang": "cu",
-          "soLuong": 1,
-          "anh": "/products/atk-edge63-ultimate/leviatan/01.webp?v=a86c14fb",
-          "anhs": [
-            "/products/atk-edge63-ultimate/leviatan/01.webp?v=a86c14fb",
-            "/products/atk-edge63-ultimate/leviatan/02.webp?v=877726e4",
-            "/products/atk-edge63-ultimate/leviatan/03.webp?v=0045f545"
-          ]
-        },
-        {
-          "id": "hong",
-          "ten": "Hồng",
-          "gia": 2700000,
-          "tinhTrang": "Cũ · đủ hộp",
-          "nhomTinhTrang": "cu",
-          "soLuong": 0,
-          "anh": "/products/atk-edge63-ultimate/hong/01.webp?v=1677f7e4"
-        }
-      ],
-      "anh": "/products/atk-edge63-ultimate/leviatan/01.webp?v=a86c14fb"
     },
     {
       "id": "atk-rs6-ultra",
@@ -1611,7 +1596,7 @@
       "tinhTrang": "Mới",
       "nhomTinhTrang": "moi",
       "diaDiem": "Đà Nẵng",
-      "soLuong": 3,
+      "soLuong": 2,
       "anh": "/products/atk-99g/01.webp?v=9556504e",
       "anhs": [
         "/products/atk-99g/01.webp?v=9556504e",
