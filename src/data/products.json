@@ -14,7 +14,7 @@
       "short": "Bàn phím",
       "icon": "ban-phim",
       "blurb": "Bàn phím cơ, bàn phím HE, kit và case rời.",
-      "soLuong": 19
+      "soLuong": 21
     },
     {
       "slug": "tai-nghe",
@@ -30,7 +30,7 @@
       "short": "Pad chuột",
       "icon": "pad-chuot",
       "blurb": "Pad vải, pad cỡ lớn và pad chơi game — hàng mới và hàng cũ.",
-      "soLuong": 3
+      "soLuong": 4
     },
     {
       "slug": "phu-kien",
@@ -1164,6 +1164,43 @@
       "mau": "#0ea5e9"
     },
     {
+      "id": "atk-rs6-air-aspas",
+      "slug": "atk-rs6-air-aspas",
+      "ten": "RS6 Air Aspas",
+      "hang": "ATK",
+      "danhMuc": "ban-phim",
+      "gia": 1400000,
+      "tinhTrang": "Cũ · đủ hộp",
+      "nhomTinhTrang": "cu",
+      "diaDiem": "Đà Nẵng",
+      "soLuong": 1,
+      "anh": "/products/atk-rs6-air-aspas/01.webp?v=122d26b4",
+      "anhs": [
+        "/products/atk-rs6-air-aspas/01.webp?v=122d26b4",
+        "/products/atk-rs6-air-aspas/02.webp?v=a0c8791e",
+        "/products/atk-rs6-air-aspas/03.webp?v=e29000dc"
+      ],
+      "mau": "#4338ca"
+    },
+    {
+      "id": "atk-rs6-pro",
+      "slug": "atk-rs6-pro",
+      "ten": "RS6 Pro",
+      "hang": "ATK",
+      "danhMuc": "ban-phim",
+      "gia": 1200000,
+      "tinhTrang": "Cũ · đủ hộp",
+      "nhomTinhTrang": "cu",
+      "diaDiem": "Đà Nẵng",
+      "soLuong": 1,
+      "anh": "/products/atk-rs6-pro/01.webp?v=07ad274c",
+      "anhs": [
+        "/products/atk-rs6-pro/01.webp?v=07ad274c",
+        "/products/atk-rs6-pro/02.webp?v=f915f665"
+      ],
+      "mau": "#4338ca"
+    },
+    {
       "id": "akko-s9-ultra",
       "slug": "akko-s9-ultra",
       "ten": "S9 Ultra",
@@ -1572,6 +1609,24 @@
         "/products/aimstar-overload-kinh/02.webp?v=93579689"
       ],
       "mau": "#b45309"
+    },
+    {
+      "id": "x-raypad-aqua-control-zero-xl",
+      "slug": "x-raypad-aqua-control-zero-xl",
+      "ten": "Aqua Control Zero XL",
+      "hang": "X-Raypad",
+      "danhMuc": "pad-chuot",
+      "gia": 400000,
+      "tinhTrang": "Cũ · đủ hộp",
+      "nhomTinhTrang": "cu",
+      "diaDiem": "Đà Nẵng",
+      "soLuong": 1,
+      "anh": "/products/x-raypad-aqua-control-zero-xl/01.webp?v=b255aad8",
+      "anhs": [
+        "/products/x-raypad-aqua-control-zero-xl/01.webp?v=b255aad8",
+        "/products/x-raypad-aqua-control-zero-xl/02.webp?v=3bd318ad"
+      ],
+      "mau": "#334155"
     },
     {
       "id": "atk-love-keycap",
