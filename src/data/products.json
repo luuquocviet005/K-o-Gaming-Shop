@@ -6,7 +6,7 @@
       "short": "Chuột",
       "icon": "chuot",
       "blurb": "Chuột gaming hàng cũ và hàng mới — mô tả đúng tình trạng, không tô hồng.",
-      "soLuong": 21
+      "soLuong": 22
     },
     {
       "slug": "ban-phim",
@@ -14,7 +14,7 @@
       "short": "Bàn phím",
       "icon": "ban-phim",
       "blurb": "Bàn phím cơ, bàn phím HE, kit và case rời.",
-      "soLuong": 21
+      "soLuong": 22
     },
     {
       "slug": "tai-nghe",
@@ -662,6 +662,30 @@
       "mau": "#7c3aed"
     },
     {
+      "id": "angry-miao-am-infinity-mouse-8k",
+      "slug": "angry-miao-am-infinity-mouse-8k",
+      "ten": "AM Infinity Mouse 8K",
+      "hang": "Angry Miao",
+      "danhMuc": "chuot",
+      "gia": 2700000,
+      "tinhTrang": "Cũ · đủ hộp",
+      "nhomTinhTrang": "cu",
+      "diaDiem": "Đà Nẵng",
+      "soLuong": 1,
+      "anh": "/products/angry-miao-am-infinity-mouse-8k/01.webp?v=f708e954",
+      "anhs": [
+        "/products/angry-miao-am-infinity-mouse-8k/01.webp?v=f708e954",
+        "/products/angry-miao-am-infinity-mouse-8k/02.webp?v=823f588c",
+        "/products/angry-miao-am-infinity-mouse-8k/03.webp?v=60ca3f03",
+        "/products/angry-miao-am-infinity-mouse-8k/04.webp?v=e9c705d9",
+        "/products/angry-miao-am-infinity-mouse-8k/05.webp?v=b9b3f95d",
+        "/products/angry-miao-am-infinity-mouse-8k/06.webp?v=eae39bec",
+        "/products/angry-miao-am-infinity-mouse-8k/07.webp?v=6d587f89",
+        "/products/angry-miao-am-infinity-mouse-8k/08.webp?v=8aff1a35"
+      ],
+      "mau": "#1f2937"
+    },
+    {
       "id": "akko-air-01",
       "slug": "akko-air-01",
       "ten": "Air 01",
@@ -852,6 +876,37 @@
         }
       ],
       "anh": "/products/atk-edge63-ultimate/leviatan/01.webp?v=a86c14fb"
+    },
+    {
+      "id": "atk-rs6-ultra",
+      "slug": "atk-rs6-ultra",
+      "ten": "Rs6 Ultra",
+      "hang": "ATK",
+      "danhMuc": "ban-phim",
+      "gia": 1200000,
+      "tinhTrang": "Cũ · đủ hộp",
+      "nhomTinhTrang": "cu",
+      "diaDiem": "Đà Nẵng",
+      "soLuong": 1,
+      "note": "lỗi led, led nhảy",
+      "mau": "#4338ca",
+      "phanLoai": [
+        {
+          "id": "hong",
+          "ten": "Hồng",
+          "gia": 1200000,
+          "tinhTrang": "Cũ · đủ hộp",
+          "nhomTinhTrang": "cu",
+          "soLuong": 1,
+          "note": "lỗi led, led nhảy",
+          "anh": "/products/atk-rs6-ultra/hong/01.webp?v=b08e381e",
+          "anhs": [
+            "/products/atk-rs6-ultra/hong/01.webp?v=b08e381e",
+            "/products/atk-rs6-ultra/hong/02.webp?v=4ea99ea3"
+          ]
+        }
+      ],
+      "anh": "/products/atk-rs6-ultra/hong/01.webp?v=b08e381e"
     },
     {
       "id": "fgg-titan68-turbo",
