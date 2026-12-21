@@ -1626,7 +1626,7 @@
       "ten": "X83 nobox",
       "hang": "ATK",
       "danhMuc": "pad-chuot",
-      "gia": 300000,
+      "gia": 250000,
       "tinhTrang": "Cũ · không hộp",
       "nhomTinhTrang": "cu",
       "diaDiem": "Đà Nẵng",
@@ -1637,12 +1637,16 @@
         {
           "id": "den",
           "ten": "Đen",
-          "gia": 300000,
+          "gia": 250000,
           "tinhTrang": "Cũ · không hộp",
           "nhomTinhTrang": "cu",
           "soLuong": 1,
           "note": "Size : 490-420-4",
-          "anh": "/products/atk-x83-nobox/den/01.webp?v=4b3c24c2"
+          "anh": "/products/atk-x83-nobox/den/01.webp?v=4b3c24c2",
+          "anhs": [
+            "/products/atk-x83-nobox/den/01.webp?v=4b3c24c2",
+            "/products/atk-x83-nobox/den/02.webp?v=b7adbe90"
+          ]
         }
       ],
       "anh": "/products/atk-x83-nobox/den/01.webp?v=4b3c24c2"
