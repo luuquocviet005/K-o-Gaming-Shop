@@ -6,7 +6,7 @@
       "short": "Chuột",
       "icon": "chuot",
       "blurb": "Chuột gaming hàng cũ và hàng mới — mô tả đúng tình trạng, không tô hồng.",
-      "soLuong": 23
+      "soLuong": 22
     },
     {
       "slug": "ban-phim",
@@ -422,43 +422,6 @@
         }
       ],
       "anh": "/products/wl-mouse-beast-g/feirenzai-jw-blue-max/01.webp?v=7bb8863b"
-    },
-    {
-      "id": "atk-ghost-ultimate",
-      "slug": "atk-ghost-ultimate",
-      "ten": "Ghost Ultimate",
-      "hang": "ATK",
-      "danhMuc": "chuot",
-      "gia": 1100000,
-      "tinhTrang": "Cũ · đủ hộp",
-      "nhomTinhTrang": "cu",
-      "diaDiem": "Đà Nẵng",
-      "soLuong": 2,
-      "mau": "#4338ca",
-      "phanLoai": [
-        {
-          "id": "den",
-          "ten": "Đen",
-          "gia": 1100000,
-          "tinhTrang": "Cũ · đủ hộp",
-          "nhomTinhTrang": "cu",
-          "soLuong": 2,
-          "anh": "/products/atk-ghost-ultimate/den/01.webp?v=4a6fb8c0",
-          "anhs": [
-            "/products/atk-ghost-ultimate/den/01.webp?v=4a6fb8c0",
-            "/products/atk-ghost-ultimate/den/02.webp?v=948b7c53",
-            "/products/atk-ghost-ultimate/den/03.webp?v=368cc388",
-            "/products/atk-ghost-ultimate/den/04.webp?v=552d79dd",
-            "/products/atk-ghost-ultimate/den/05.webp?v=344f1483",
-            "/products/atk-ghost-ultimate/den/06.webp?v=2d9da129",
-            "/products/atk-ghost-ultimate/den/07.webp?v=bf11350d",
-            "/products/atk-ghost-ultimate/den/08.webp?v=ee03b1cd",
-            "/products/atk-ghost-ultimate/den/09.webp?v=49e482fe",
-            "/products/atk-ghost-ultimate/den/10.webp?v=73cd26bc"
-          ]
-        }
-      ],
-      "anh": "/products/atk-ghost-ultimate/den/01.webp?v=4a6fb8c0"
     },
     {
       "id": "atk-x1-air-cam",

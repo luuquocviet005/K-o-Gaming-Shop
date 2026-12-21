@@ -13,6 +13,18 @@
       "banLuc": "2026-12-21"
     },
     {
+      "slug": "atk-ghost-ultimate",
+      "ten": "Ghost Ultimate",
+      "hang": "ATK",
+      "danhMuc": "chuot",
+      "gia": 1100000,
+      "tinhTrang": "Cũ · đủ hộp",
+      "nhomTinhTrang": "cu",
+      "anh": "/products/atk-ghost-ultimate/den/01.webp?v=4a6fb8c0",
+      "mau": "#4338ca",
+      "banLuc": "2026-12-21"
+    },
+    {
       "slug": "finalmouse-tarik",
       "ten": "Tarik",
       "hang": "FinalMouse",
