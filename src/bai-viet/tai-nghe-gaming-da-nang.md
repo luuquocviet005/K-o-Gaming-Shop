@@ -22,7 +22,7 @@ Không chắc kiểu nào hợp mình thì cứ qua shop đeo thử cả hai ki�
 
 ### Dưới 700.000đ: tai nghe đầu tiên, soundcard thay thế
 
-- **HyperX Earbuds 2 (500.000đ, mới nguyên seal, còn 37 chiếc, màu Đen và Đỏ):** tai nghe nhét tai rẻ nhất của HyperX ở shop, hợp học sinh cần một con gọn nhẹ để chơi game và nghe nhạc hằng ngày.
+- **HyperX Earbuds 2 (500.000đ, mới nguyên seal, còn hơn 30 chiếc, màu Đen và Đỏ):** tai nghe nhét tai rẻ nhất của HyperX ở shop, hợp học sinh cần một con gọn nhẹ để chơi game và nghe nhạc hằng ngày.
 - **HyperX Earbuds 3 (700.000đ, mới nguyên seal, còn 18 chiếc, màu Đỏ và Đen):** bản mới hơn của dòng Earbuds, là trang tai nghe HyperX được anh em tìm vào nhiều nhất thời gian gần đây. Xem ảnh thật tại [HyperX Earbuds 3](/san-pham/hyperx-earbuds-3/).
 - **Akko S9 Ultra (650.000đ, mới nguyên seal, còn 14 chiếc):** shop chỉ mở 1 chiếc ra chụp ảnh, khách mua nhận hàng nguyên seal.
 - **ATK N9 Pro (500.000đ, cũ đủ hộp)** và **ATK N9 Ultra nobox (600.000đ, cũ không hộp, màu Cam):** mỗi món còn 1 chiếc, hợp anh em muốn đồ ATK mà ngân sách vừa phải.
