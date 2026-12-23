@@ -1,6 +1,18 @@
 {
   "daBan": [
     {
+      "slug": "fgg-titan68-turbo",
+      "ten": "Titan68 Turbo",
+      "hang": "FGG",
+      "danhMuc": "ban-phim",
+      "gia": 700000,
+      "tinhTrang": "Cũ · đủ hộp",
+      "nhomTinhTrang": "cu",
+      "anh": "/products/fgg-titan68-turbo/hong-nhat/01.webp?v=7c8c677c",
+      "mau": "#0f172a",
+      "banLuc": "2026-12-23"
+    },
+    {
       "slug": "atk-edge63-ultimate",
       "ten": "Edge63 Ultimate",
       "hang": "ATK",
