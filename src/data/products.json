@@ -393,6 +393,20 @@
       "mau": "#b45309"
     },
     {
+      "id": "razer-viper-v4-pro",
+      "slug": "razer-viper-v4-pro",
+      "ten": "Viper V4 Pro",
+      "hang": "Razer",
+      "danhMuc": "chuot",
+      "gia": 2500000,
+      "tinhTrang": "Cũ · đủ hộp",
+      "nhomTinhTrang": "cu",
+      "diaDiem": "Đà Nẵng",
+      "soLuong": 1,
+      "note": "Bảo hành : 14/10/2028",
+      "mau": "#4338ca"
+    },
+    {
       "id": "wl-mouse-beast-g",
       "slug": "wl-mouse-beast-g",
       "ten": "Beast G",
@@ -545,40 +559,6 @@
         }
       ],
       "anh": "/products/wl-mouse-beast-x-pro/den/01.webp?v=b2661e66"
-    },
-    {
-      "id": "logitech-g-pro-x2-superstrike",
-      "slug": "logitech-g-pro-x2-superstrike",
-      "ten": "G Pro X2 SuperStrike",
-      "hang": "Logitech",
-      "danhMuc": "chuot",
-      "gia": 2400000,
-      "tinhTrang": "Cũ · đủ hộp",
-      "nhomTinhTrang": "cu",
-      "diaDiem": "Đà Nẵng",
-      "soLuong": 1,
-      "note": "Bảo hành hãng : 27/6/2028",
-      "mau": "#7c3aed",
-      "phanLoai": [
-        {
-          "id": "trang",
-          "ten": "Trắng",
-          "gia": 2400000,
-          "tinhTrang": "Cũ · đủ hộp",
-          "nhomTinhTrang": "cu",
-          "soLuong": 1,
-          "note": "Bảo hành hãng : 27/6/2028",
-          "anh": "/products/logitech-g-pro-x2-superstrike/trang/01.webp?v=1e6d8628",
-          "anhs": [
-            "/products/logitech-g-pro-x2-superstrike/trang/01.webp?v=1e6d8628",
-            "/products/logitech-g-pro-x2-superstrike/trang/02.webp?v=b3af7d83",
-            "/products/logitech-g-pro-x2-superstrike/trang/03.webp?v=d92a9d6e",
-            "/products/logitech-g-pro-x2-superstrike/trang/04.webp?v=5eabc748",
-            "/products/logitech-g-pro-x2-superstrike/trang/05.webp?v=7cc460a7"
-          ]
-        }
-      ],
-      "anh": "/products/logitech-g-pro-x2-superstrike/trang/01.webp?v=1e6d8628"
     },
     {
       "id": "atk-ghost-ultimate-nobox",
