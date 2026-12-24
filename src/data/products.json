@@ -404,7 +404,24 @@
       "diaDiem": "Đà Nẵng",
       "soLuong": 1,
       "note": "Bảo hành : 14/10/2028",
-      "mau": "#4338ca"
+      "mau": "#4338ca",
+      "phanLoai": [
+        {
+          "id": "den",
+          "ten": "Đen",
+          "gia": 2500000,
+          "tinhTrang": "Cũ · đủ hộp",
+          "nhomTinhTrang": "cu",
+          "soLuong": 1,
+          "note": "Bảo hành : 14/10/2028",
+          "anh": "/products/razer-viper-v4-pro/den/01.webp?v=0191a030",
+          "anhs": [
+            "/products/razer-viper-v4-pro/den/01.webp?v=0191a030",
+            "/products/razer-viper-v4-pro/den/02.webp?v=126d66f4"
+          ]
+        }
+      ],
+      "anh": "/products/razer-viper-v4-pro/den/01.webp?v=0191a030"
     },
     {
       "id": "wl-mouse-beast-g",
