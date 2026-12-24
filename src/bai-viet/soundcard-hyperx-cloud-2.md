@@ -2,11 +2,12 @@
 title: "Soundcard HyperX Cloud 2: dùng làm gì, có nên mua?"
 description: Soundcard HyperX Cloud 2 làm được gì, khác soundcard Cloud 3 ra sao, mất hay hỏng thì mua lẻ ở đâu. Giá thật ở Kẹo Gaming Gear, qua shop cắm thử.
 date: 2026-12-17
+updated: 2026-12-24
 keyword: soundcard hyperx cloud 2
 ---
 **Soundcard HyperX Cloud 2** là hộp điều khiển cắm cổng USB đi kèm tai nghe HyperX Cloud 2. Nó vừa là card âm thanh rời (có chip xử lý riêng), vừa là chỗ bật tắt giả lập 7.1, chỉnh âm lượng tai nghe, âm lượng mic và tắt mic. Mất hay hỏng cái hộp này thì tai nghe vẫn nghe được qua jack 3.5mm, nhưng mất 7.1 và mấy nút chỉnh tiện tay. Kẹo Gaming Gear đang có 1 chiếc soundcard Cloud 2 không hộp giá 400.000đ và 1 chiếc soundcard Cloud 3 cũ giá 450.000đ.
 
-Giá và số lượng trong bài lấy từ trang từng món trên web ngày 17/12/2026. Mỗi loại chỉ còn 1 chiếc nên còn hay hết luôn xem ở trang món.
+Giá và số lượng trong bài lấy từ trang từng món trên web ngày 24/12/2026. Mỗi loại chỉ còn 1 chiếc nên còn hay hết luôn xem ở trang món.
 
 ## Soundcard Cloud 2 làm được gì
 
@@ -67,4 +68,4 @@ Soundcard là món nhỏ nhưng hay hỏng ở dây và jack. Khi cầm một ch
 - **[Soundcard HyperX Cloud 3](/san-pham/hyperx-soundcard-cloud-3/)**: 450.000đ, cũ không hộp, còn 1 chiếc. Hợp anh em dùng Cloud 3 hoặc cần đầu USB-C.
 - Muốn mua luôn cả bộ: **[tai nghe HyperX Cloud 2](/san-pham/hyperx-cloud-2/)** mới nguyên seal, bản Trắng 1.500.000đ còn 8 chiếc (bản Đỏ 1.400.000đ đang hết), trong hộp đã có sẵn soundcard.
 
-Xem thêm các món khác của [HyperX](/hang/hyperx/) hoặc cả [danh mục tai nghe gaming](/danh-muc/tai-nghe/) để so giá. Muốn giữ món hay hẹn giờ qua cắm thử, anh em nhắn shop qua trang [liên hệ Kẹo Gaming Gear](/lien-he/).
+Xem thêm các món khác của [HyperX](/hang/hyperx/) hoặc cả [danh mục tai nghe gaming](/danh-muc/tai-nghe/) để so giá, hoặc đọc bài [chọn tai nghe gaming ở Đà Nẵng](/bai-viet/tai-nghe-gaming-da-nang/) nếu chưa chốt mẫu nào. Muốn giữ món hay hẹn giờ qua cắm thử, anh em nhắn shop qua trang [liên hệ Kẹo Gaming Gear](/lien-he/).

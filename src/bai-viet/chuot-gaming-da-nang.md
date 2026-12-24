@@ -1,12 +1,13 @@
 ---
 title: "Chuột gaming Đà Nẵng: chọn chuột mới, cũ chuẩn giá"
-description: Mua chuột gaming Đà Nẵng từ 250k tại Kẹo Gaming Gear: 23 mẫu mới và cũ của ATK, Logitech, WL Mouse, qua cầm thử trước khi trả tiền, bảo hành 1 tháng.
+description: Mua chuột gaming Đà Nẵng từ 250k tại Kẹo Gaming Gear: 22 mẫu mới và cũ của ATK, Razer, WL Mouse, qua cầm thử trước khi trả tiền, bảo hành 1 tháng.
 date: 2026-12-14
+updated: 2026-12-24
 keyword: chuột gaming đà nẵng
 ---
-Đang tìm **chuột gaming Đà Nẵng** mà không muốn mua mò trên mạng? Kẹo Gaming Gear hiện có 23 mẫu chuột từ 8 hãng (ATK, Logitech, WL Mouse, FinalMouse, Razer, Aula, SmailWolf, Xingmeng), cả hàng mới lẫn hàng cũ, giá từ 250.000đ đến 3.500.000đ. Anh em ở Đà Nẵng qua shop cầm thử, click, rê trên pad rồi mới trả tiền, mọi món đều bảo hành 1 tháng.
+Đang tìm **chuột gaming Đà Nẵng** mà không muốn mua mò trên mạng? Kẹo Gaming Gear hiện có 22 mẫu chuột từ 8 hãng (ATK, Razer, WL Mouse, Logitech, Angry Miao, Aula, SmailWolf, Xingmeng), cả hàng mới lẫn hàng cũ, giá từ 250.000đ đến 3.500.000đ. Anh em ở Đà Nẵng qua shop cầm thử, click, rê trên pad rồi mới trả tiền, mọi món đều bảo hành 1 tháng.
 
-Giá và số lượng trong bài lấy từ [danh mục chuột gaming](/danh-muc/chuot/) ngày 14/12/2026. Hàng cũ thường chỉ có 1, 2 con, nên giá mới nhất và món còn hay hết luôn nằm trên trang từng món.
+Giá và số lượng trong bài lấy từ [danh mục chuột gaming](/danh-muc/chuot/) ngày 24/12/2026. Hàng cũ thường chỉ có 1, 2 con, nên giá mới nhất và món còn hay hết luôn nằm trên trang từng món.
 
 ## Chọn chuột gaming theo tầm giá
 
@@ -16,20 +17,20 @@ Cách nhanh nhất là khoanh ngân sách trước, rồi mới tới hình dán
 
 Mới chuyển từ chuột văn phòng sang chuột gaming, hoặc cần một con dự phòng mang ra quán net, thì tầm này là đủ:
 
-- **SmailWolf M3 (250.000đ, hàng mới, còn 3 con):** mẫu được anh em tìm nhiều trên Google thời gian gần đây, giá mềm nhất shop. Xem ảnh thật tại [SmailWolf M3](/san-pham/smailwolf-m3/).
-- **Aula SC311 (250.000đ, mới) và Xingmeng Zero 1 se (250.000đ, mới, còn 9 con):** cùng tầm giá, khác dáng cầm, nên qua cầm cả hai rồi chọn con vừa tay.
+- **SmailWolf M3 (250.000đ, hàng mới, còn 1 con):** mẫu được anh em tìm nhiều trên Google thời gian gần đây, giá mềm nhất shop. Xem ảnh thật tại [SmailWolf M3](/san-pham/smailwolf-m3/).
+- **Aula SC311 (250.000đ, mới) và Xingmeng Zero 1 se (250.000đ, mới, còn 1 con):** cùng tầm giá, khác dáng cầm, nên qua cầm cả hai rồi chọn con vừa tay.
 - **Razer Basilisk (350.000đ, cũ đủ hộp, còn 1 con):** nếu thích chuột to, có chỗ đặt ngón cái thoải mái khi chơi lâu.
 
-### 600.000đ đến 1.200.000đ: tầm giá đáng tiền nhất
+### 950.000đ đến 1.250.000đ: tầm giá đáng tiền nhất
 
 Đây là tầm có nhiều lựa chọn nhất ở shop, phần lớn là chuột [ATK](/hang/atk/) cũ đủ hộp. Chuột cũ ở tầm này thường rẻ hơn mua mới đập hộp mà vẫn đủ dùng để leo rank Valorant, CS2:
 
-- **ATK X1 Ultimate v1 nobox (600.000đ, cũ không hộp):** rẻ nhất trong dòng X1, hợp anh em không cần hộp, chỉ cần chuột chạy tốt.
 - **ATK X1 Ultimate v2 (950.000đ, cũ đủ hộp, màu Đỏ, còn 2 con):** dòng X1 là chuột ATK có lượt tìm cao nhất về shop. Xem tại [ATK X1 Ultimate v2](/san-pham/atk-x1-ultimate-v2/).
 - **ATK F1 Ultimate v2 (cũ đủ hộp, 950.000đ màu Hồng hoặc Đen, 1.150.000đ bản Trắng newseal):** cùng một mẫu nhưng giá khác theo phân loại, chọn màu nào thì giá theo màu đó.
 - **ATK A9 Ultra Max (950.000đ, hàng mới, còn 10 con):** cho anh em muốn chuột mới nguyên seal mà ngân sách dưới 1 triệu.
-- **ATK Zero Trắng Tím, ATK F1 Extreme v2 (cùng 1.050.000đ, cũ đủ hộp)** và **ATK A9 Air, ATK Ghost Ultimate, ATK X1 Air+ Cam (cùng 1.100.000đ, cũ đủ hộp):** cùng tầm giá nhưng dáng khác nhau, nên qua cầm thử để biết con nào hợp tay.
+- **ATK Zero Trắng Tím, ATK F1 Extreme v2 (cùng 1.050.000đ, cũ đủ hộp)** và **ATK A9 Air, ATK X1 Air+ Cam (cùng 1.100.000đ, cũ đủ hộp):** cùng tầm giá nhưng dáng khác nhau, nên qua cầm thử để biết con nào hợp tay.
 - **ATK Ghost Ultimate nobox (1.000.000đ, cũ không hộp)** và **ATK A9 Mini Ultimate (1.200.000đ, hàng mới):** bản Mini hợp tay nhỏ hoặc cầm kiểu đầu ngón.
+- **ATK F1 Ultimate v3 Newseal (1.250.000đ, mới nguyên seal, màu Hồng, còn 1 con).**
 
 ### 1.300.000đ đến 2.000.000đ: lên đời dòng cao hơn
 
@@ -40,9 +41,9 @@ Mới chuyển từ chuột văn phòng sang chuột gaming, hoặc cần một 
 
 ### Trên 2.000.000đ: chuột đầu bảng giá mềm hơn mua mới
 
-- **Logitech G Pro X2 SuperStrike (2.400.000đ, cũ đủ hộp, màu Trắng):** còn bảo hành hãng tới 27/6/2028. Xem tại [Logitech G Pro X2 SuperStrike](/san-pham/logitech-g-pro-x2-superstrike/).
-- **FinalMouse Tarik (2.500.000đ, cũ đủ hộp, còn 1 con).**
-- **Logitech SuperStrike X3 (3.500.000đ):** còn bảo hành tới 22/11/2028. Đây là con đắt nhất shop đang có, các mẫu khác của hãng nằm ở trang [chuột Logitech](/hang/logitech/).
+- **Razer Viper V4 Pro (2.500.000đ, cũ đủ hộp, màu Đen, còn 1 con):** còn bảo hành tới 14/10/2028. Xem tại [Razer Viper V4 Pro](/san-pham/razer-viper-v4-pro/), các mẫu khác ở trang [Razer](/hang/razer/).
+- **Angry Miao AM Infinity Mouse 8K (2.700.000đ, cũ đủ hộp, còn 1 con).**
+- **Logitech G Pro X3 SuperStrike (3.500.000đ, cũ):** còn bảo hành tới 22/11/2028. Đây là con đắt nhất shop đang có, các mẫu khác của hãng nằm ở trang [chuột Logitech](/hang/logitech/).
 
 ## Chọn chuột theo cách cầm, không chỉ theo thông số
 
@@ -72,4 +73,4 @@ Mọi món bán ra đều **bảo hành 1 tháng**. Lỗi kỹ thuật trong th�
 
 Đơn từ 1.000.000đ trở lên và chuyển khoản đủ thì được freeship. Đơn dưới mức này hoặc chọn COD (cọc trước 50.000đ) thì tính phí ship theo thực tế.
 
-Mua chuột rồi mà còn thiếu bàn phím, anh em xem thêm bài [chọn bàn phím cơ ở Đà Nẵng](/bai-viet/ban-phim-co-da-nang/). Nhắm được con chuột nào rồi thì nhắn hẹn giờ qua cầm thử tại trang [liên hệ Kẹo Gaming Gear](/lien-he/).
+Mua chuột rồi mà còn thiếu món khác, anh em xem thêm bài [chọn bàn phím cơ ở Đà Nẵng](/bai-viet/ban-phim-co-da-nang/) và [chọn tai nghe gaming ở Đà Nẵng](/bai-viet/tai-nghe-gaming-da-nang/). Nhắm được con chuột nào rồi thì nhắn hẹn giờ qua cầm thử tại trang [liên hệ Kẹo Gaming Gear](/lien-he/).
