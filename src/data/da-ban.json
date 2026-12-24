@@ -13,6 +13,18 @@
       "banLuc": "2026-12-24"
     },
     {
+      "slug": "rog-azoth",
+      "ten": "Azoth",
+      "hang": "ROG",
+      "danhMuc": "ban-phim",
+      "gia": 3000000,
+      "tinhTrang": "Cũ · đủ hộp",
+      "nhomTinhTrang": "cu",
+      "anh": "/products/rog-azoth/den/01.webp?v=cf2d9c02",
+      "mau": "#334155",
+      "banLuc": "2026-12-24"
+    },
+    {
       "slug": "fgg-titan68-turbo",
       "ten": "Titan68 Turbo",
       "hang": "FGG",
