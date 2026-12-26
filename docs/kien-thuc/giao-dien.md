@@ -26,10 +26,16 @@
 - Trang 404 khai `metadata` ở `src/app/global-not-found.tsx`.
 - Bài viết `/bai-viet/`: xem bai-viet.md.
 
+- Ô nhập nào cũng phải có `name` hoặc `id`; `aria-label` phải chứa đúng chữ đang
+  hiện (vd logo). Lighthouse và Chrome DevTools báo lỗi cả hai. Đừng làm mờ chữ
+  bằng `opacity` trên nền màu: `contrast.mjs` không tính opacity nên không bắt được.
+
 ## Nút nổi
 - Di động: MỘT nút tròn 🍬, bấm bung Chat AI / Zalo / Messenger ("Hỏi về món
   này" trên trang sản phẩm, đặt sát ngón tay vì chủ shop rep Messenger nhanh
   nhất). Đừng thêm nút nổi riêng — nhiều nút chồng nhau che nút "Thêm vào giỏ".
+- Tên món (h1 trang sản phẩm và trang đã bán) có `pr-16` dưới cỡ `lg` để nút tròn
+  không đè lên chữ. Đổi cỡ hay vị trí nút thì chỉnh theo.
 - Máy tính: nút "Chat tư vấn Kẹo AI", phía trên có hai ô Nhắn Zalo / Nhắn
   Messenger riêng (chi tiết ở chatbot.md). Riêng trang giỏ hàng dùng nút tròn như
   di động để khỏi che nút đặt hàng.
@@ -52,6 +58,9 @@
 - Nút phụ "Nhắn chốt món này" chép sẵn câu chốt (tên, số lượng, giá, link) rồi
   mở Messenger, không qua giỏ; nút "Thêm vào giỏ" vẫn để khách gom nhiều món.
 - Ô số lượng chỉ hiện khi món còn từ 2 chiếc trở lên.
+- Giỏ hàng đọc từ localStorage nên lúc đầu hiện khung chờ. `min-h` ở
+  `gio-hang/page.tsx` giữ chân trang ngoài màn đầu để trang không giật (CLS) khi
+  khung chờ đổi thành giỏ trống. Đổi chiều cao đầu trang thì chỉnh số trừ theo.
 - Giỏ hàng: bấm "Đặt hàng qua Messenger/Zalo" là tự chép nội dung đơn trước,
   vì m.me và zalo.me không cho điền sẵn tin nhắn. Đơn dưới mức freeship có
   thanh "thêm X nữa là được freeship khi chuyển khoản đủ".

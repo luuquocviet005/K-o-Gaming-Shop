@@ -151,13 +151,18 @@ export function ProductBrowser({ items }: { items: CardProduct[] }) {
               {nhomTinhTrang.map((t) => (
                 <Choice
                   key={t.key}
+                  name="tinh-trang"
                   checked={tinhTrangs.includes(t.key)}
                   onChange={() => toggle(setTinhTrangs)(t.key)}
                 >
                   {t.label}
                 </Choice>
               ))}
-              <Choice checked={conHangThoi} onChange={() => setConHangThoi((v) => !v)}>
+              <Choice
+                name="con-hang"
+                checked={conHangThoi}
+                onChange={() => setConHangThoi((v) => !v)}
+              >
                 Chỉ hiện món còn hàng
               </Choice>
             </div>
@@ -171,6 +176,7 @@ export function ProductBrowser({ items }: { items: CardProduct[] }) {
               {priceBands.map((b) => (
                 <Choice
                   key={b.key}
+                  name="khoang-gia"
                   checked={bands.includes(b.key)}
                   onChange={() => toggle(setBands)(b.key)}
                 >
@@ -204,6 +210,7 @@ export function ProductBrowser({ items }: { items: CardProduct[] }) {
               {allHangs.map((h) => (
                 <Choice
                   key={h}
+                  name="hang"
                   checked={hangs.includes(h)}
                   onChange={() => toggle(setHangs)(h)}
                 >
@@ -282,10 +289,12 @@ export function ProductBrowser({ items }: { items: CardProduct[] }) {
 }
 
 function Choice({
+  name,
   checked,
   onChange,
   children,
 }: {
+  name: string;
   checked: boolean;
   onChange: () => void;
   children: React.ReactNode;
@@ -295,6 +304,7 @@ function Choice({
     <label className="flex min-h-11 cursor-pointer items-center gap-3 rounded-lg px-2 py-1 text-sm leading-snug text-fg-muted transition-colors hover:bg-surface-2 has-checked:text-fg lg:min-h-8 lg:gap-2.5">
       <input
         type="checkbox"
+        name={name}
         checked={checked}
         onChange={onChange}
         className="size-4.5 shrink-0 cursor-pointer accent-[var(--primary)]"

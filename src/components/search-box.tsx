@@ -133,6 +133,8 @@ export function SearchBox({
         />
         <input
           type="search"
+          name="tim-kiem"
+          autoComplete="off"
           value={query}
           autoFocus={autoFocus}
           onChange={(e) => {

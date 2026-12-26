@@ -288,7 +288,8 @@ export default async function ProductPage(props: Props) {
               product.hang
             )}
           </p>
-          <h1 className="mt-2 font-display text-3xl font-extrabold leading-tight tracking-tight text-fg sm:text-4xl">
+          {/* pr-16 chừa chỗ cho nút tròn nổi ở góc phải di động, kẻo nó đè tên món */}
+          <h1 className="mt-2 pr-16 font-display text-3xl font-extrabold leading-tight tracking-tight text-fg sm:text-4xl lg:pr-0">
             {tieuDeSanPham(product)}
           </h1>
 
