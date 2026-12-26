@@ -1,6 +1,18 @@
 {
   "daBan": [
     {
+      "slug": "aula-win60-he-max",
+      "ten": "Win60 HE Max",
+      "hang": "Aula",
+      "danhMuc": "ban-phim",
+      "gia": 450000,
+      "tinhTrang": "Cũ · đủ hộp",
+      "nhomTinhTrang": "cu",
+      "anh": "/products/aula-win60-he-max/01.webp?v=0a776906",
+      "mau": "#dc2626",
+      "banLuc": "2026-12-26"
+    },
+    {
       "slug": "logitech-g-pro-x2-superstrike",
       "ten": "G Pro X2 SuperStrike",
       "hang": "Logitech",
