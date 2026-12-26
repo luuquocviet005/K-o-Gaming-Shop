@@ -124,7 +124,7 @@ export default async function CategoryPage(props: Props) {
                   <CategoryIcon khoa={c.icon} width={17} height={17} />
                   {c.short}
                   <span
-                    className={active ? "text-xs opacity-80" : "text-xs text-fg-subtle"}
+                    className={active ? "text-xs" : "text-xs text-fg-subtle"}
                   >
                     {c.soLuong}
                   </span>
