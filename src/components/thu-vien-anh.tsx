@@ -383,6 +383,7 @@ function ThuVienAnhNoi({ product }: { product: Product }) {
               </button>
               <input
                 type="range"
+                name="muc-phong-to"
                 min={1}
                 max={ZOOM_MAX}
                 step={0.1}

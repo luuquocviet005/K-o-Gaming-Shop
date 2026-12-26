@@ -238,6 +238,7 @@ export function KhungChat({
       >
         <textarea
           ref={inputRef}
+          name="tin-nhan"
           rows={1}
           value={input}
           onChange={(e) => setInput(e.target.value)}
