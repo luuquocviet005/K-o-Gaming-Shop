@@ -7,6 +7,8 @@ git log / `docs/ban-giao/`.
   ship theo thực tế, không ghi con số cố định trên web. Cọc COD 50.000₫.
 - Chỉ bán ở Đà Nẵng; cho khách qua test trực tiếp.
 - Mã QR không điền nội dung chuyển khoản.
+- Ảnh trên web: hàng cũ là ảnh shop chụp đúng món. Hàng mới có món dùng ảnh mẫu
+  của hãng vì không mở hộp nguyên seal ra chụp. Đừng viết mọi ảnh đều là ảnh thật.
 - KHÔNG làm tự động hoá đơn hàng / CRM lúc này (thấy quá nặng).
 - Ngừng bán Switch HE (đã bỏ khỏi Sheet và web).
 - Ảnh gốc món đã bán được chuyển sang `_Đã bán`, không xoá.

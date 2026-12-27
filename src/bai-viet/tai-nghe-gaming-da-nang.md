@@ -24,7 +24,7 @@ Không chắc kiểu nào hợp mình thì cứ qua shop đeo thử cả hai ki�
 ### Dưới 700.000đ: tai nghe đầu tiên, soundcard thay thế
 
 - **HyperX Earbuds 2 (500.000đ, mới nguyên seal, còn hơn 30 chiếc, màu Đen và Đỏ):** tai nghe nhét tai rẻ nhất của HyperX ở shop, hợp học sinh cần một con gọn nhẹ để chơi game và nghe nhạc hằng ngày.
-- **HyperX Earbuds 3 (700.000đ, mới nguyên seal, còn 18 chiếc, màu Đỏ và Đen):** bản mới hơn của dòng Earbuds, là trang tai nghe HyperX được anh em tìm vào nhiều nhất thời gian gần đây. Xem ảnh thật tại [HyperX Earbuds 3](/san-pham/hyperx-earbuds-3/).
+- **HyperX Earbuds 3 (650.000đ, mới nguyên seal, còn 13 chiếc, màu Đỏ và Đen):** bản mới hơn của dòng Earbuds, là trang tai nghe HyperX được anh em tìm vào nhiều nhất thời gian gần đây. Xem ảnh thật tại [HyperX Earbuds 3](/san-pham/hyperx-earbuds-3/).
 - **Akko S9 Ultra (650.000đ, mới nguyên seal, còn 14 chiếc):** shop chỉ mở 1 chiếc ra chụp ảnh, khách mua nhận hàng nguyên seal.
 - **ATK N9 Pro (500.000đ, cũ đủ hộp)** và **ATK N9 Ultra nobox (600.000đ, cũ không hộp, màu Cam):** mỗi món còn 1 chiếc, hợp anh em muốn đồ ATK mà ngân sách vừa phải.
 - **Soundcard HyperX Cloud 2 (400.000đ, không hộp)** và **Soundcard HyperX Cloud 3 (450.000đ, cũ không hộp):** mỗi loại còn 1 chiếc, dành cho anh em làm hỏng hoặc thất lạc soundcard đi kèm tai nghe. Chưa rõ có cần mua không thì đọc bài [soundcard HyperX Cloud 2 dùng làm gì](/bai-viet/soundcard-hyperx-cloud-2/).
@@ -63,7 +63,7 @@ Tai nghe cũ rẻ hơn mua mới khá nhiều, nhưng nên kiểm 5 điểm sau 
 4. **Kết nối:** tai nghe không dây thì hỏi rõ còn đủ đầu thu không, bật lên kết nối thử với máy. Tai nghe dây thì lắc nhẹ chỗ chân cắm xem tiếng có chập chờn không.
 5. **Pin (với tai nghe không dây):** cắm sạc thử xem có nhận, đèn báo có lên không.
 
-Trên mỗi trang món, shop ghi thẳng tình trạng: cũ đủ hộp, cũ không hộp, mới nguyên seal, còn bảo hành hãng tới ngày nào. Ảnh trên web là ảnh thật của đúng chiếc tai nghe bạn sẽ nhận.
+Trên mỗi trang món, shop ghi thẳng tình trạng: cũ đủ hộp, cũ không hộp, mới nguyên seal, còn bảo hành hãng tới ngày nào. Hàng cũ là ảnh chụp đúng món bạn sẽ nhận. Hàng mới có món dùng ảnh mẫu của hãng, cần ảnh thật thì nhắn tụi mình chụp gửi.
 
 ## Bảo hành và giao nhận
 
