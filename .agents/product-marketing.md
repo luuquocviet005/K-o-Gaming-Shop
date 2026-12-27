@@ -1,7 +1,7 @@
 # Product Marketing Context
 
-**Document version:** v2
-**Last updated:** 2026-11-03
+**Document version:** v3
+**Last updated:** 2026-12-28
 
 > File định vị của KẸO GAMING SHOP. Mọi skill marketing (copywriting, cro,
 > seo-audit, ai-seo, social...) đọc file này trước khi viết.
@@ -140,5 +140,6 @@ B2C, một người tự quyết. Không cần bảng persona B2B.
 
 ## Changelog
 *Newest first. One line per revision: what changed and why.*
+- v3 (2026-12-28): Bỏ câu quay video trước khi gửi, vì chủ shop chỉ quay video đóng hàng cho đơn Shopee.
 - v2 (2026-11-03): Thêm khách mục tiêu, đối thủ, câu khách hay hỏi, lý do chốt theo lời chủ shop.
 - v1 (2026-11-03): Initial context, AI soạn từ code repo; các mục "(cần chủ shop điền)" chờ bổ sung.
