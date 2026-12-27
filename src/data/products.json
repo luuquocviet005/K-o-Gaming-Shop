@@ -1333,8 +1333,7 @@
       "ten": "Cloud 2",
       "hang": "HyperX",
       "danhMuc": "tai-nghe",
-      "gia": 1350000,
-      "giaToiDa": 1400000,
+      "gia": 1400000,
       "tinhTrang": "Mới, nguyên seal",
       "nhomTinhTrang": "moi",
       "diaDiem": "Đà Nẵng",
@@ -1353,7 +1352,7 @@
         {
           "id": "trang",
           "ten": "Trắng",
-          "gia": 1350000,
+          "gia": 1400000,
           "tinhTrang": "Mới, nguyên seal",
           "nhomTinhTrang": "moi",
           "soLuong": 8,
