@@ -66,6 +66,6 @@ Soundcard là món nhỏ nhưng hay hỏng ở dây và jack. Khi cầm một ch
 
 - **[Soundcard HyperX Cloud 2](/san-pham/hyperx-soundcard-cloud-2/)**: 400.000đ, không hộp, còn 1 chiếc. Hợp anh em đang dùng Cloud 2 mà mất hay hỏng soundcard.
 - **[Soundcard HyperX Cloud 3](/san-pham/hyperx-soundcard-cloud-3/)**: 450.000đ, cũ không hộp, còn 1 chiếc. Hợp anh em dùng Cloud 3 hoặc cần đầu USB-C.
-- Muốn mua luôn cả bộ: **[tai nghe HyperX Cloud 2](/san-pham/hyperx-cloud-2/)** mới nguyên seal, bản Trắng 1.500.000đ còn 8 chiếc (bản Đỏ 1.400.000đ đang hết), trong hộp đã có sẵn soundcard.
+- Muốn mua luôn cả bộ: **[tai nghe HyperX Cloud 2](/san-pham/hyperx-cloud-2/)** mới nguyên seal, bản Trắng 1.400.000đ còn 8 chiếc (bản Đỏ 1.400.000đ đang hết), trong hộp đã có sẵn soundcard.
 
 Xem thêm các món khác của [HyperX](/hang/hyperx/) hoặc cả [danh mục tai nghe gaming](/danh-muc/tai-nghe/) để so giá, hoặc đọc bài [chọn tai nghe gaming ở Đà Nẵng](/bai-viet/tai-nghe-gaming-da-nang/) nếu chưa chốt mẫu nào. Muốn giữ món hay hẹn giờ qua cắm thử, anh em nhắn shop qua trang [liên hệ Kẹo Gaming Gear](/lien-he/).

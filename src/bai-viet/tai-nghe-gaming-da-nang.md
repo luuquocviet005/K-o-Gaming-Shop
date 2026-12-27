@@ -39,7 +39,7 @@ Không chắc kiểu nào hợp mình thì cứ qua shop đeo thử cả hai ki�
 
 ### Từ 1.400.000đ trở lên: hàng mới và tai nghe in-ear cao cấp
 
-- **HyperX Cloud 2 (mới nguyên seal):** bản Trắng 1.500.000đ còn 8 chiếc, bản Đỏ 1.400.000đ đang hết. Xem tại [HyperX Cloud 2](/san-pham/hyperx-cloud-2/).
+- **HyperX Cloud 2 (mới nguyên seal):** bản Trắng 1.400.000đ còn 8 chiếc, bản Đỏ 1.400.000đ đang hết. Xem tại [HyperX Cloud 2](/san-pham/hyperx-cloud-2/).
 - **Razer Moray (1.700.000đ, mới nguyên seal, còn 2 chiếc):** tai nghe nhét tai của Razer.
 - **Sony INZONE E9 (IER-G900) (1.800.000đ, cũ đủ hộp, còn 1 chiếc):** tai nghe nhét tai của Sony, còn bảo hành tới 11/11/2027, ngoài bảo hành 1 tháng của shop.
 
@@ -47,7 +47,7 @@ Không chắc kiểu nào hợp mình thì cứ qua shop đeo thử cả hai ki�
 
 Hai mẫu này được tìm nhiều nhưng shop **đã bán hết**: HyperX Cloud 3 (1.200.000đ) và HyperX Stinger 2 Core (350.000đ). Nếu anh em cần món thay thế đang có sẵn:
 
-- Muốn tai nghe chụp tai HyperX mới nguyên seal: **HyperX Cloud 2 Trắng, 1.500.000đ**.
+- Muốn tai nghe chụp tai HyperX mới nguyên seal: **HyperX Cloud 2 Trắng, 1.400.000đ**.
 - Đã có Cloud 3 mà mất hoặc hỏng soundcard: **Soundcard HyperX Cloud 3, 450.000đ**.
 - Ngân sách dưới 500.000đ: **HyperX Earbuds 2, 500.000đ**, nhét tai, mới nguyên seal.
 
