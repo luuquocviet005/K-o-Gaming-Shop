@@ -20,7 +20,7 @@ export function GET() {
 
 > ${site.description}
 
-Tiệm bán gaming gear cũ và mới (chuột, bàn phím, tai nghe, pad chuột, phụ kiện) ở Đà Nẵng, ship COD đi các tỉnh. Mỗi món ghi đúng tình trạng thật trên trang, kể cả trầy xước. Khách ở Đà Nẵng qua test trực tiếp trước khi trả tiền; khách ở tỉnh nhắn để shop quay video đúng món trước khi gửi. Shop không phải đại lý uỷ quyền, không xuất VAT.
+Tiệm bán gaming gear cũ và mới (chuột, bàn phím, tai nghe, pad chuột, phụ kiện) ở Đà Nẵng, ship COD đi các tỉnh. Mỗi món ghi đúng tình trạng thật trên trang, kể cả trầy xước. Khách ở Đà Nẵng qua test trực tiếp trước khi trả tiền; khách ở tỉnh nhắn để shop gửi ảnh thật đúng món trước khi chốt. Shop không phải đại lý uỷ quyền, không xuất VAT.
 
 ## Thông tin cửa hàng
 
