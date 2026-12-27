@@ -65,7 +65,7 @@ Mua chuột cũ tiết kiệm được kha khá, nhưng nên kiểm 5 điểm sa
 4. **Feet chuột:** lật đáy xem lớp feet còn dày, còn trơn hay đã mòn, xước. Feet mòn thì chuột rê nặng tay.
 5. **Pin và đầu thu (với chuột không dây):** hỏi rõ còn đủ đầu thu, dây sạc không, cắm sạc thử xem có nhận không.
 
-Trên mỗi trang món, shop ghi thẳng tình trạng: cũ đủ hộp, cũ không hộp, hàng mới, còn bảo hành hãng tới ngày nào. Ảnh trên web là ảnh thật của đúng con chuột bạn sẽ nhận.
+Trên mỗi trang món, shop ghi thẳng tình trạng: cũ đủ hộp, cũ không hộp, hàng mới, còn bảo hành hãng tới ngày nào. Hàng cũ là ảnh chụp đúng món bạn sẽ nhận. Hàng mới có món dùng ảnh mẫu của hãng, cần ảnh thật thì nhắn tụi mình chụp gửi.
 
 ## Bảo hành và giao nhận
 

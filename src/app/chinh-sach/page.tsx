@@ -25,7 +25,7 @@ const sections = [
     body: [
       "Mỗi món đều có nhãn tình trạng ngay trên ảnh. **Mới, nguyên seal** là chưa bóc hộp. **Mới** là hàng chưa qua sử dụng nhưng có thể đã bóc để kiểm tra. **Cũ · đủ hộp** là hàng đã dùng, còn hộp và phụ kiện. **Cũ · không hộp** là chỉ còn sản phẩm.",
       "Món nào có khuyết điểm, tụi mình ghi thẳng vào phần Tình trạng thực tế — ví dụ trầy chỗ nào, thiếu chi tiết gì, hay bộ phận nào đã thay. Đọc kỹ phần đó trước khi chốt.",
-      "Hàng cũ thì mỗi món một tình trạng riêng, không có hai con giống hệt nhau. Ảnh minh hoạ trên web là hình vẽ chung theo nhóm sản phẩm — muốn xem ảnh chụp thật của đúng món đó, nhắn tụi mình gửi.",
+      "Hàng cũ thì mỗi món một tình trạng riêng, nên ảnh trên web là ảnh tụi mình chụp đúng món đó. Hàng mới thì có món tụi mình dùng ảnh mẫu của hãng, vì hàng nguyên seal không mở hộp ra chụp được. Muốn xem ảnh thật của món nào, cứ nhắn tụi mình chụp gửi.",
     ],
   },
   {
