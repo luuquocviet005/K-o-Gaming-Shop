@@ -1253,6 +1253,7 @@
       "nhomTinhTrang": "moi",
       "diaDiem": "Đà Nẵng",
       "soLuong": 34,
+      "note": "Combo 2 cái 940k",
       "mau": "#c2185b",
       "phanLoai": [
         {
@@ -1262,6 +1263,7 @@
           "tinhTrang": "Mới, nguyên seal",
           "nhomTinhTrang": "moi",
           "soLuong": 19,
+          "note": "Combo 2 cái 940k",
           "anh": "/products/hyperx-earbuds-2/den/01.webp?v=b21cea9d"
         },
         {
@@ -1271,6 +1273,7 @@
           "tinhTrang": "Mới, nguyên seal",
           "nhomTinhTrang": "moi",
           "soLuong": 15,
+          "note": "Combo 2 cái 940k",
           "anh": "/products/hyperx-earbuds-2/do/01.webp?v=e021b6c0"
         }
       ],
@@ -1296,29 +1299,29 @@
       "ten": "Earbuds 3",
       "hang": "HyperX",
       "danhMuc": "tai-nghe",
-      "gia": 700000,
+      "gia": 620000,
       "tinhTrang": "Mới, nguyên seal",
       "nhomTinhTrang": "moi",
       "diaDiem": "Đà Nẵng",
-      "soLuong": 18,
+      "soLuong": 13,
       "mau": "#c2185b",
       "phanLoai": [
         {
           "id": "do",
           "ten": "Đỏ",
-          "gia": 700000,
+          "gia": 620000,
           "tinhTrang": "Mới, nguyên seal",
           "nhomTinhTrang": "moi",
-          "soLuong": 18,
+          "soLuong": 8,
           "anh": "/products/hyperx-earbuds-3/do/01.webp?v=0b16411a"
         },
         {
           "id": "den",
           "ten": "Đen",
-          "gia": 700000,
+          "gia": 620000,
           "tinhTrang": "Mới, nguyên seal",
           "nhomTinhTrang": "moi",
-          "soLuong": 18,
+          "soLuong": 5,
           "anh": "/products/hyperx-earbuds-3/den/01.webp?v=f2e55e60"
         }
       ],
@@ -1330,8 +1333,8 @@
       "ten": "Cloud 2",
       "hang": "HyperX",
       "danhMuc": "tai-nghe",
-      "gia": 1400000,
-      "giaToiDa": 1500000,
+      "gia": 1350000,
+      "giaToiDa": 1400000,
       "tinhTrang": "Mới, nguyên seal",
       "nhomTinhTrang": "moi",
       "diaDiem": "Đà Nẵng",
@@ -1350,7 +1353,7 @@
         {
           "id": "trang",
           "ten": "Trắng",
-          "gia": 1500000,
+          "gia": 1350000,
           "tinhTrang": "Mới, nguyên seal",
           "nhomTinhTrang": "moi",
           "soLuong": 8,
