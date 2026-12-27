@@ -33,7 +33,7 @@ const sections = [
     title: "Xem và test trước khi trả tiền",
     body: [
       `Hàng nằm ở Đà Nẵng. Bạn ở gần thì hẹn gặp trực tiếp, cắm thử, bấm thử, ưng mới lấy — đây là cách an toàn nhất cho cả hai bên.`,
-      "Ở xa thì tụi mình quay video món hàng gửi trước khi đóng gói. Nhận hàng nhớ quay video lúc mở hộp, có gì lệch so với mô tả thì tụi mình xử lý.",
+      "Ở xa thì cứ nhắn, tụi mình gửi ảnh thật và tình trạng của đúng món trước khi bạn chốt. Nhận hàng nhớ quay video lúc mở hộp, có gì lệch so với mô tả thì tụi mình xử lý.",
     ],
   },
   {

@@ -451,6 +451,6 @@ export function gioiThieuNhom(ds: Product[]): string {
   return [
     `Đang có ${conHang.length} món${hangChinh.length ? ` từ ${hangChinh.join(", ")}` : ""}`,
     thap === cao ? `, giá ${formatVND(thap)}. ` : `, giá từ ${formatVND(thap)} đến ${formatVND(cao)}. `,
-    "Ở Đà Nẵng thì qua test trực tiếp, ở tỉnh thì ship COD toàn quốc, tụi mình quay video đúng món trước khi gửi.",
+    "Ở Đà Nẵng thì qua test trực tiếp, ở tỉnh thì ship COD toàn quốc, nhắn tụi mình gửi ảnh thật đúng món trước khi chốt.",
   ].join("");
 }

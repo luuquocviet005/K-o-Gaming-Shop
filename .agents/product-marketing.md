@@ -1,7 +1,7 @@
 # Product Marketing Context
 
-**Document version:** v2
-**Last updated:** 2026-11-03
+**Document version:** v3
+**Last updated:** 2026-12-28
 
 > File định vị của KẸO GAMING SHOP. Mọi skill marketing (copywriting, cro,
 > seo-audit, ai-seo, social...) đọc file này trước khi viết.
@@ -56,7 +56,7 @@ B2C, một người tự quyết. Không cần bảng persona B2B.
 - Sai mô tả thì chịu: hoàn tiền trong 3 ngày.
 - Bảo hành 1 tháng cho mọi món, kể cả phụ kiện nhỏ; không nhận va đập, vào nước, tự sửa, rách tem; shop chịu ship bảo hành hai chiều.
 **Làm bài bản hơn shop cùng cỡ:** web riêng có SEO, danh thiếp, tem bảo hành. Trong nhóm shop không chuyên ở Đà Nẵng, hiếm ai làm đủ như vậy (theo chủ shop).
-**How we do it differently:** Minh bạch như người quen bán đồ cho nhau: nhãn tình trạng rõ (Mới nguyên seal / Mới / Cũ đủ hộp / Cũ không hộp), mục "Tình trạng thực tế" từng món, ở xa thì quay video trước khi gửi.
+**How we do it differently:** Minh bạch như người quen bán đồ cho nhau: nhãn tình trạng rõ (Mới nguyên seal / Mới / Cũ đủ hộp / Cũ không hộp), mục "Tình trạng thực tế" từng món, ở xa thì gửi ảnh thật đúng món trước khi khách chốt.
 **Why that's better:** Khách bớt sợ rủi ro của hàng cũ mà vẫn được giá hàng cũ.
 **Why customers choose us:** Chưa hỏi khách trực tiếp (cần xác minh). Chủ shop thấy: khách chốt vì giá hợp lý, và có một tệp khách quen hay quay lại, nhiều khả năng nhờ chăm sóc khách tốt.
 
@@ -64,7 +64,7 @@ B2C, một người tự quyết. Không cần bảng persona B2B.
 | Objection | Response |
 |-----------|----------|
 | Hàng cũ có lỗi ẩn không? | Test trực tiếp trước khi trả tiền; bảo hành 1 tháng; sai mô tả hoàn tiền trong 3 ngày. |
-| Ở xa không test được | Quay video món hàng trước khi đóng gói; khách quay video mở hộp, lệch mô tả thì shop xử lý. |
+| Ở xa không test được | Nhắn shop để xem ảnh thật và tình trạng đúng món trước khi chốt; khách quay video mở hộp, lệch mô tả thì shop xử lý. |
 | Ảnh có đúng món đó không? | Nhắn shop để nhận ảnh/video chụp thật của đúng món. |
 | Có hoá đơn VAT, tem hãng không? | Không. Shop không phải đại lý uỷ quyền. Món còn bảo hành hãng thì ghi rõ hạn, khách mang ra trung tâm hãng. |
 | Mua rồi đổi ý được không? | Không đổi ý với hàng cũ; hỏi kỹ trước khi chốt, shop trả lời tới khi chắc. |
@@ -140,5 +140,6 @@ B2C, một người tự quyết. Không cần bảng persona B2B.
 
 ## Changelog
 *Newest first. One line per revision: what changed and why.*
+- v3 (2026-12-28): Bỏ câu quay video trước khi gửi, vì chủ shop chỉ quay video đóng hàng cho đơn Shopee.
 - v2 (2026-11-03): Thêm khách mục tiêu, đối thủ, câu khách hay hỏi, lý do chốt theo lời chủ shop.
 - v1 (2026-11-03): Initial context, AI soạn từ code repo; các mục "(cần chủ shop điền)" chờ bổ sung.

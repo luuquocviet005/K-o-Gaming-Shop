@@ -68,5 +68,7 @@
   `Document version` và thêm một dòng Changelog cuối file.
 - Repo đang công khai: file đó ai cũng đọc được, kể cả đối thủ. Viết về đối
   thủ nhẹ nhàng, đúng sự việc, không dán link Facebook cá nhân.
+- Đừng viết shop quay video trước khi gửi: chỉ đơn Shopee mới quay lúc đóng
+  hàng. Khách ở xa thì nhắn để xem ảnh thật đúng món trước khi chốt.
 - Mục ghi "chưa có" (đánh giá Google Maps, số liệu chốt đơn) là để trống có
   chủ ý. Skill không được tự viết lời khen hay con số thay vào.
