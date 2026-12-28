@@ -76,8 +76,8 @@ export const site = {
    * (ai-marketing-town) cũng khai đúng tài khoản này, đổi thì đổi cả hai.
    */
   nganHang: {
-    ma: "VIB",
-    soTaiKhoan: "904505592",
+    ma: "MB",
+    soTaiKhoan: "0904505592",
     chuTaiKhoan: "LUU QUOC VIET",
   },
 

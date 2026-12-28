@@ -10,7 +10,7 @@ Hai nửa ở hai repo:
   bản miễn phí ngủ sau ~15 phút, dậy mất 50–60 giây. Chờ trả lời tối đa 65
   giây; quá 8 giây thì đổi dòng chờ thành "Trợ lý đang khởi động…".
 - Backend không trả lời → trình duyệt tự trả lời (`tra-loi-du-phong.ts`):
-  xin STK/bank full/cọc thì đưa STK VIB + mã QR VietQR; còn lại trả lời theo
+  xin STK/bank full/cọc thì đưa STK MB + mã QR VietQR; còn lại trả lời theo
   danh mục, địa chỉ, món đang xem, giỏ hàng.
 - Khách nhắn tiếp khi đang chờ: tin hiện ngay, gom hàng chờ, gửi cả cụm sau.
 - Link http(s) trong câu trả lời của bot thành link bấm được. QR bấm để phóng to.
@@ -43,8 +43,8 @@ Hai nửa ở hai repo:
   bán hàng). Cọc COD điền số tiền, bank full để khách tự nhập.
 - STK nằm ở `site.nganHang`; backend khai cùng tài khoản - đổi thì đổi cả hai.
   Quy tắc ship ở `site.shipping` (freeship từ 1 triệu chỉ áp dụng khi chuyển khoản đủ, không áp dụng COD); backend đọc quy tắc từ Sheet - đổi cả hai.
-- Backend: SĐT shop 0904505592 chứa STK 904505592, nên regex nhận STK phải có
-  `(?<!\d)`, không thì khách xin ảnh cũng bị kèm QR.
+- Backend: STK MB 0904505592 trùng đúng SĐT/Zalo shop, nên `coDuaStk` chỉ tính
+  khi trước dãy số có "STK", "tài khoản" hoặc "MB", không thì khách xin ảnh cũng bị kèm QR.
 - Backend: không tin prompt cho việc bắt buộc. Khách hỏi tình trạng (regex
   `HOI_TINH_TRANG` trong chatbot.js) thì code tự gắn link Zalo + Messenger.
 
