@@ -1,13 +1,13 @@
 ---
 title: "Chuột gaming Đà Nẵng: chọn chuột mới, cũ chuẩn giá"
-description: Mua chuột gaming Đà Nẵng từ 250k tại Kẹo Gaming Gear: 22 mẫu mới và cũ của ATK, Razer, WL Mouse, qua cầm thử trước khi trả tiền, bảo hành 1 tháng.
+description: Mua chuột gaming Đà Nẵng từ 250k tại Kẹo Gaming Gear: 24 mẫu mới và cũ của ATK, Razer, WL Mouse, qua cầm thử trước khi trả tiền, bảo hành 1 tháng.
 date: 2026-12-14
-updated: 2026-12-24
+updated: 2026-12-28
 keyword: chuột gaming đà nẵng
 ---
-Đang tìm **chuột gaming Đà Nẵng** mà không muốn mua mò trên mạng? Kẹo Gaming Gear hiện có 22 mẫu chuột từ 8 hãng (ATK, Razer, WL Mouse, Logitech, Angry Miao, Aula, SmailWolf, Xingmeng), cả hàng mới lẫn hàng cũ, giá từ 250.000đ đến 3.500.000đ. Anh em ở Đà Nẵng qua shop cầm thử, click, rê trên pad rồi mới trả tiền, mọi món đều bảo hành 1 tháng.
+Đang tìm **chuột gaming Đà Nẵng** mà không muốn mua mò trên mạng? Kẹo Gaming Gear hiện có 24 mẫu chuột từ 8 hãng (ATK, Razer, WL Mouse, Logitech, Angry Miao, Aula, SmailWolf, Xingmeng), cả hàng mới lẫn hàng cũ, giá từ 250.000đ đến 3.500.000đ. Anh em ở Đà Nẵng qua shop cầm thử, click, rê trên pad rồi mới trả tiền, mọi món đều bảo hành 1 tháng.
 
-Giá và số lượng trong bài lấy từ [danh mục chuột gaming](/danh-muc/chuot/) ngày 24/12/2026. Hàng cũ thường chỉ có 1, 2 con, nên giá mới nhất và món còn hay hết luôn nằm trên trang từng món.
+Giá và số lượng trong bài lấy từ [danh mục chuột gaming](/danh-muc/chuot/) ngày 28/12/2026. Hàng cũ thường chỉ có 1, 2 con, nên giá mới nhất và món còn hay hết luôn nằm trên trang từng món.
 
 ## Chọn chuột gaming theo tầm giá
 
@@ -21,10 +21,11 @@ Mới chuyển từ chuột văn phòng sang chuột gaming, hoặc cần một 
 - **Aula SC311 (250.000đ, mới) và Xingmeng Zero 1 se (250.000đ, mới, còn 1 con):** cùng tầm giá, khác dáng cầm, nên qua cầm cả hai rồi chọn con vừa tay.
 - **Razer Basilisk (350.000đ, cũ đủ hộp, còn 1 con):** nếu thích chuột to, có chỗ đặt ngón cái thoải mái khi chơi lâu.
 
-### 950.000đ đến 1.250.000đ: tầm giá đáng tiền nhất
+### 600.000đ đến 1.250.000đ: tầm giá đáng tiền nhất
 
 Đây là tầm có nhiều lựa chọn nhất ở shop, phần lớn là chuột [ATK](/hang/atk/) cũ đủ hộp. Chuột cũ ở tầm này thường rẻ hơn mua mới đập hộp mà vẫn đủ dùng để leo rank Valorant, CS2:
 
+- **ATK X1 Ultimate v1 (650.000đ, cũ đủ hộp) và ATK X1 Ultimate v1 nobox (600.000đ, cũ không hộp):** mỗi loại còn 1 con, là cách rẻ nhất để vào dòng X1 ở shop.
 - **ATK X1 Ultimate v2 (950.000đ, cũ đủ hộp, màu Đỏ, còn 2 con):** dòng X1 là chuột ATK có lượt tìm cao nhất về shop. Xem tại [ATK X1 Ultimate v2](/san-pham/atk-x1-ultimate-v2/).
 - **ATK F1 Ultimate v2 (cũ đủ hộp, 950.000đ màu Hồng hoặc Đen, 1.150.000đ bản Trắng newseal):** cùng một mẫu nhưng giá khác theo phân loại, chọn màu nào thì giá theo màu đó.
 - **ATK A9 Ultra Max (950.000đ, hàng mới, còn 10 con):** cho anh em muốn chuột mới nguyên seal mà ngân sách dưới 1 triệu.
