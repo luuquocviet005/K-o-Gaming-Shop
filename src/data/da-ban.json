@@ -1,6 +1,30 @@
 {
   "daBan": [
     {
+      "slug": "smailwolf-m3",
+      "ten": "M3",
+      "hang": "SmailWolf",
+      "danhMuc": "chuot",
+      "gia": 250000,
+      "tinhTrang": "Mới",
+      "nhomTinhTrang": "moi",
+      "anh": "/products/smailwolf-m3/01.webp?v=db0b813f",
+      "mau": "#c2185b",
+      "banLuc": "2026-12-28"
+    },
+    {
+      "slug": "ajazz-mk87",
+      "ten": "MK87",
+      "hang": "Ajazz",
+      "danhMuc": "ban-phim",
+      "gia": 550000,
+      "tinhTrang": "Cũ · đủ hộp",
+      "nhomTinhTrang": "cu",
+      "anh": "/products/ajazz-mk87/01.webp?v=d762727d",
+      "mau": "#0ea5e9",
+      "banLuc": "2026-12-28"
+    },
+    {
       "slug": "logitech-g733",
       "ten": "G733",
       "hang": "Logitech",

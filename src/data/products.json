@@ -6,7 +6,7 @@
       "short": "Chuột",
       "icon": "chuot",
       "blurb": "Chuột gaming hàng cũ và hàng mới — mô tả đúng tình trạng, không tô hồng.",
-      "soLuong": 24
+      "soLuong": 23
     },
     {
       "slug": "ban-phim",
@@ -14,7 +14,7 @@
       "short": "Bàn phím",
       "icon": "ban-phim",
       "blurb": "Bàn phím cơ, bàn phím HE, kit và case rời.",
-      "soLuong": 20
+      "soLuong": 19
     },
     {
       "slug": "tai-nghe",
@@ -394,20 +394,6 @@
       "soLuong": 1,
       "anh": "/products/razer-basilisk/01.webp?v=b08d9538",
       "mau": "#4338ca"
-    },
-    {
-      "id": "smailwolf-m3",
-      "slug": "smailwolf-m3",
-      "ten": "M3",
-      "hang": "SmailWolf",
-      "danhMuc": "chuot",
-      "gia": 250000,
-      "tinhTrang": "Mới",
-      "nhomTinhTrang": "moi",
-      "diaDiem": "Đà Nẵng",
-      "soLuong": 1,
-      "anh": "/products/smailwolf-m3/01.webp?v=db0b813f",
-      "mau": "#c2185b"
     },
     {
       "id": "xingmeng-zero-1-se",
@@ -1135,21 +1121,6 @@
         "/products/custom-flux60-he/04.webp?v=34f5ebcf"
       ],
       "mau": "#1f2937"
-    },
-    {
-      "id": "ajazz-mk87",
-      "slug": "ajazz-mk87",
-      "ten": "MK87",
-      "hang": "Ajazz",
-      "danhMuc": "ban-phim",
-      "gia": 550000,
-      "tinhTrang": "Cũ · đủ hộp",
-      "nhomTinhTrang": "cu",
-      "diaDiem": "Đà Nẵng",
-      "soLuong": 1,
-      "moTa": "Switch: Outemu Silent Peach\n3 mode",
-      "anh": "/products/ajazz-mk87/01.webp?v=d762727d",
-      "mau": "#0ea5e9"
     },
     {
       "id": "atk-rs6-air-aspas",
