@@ -28,7 +28,7 @@ Mới chuyển từ chuột văn phòng sang chuột gaming, hoặc cần một 
 - **ATK X1 Ultimate v1 (650.000đ, cũ đủ hộp) và ATK X1 Ultimate v1 nobox (600.000đ, cũ không hộp):** mỗi loại còn 1 con, là cách rẻ nhất để vào dòng X1 ở shop.
 - **ATK X1 Ultimate v2 (950.000đ, cũ đủ hộp, màu Đỏ, còn 2 con):** dòng X1 là chuột ATK có lượt tìm cao nhất về shop. Xem tại [ATK X1 Ultimate v2](/san-pham/atk-x1-ultimate-v2/).
 - **ATK F1 Ultimate v2 (cũ đủ hộp, 950.000đ màu Hồng hoặc Đen, 1.150.000đ bản Trắng newseal):** cùng một mẫu nhưng giá khác theo phân loại, chọn màu nào thì giá theo màu đó.
-- **ATK A9 Ultra Max (950.000đ, hàng mới, còn 10 con):** cho anh em muốn chuột mới nguyên seal mà ngân sách dưới 1 triệu.
+- **ATK A9 Ultra Max (950.000đ, hàng mới, còn 10 con):** cho anh em muốn chuột mới mà ngân sách dưới 1 triệu.
 - **ATK Zero Trắng Tím, ATK F1 Extreme v2 (cùng 1.050.000đ, cũ đủ hộp)** và **ATK A9 Air, ATK X1 Air+ Cam (cùng 1.100.000đ, cũ đủ hộp):** cùng tầm giá nhưng dáng khác nhau, nên qua cầm thử để biết con nào hợp tay.
 - **ATK Ghost Ultimate nobox (1.000.000đ, cũ không hộp)** và **ATK A9 Mini Ultimate (1.200.000đ, hàng mới):** bản Mini hợp tay nhỏ hoặc cầm kiểu đầu ngón.
 - **ATK F1 Ultimate v3 Newseal (1.250.000đ, mới nguyên seal, màu Hồng, còn 1 con).**
@@ -45,6 +45,8 @@ Mới chuyển từ chuột văn phòng sang chuột gaming, hoặc cần một 
 - **Razer Viper V4 Pro (2.500.000đ, cũ đủ hộp, màu Đen, còn 1 con):** còn bảo hành tới 14/10/2028. Xem tại [Razer Viper V4 Pro](/san-pham/razer-viper-v4-pro/), các mẫu khác ở trang [Razer](/hang/razer/).
 - **Angry Miao AM Infinity Mouse 8K (2.700.000đ, cũ đủ hộp, còn 1 con).**
 - **Logitech G Pro X3 SuperStrike (3.500.000đ, cũ):** còn bảo hành tới 22/11/2028. Đây là con đắt nhất shop đang có, các mẫu khác của hãng nằm ở trang [chuột Logitech](/hang/logitech/).
+
+Đang phân vân giữa các dòng ATK, xem bài [chuột ATK A9, F1, X1, Zero khác nhau gì](/bai-viet/chuot-atk-chon-dong-nao/).
 
 ## Chọn chuột theo cách cầm, không chỉ theo thông số
 
