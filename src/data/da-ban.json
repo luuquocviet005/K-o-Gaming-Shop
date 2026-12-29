@@ -1,6 +1,18 @@
 {
   "daBan": [
     {
+      "slug": "wl-mouse-beast-x-pro",
+      "ten": "Beast x Pro",
+      "hang": "WL Mouse",
+      "danhMuc": "chuot",
+      "gia": 2000000,
+      "tinhTrang": "Cũ · đủ hộp",
+      "nhomTinhTrang": "cu",
+      "anh": "/products/wl-mouse-beast-x-pro/den/01.webp?v=b2661e66",
+      "mau": "#334155",
+      "banLuc": "2026-12-29"
+    },
+    {
       "slug": "smailwolf-m3",
       "ten": "M3",
       "hang": "SmailWolf",
