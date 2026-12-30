@@ -6,7 +6,7 @@
       "short": "Chuột",
       "icon": "chuot",
       "blurb": "Chuột gaming hàng cũ và hàng mới — mô tả đúng tình trạng, không tô hồng.",
-      "soLuong": 22
+      "soLuong": 20
     },
     {
       "slug": "ban-phim",
@@ -472,36 +472,6 @@
       "anh": "/products/wl-mouse-beast-g/feirenzai-jw-blue-max/01.webp?v=7bb8863b"
     },
     {
-      "id": "atk-x1-ultimate-v1-nobox",
-      "slug": "atk-x1-ultimate-v1-nobox",
-      "ten": "X1 Ultimate v1 nobox",
-      "hang": "ATK",
-      "danhMuc": "chuot",
-      "gia": 600000,
-      "tinhTrang": "Cũ · không hộp",
-      "nhomTinhTrang": "cu",
-      "diaDiem": "Đà Nẵng",
-      "soLuong": 1,
-      "mau": "#4338ca",
-      "phanLoai": [
-        {
-          "id": "den",
-          "ten": "Đen",
-          "gia": 600000,
-          "tinhTrang": "Cũ · không hộp",
-          "nhomTinhTrang": "cu",
-          "soLuong": 1,
-          "anh": "/products/atk-x1-ultimate-v1-nobox/den/01.webp?v=6f071ee3",
-          "anhs": [
-            "/products/atk-x1-ultimate-v1-nobox/den/01.webp?v=6f071ee3",
-            "/products/atk-x1-ultimate-v1-nobox/den/02.webp?v=3fc3737c",
-            "/products/atk-x1-ultimate-v1-nobox/den/03.webp?v=1ab8f275"
-          ]
-        }
-      ],
-      "anh": "/products/atk-x1-ultimate-v1-nobox/den/01.webp?v=6f071ee3"
-    },
-    {
       "id": "atk-x1-air-cam",
       "slug": "atk-x1-air-cam",
       "ten": "X1 Air+ Cam",
@@ -589,35 +559,6 @@
         }
       ],
       "anh": "/products/atk-a9-ultra-max/den/01.webp?v=8599f51c"
-    },
-    {
-      "id": "atk-ghost-ultimate-nobox",
-      "slug": "atk-ghost-ultimate-nobox",
-      "ten": "Ghost Ultimate nobox",
-      "hang": "ATK",
-      "danhMuc": "chuot",
-      "gia": 1000000,
-      "tinhTrang": "Cũ · không hộp",
-      "nhomTinhTrang": "cu",
-      "diaDiem": "Đà Nẵng",
-      "soLuong": 1,
-      "mau": "#4338ca",
-      "phanLoai": [
-        {
-          "id": "den",
-          "ten": "Đen",
-          "gia": 1000000,
-          "tinhTrang": "Cũ · không hộp",
-          "nhomTinhTrang": "cu",
-          "soLuong": 1,
-          "anh": "/products/atk-ghost-ultimate-nobox/den/01.webp?v=960601ce",
-          "anhs": [
-            "/products/atk-ghost-ultimate-nobox/den/01.webp?v=960601ce",
-            "/products/atk-ghost-ultimate-nobox/den/02.webp?v=18e85e65"
-          ]
-        }
-      ],
-      "anh": "/products/atk-ghost-ultimate-nobox/den/01.webp?v=960601ce"
     },
     {
       "id": "logitech-g-pro-x3-superstrike",
@@ -728,8 +669,8 @@
       "ten": "Hex80",
       "hang": "ATK",
       "danhMuc": "ban-phim",
-      "gia": 3700000,
-      "giaToiDa": 3900000,
+      "gia": 3200000,
+      "giaToiDa": 3400000,
       "tinhTrang": "Cũ · đủ hộp",
       "nhomTinhTrang": "cu",
       "diaDiem": "Đà Nẵng",
@@ -739,7 +680,7 @@
         {
           "id": "tim",
           "ten": "Tím",
-          "gia": 3900000,
+          "gia": 3400000,
           "tinhTrang": "Cũ · đủ hộp",
           "nhomTinhTrang": "cu",
           "soLuong": 1,
@@ -752,7 +693,7 @@
         {
           "id": "vang",
           "ten": "Vàng",
-          "gia": 3700000,
+          "gia": 3200000,
           "tinhTrang": "Cũ · đủ hộp",
           "nhomTinhTrang": "cu",
           "soLuong": 1,
@@ -820,7 +761,7 @@
       "ten": "RS6 Aspas",
       "hang": "ATK",
       "danhMuc": "ban-phim",
-      "gia": 2600000,
+      "gia": 2000000,
       "tinhTrang": "Cũ · đủ hộp",
       "nhomTinhTrang": "cu",
       "diaDiem": "Đà Nẵng",
@@ -991,7 +932,7 @@
       "ten": "Titan68 pro",
       "hang": "Titan Nation",
       "danhMuc": "ban-phim",
-      "gia": 1600000,
+      "gia": 1200000,
       "tinhTrang": "Cũ · đủ hộp",
       "nhomTinhTrang": "cu",
       "diaDiem": "Đà Nẵng",
@@ -1189,7 +1130,7 @@
       "tinhTrang": "Mới, nguyên seal",
       "nhomTinhTrang": "moi",
       "diaDiem": "Đà Nẵng",
-      "soLuong": 33,
+      "soLuong": 32,
       "note": "Combo 2 cái 940k",
       "mau": "#c2185b",
       "phanLoai": [
@@ -1199,7 +1140,7 @@
           "gia": 500000,
           "tinhTrang": "Mới, nguyên seal",
           "nhomTinhTrang": "moi",
-          "soLuong": 19,
+          "soLuong": 18,
           "note": "Combo 2 cái 940k",
           "anh": "/products/hyperx-earbuds-2/den/01.webp?v=b21cea9d"
         },
@@ -1326,7 +1267,7 @@
       "tinhTrang": "Cũ · không hộp",
       "nhomTinhTrang": "cu",
       "diaDiem": "Đà Nẵng",
-      "soLuong": 18,
+      "soLuong": 17,
       "mau": "#4338ca",
       "phanLoai": [
         {
@@ -1335,7 +1276,7 @@
           "gia": 800000,
           "tinhTrang": "Cũ · không hộp",
           "nhomTinhTrang": "cu",
-          "soLuong": 8,
+          "soLuong": 7,
           "anh": "/products/razer-barracuda-x-2022/den/01.webp?v=ff7ab67f",
           "anhs": [
             "/products/razer-barracuda-x-2022/den/01.webp?v=ff7ab67f",
