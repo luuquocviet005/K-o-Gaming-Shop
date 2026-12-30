@@ -38,7 +38,7 @@
       "short": "Phụ kiện",
       "icon": "do-khac",
       "blurb": "Keycap, bungee, đế sạc, tai nghe không dây và đồ chơi lẻ đi kèm.",
-      "soLuong": 11
+      "soLuong": 10
     }
   ],
   "sanPham": [
@@ -1664,24 +1664,6 @@
         "/products/razer-ke-tay-size-tkl/03.webp?v=71820993"
       ],
       "mau": "#4338ca"
-    },
-    {
-      "id": "epz-ts01",
-      "slug": "epz-ts01",
-      "ten": "TS01",
-      "hang": "EPZ",
-      "danhMuc": "phu-kien",
-      "gia": 400000,
-      "tinhTrang": "Cũ · đủ hộp",
-      "nhomTinhTrang": "cu",
-      "diaDiem": "Đà Nẵng",
-      "soLuong": 1,
-      "anh": "/products/epz-ts01/01.webp?v=6bb366d8",
-      "anhs": [
-        "/products/epz-ts01/01.webp?v=6bb366d8",
-        "/products/epz-ts01/02.webp?v=3383fe0c"
-      ],
-      "mau": "#15803d"
     },
     {
       "id": "logitech-feet-superlight-2-superstrike-x2-superstrike-x3",
