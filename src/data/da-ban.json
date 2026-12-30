@@ -1,6 +1,18 @@
 {
   "daBan": [
     {
+      "slug": "atk-ghost-ultimate",
+      "ten": "Ghost Ultimate+",
+      "hang": "ATK",
+      "danhMuc": "chuot",
+      "gia": 1000000,
+      "tinhTrang": "Cũ · đủ hộp",
+      "nhomTinhTrang": "cu",
+      "anh": "/products/atk-ghost-ultimate/do/01.webp?v=8faf94c6",
+      "mau": "#4338ca",
+      "banLuc": "2026-12-30"
+    },
+    {
       "slug": "wl-mouse-beast-x-pro",
       "ten": "Beast x Pro",
       "hang": "WL Mouse",
