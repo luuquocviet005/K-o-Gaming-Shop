@@ -40,14 +40,13 @@
 - `tam-lot` tự đặt `position: relative`; muốn đặt tuyệt đối thì viết `!absolute`.
 
 ## Nút nổi
-- Di động: MỘT nút tròn 🍬, bấm bung Chat AI / Zalo / Messenger ("Hỏi về món
+- Mọi cỡ màn: MỘT nút 🍬, bấm bung Chat AI / Zalo / Messenger ("Hỏi về món
   này" trên trang sản phẩm, đặt sát ngón tay vì chủ shop rep Messenger nhanh
   nhất). Đừng thêm nút nổi riêng — nhiều nút chồng nhau che nút "Thêm vào giỏ".
 - Tên món (h1 trang sản phẩm và trang đã bán) có `pr-16` dưới cỡ `lg` để nút tròn
   không đè lên chữ. Đổi cỡ hay vị trí nút thì chỉnh theo.
-- Máy tính: nút "Chat tư vấn Kẹo AI", phía trên có hai ô Nhắn Zalo / Nhắn
-  Messenger riêng (chi tiết ở chatbot.md). Riêng trang giỏ hàng dùng nút tròn như
-  di động để khỏi che nút đặt hàng.
+- Máy tính: nút có thêm chữ "Nhắn shop" (chi tiết ở chatbot.md). Riêng trang giỏ
+  hàng dùng nút tròn như di động để khỏi che nút đặt hàng.
 - `html` và `body` cùng có `overflow-x: clip` (thiếu một trong hai là mất tác
   dụng): hiệu ứng transform (con dấu `dap-dau` phóng to 1,7
   lần trước khi cuộn tới) thò ra mép phải sẽ làm trang kéo lệch ngang được. Đừng

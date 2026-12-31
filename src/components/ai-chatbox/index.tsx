@@ -6,7 +6,7 @@ import { getProduct } from "@/lib/products";
 import { danhThucMayChu } from "./may-chu";
 import { useTroChuyen } from "./use-tro-chuyen";
 import { KhungChat } from "./khung-chat";
-import { LienHeMayTinh, NutNoi } from "./nut-noi";
+import { NutNoi } from "./nut-noi";
 import { QrPhongTo } from "./qr-phong-to";
 
 /*
@@ -15,7 +15,7 @@ import { QrPhongTo } from "./qr-phong-to";
  *   tra-loi-du-phong.ts  trả lời ngay trên trình duyệt khi backend không trả lời
  *   use-tro-chuyen.ts    tin nhắn, hàng chờ, gửi/nhận
  *   khung-chat.tsx       giao diện khung chat đang mở
- *   nut-noi.tsx          nút nổi khi khung chat đóng (máy tính + menu di động)
+ *   nut-noi.tsx          nút nổi và menu liên hệ khi khung chat đóng
  *   qr-phong-to.tsx      ảnh QR chuyển khoản phóng to
  */
 export function AiChatbox() {
@@ -31,15 +31,14 @@ export function AiChatbox() {
   const currentProductSlug = productSlugMatch ? productSlugMatch[1] : null;
   const currentProduct = currentProductSlug ? getProduct(currentProductSlug) : undefined;
 
-  // Trang giỏ hàng đã có sẵn ba nút đặt hàng trong khối tóm tắt. Cụm nút nổi
-  // đầy đủ của máy tính đè lên chính ba nút đó, nên ở đây chỉ để một nút tròn.
+  // Trang giỏ hàng đã có sẵn ba nút đặt hàng trong khối tóm tắt, nên nút nổi ở
+  // đây chỉ để hình tròn, không kèm chữ, cho đỡ đè lên chúng.
   const gon = pathname?.startsWith("/gio-hang") ?? false;
 
   const troChuyen = useTroChuyen(pathname, currentProductSlug, currentProduct);
 
   return (
     <div className="fixed bottom-4 right-4 z-50 flex flex-col items-end sm:bottom-5 sm:right-5">
-      {!gon && <LienHeMayTinh currentProduct={currentProduct} />}
       {open ? (
         <KhungChat
           troChuyen={troChuyen}

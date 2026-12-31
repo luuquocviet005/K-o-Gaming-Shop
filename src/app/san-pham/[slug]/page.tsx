@@ -369,7 +369,7 @@ export default async function ProductPage(props: Props) {
 
       <BaiVietNhacToi duongDan={`/san-pham/${product.slug}/`} />
 
-      {/* Nút Messenger + Zalo nổi trên di động đã gộp vào nút chat chung
+      {/* Messenger và Zalo nằm trong menu của nút nổi chung
           (ai-chatbox/nut-noi.tsx) — ba nút xếp chồng che mất nút "Thêm vào giỏ hàng". */}
     </div>
   );
