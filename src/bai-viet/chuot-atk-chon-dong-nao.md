@@ -2,6 +2,7 @@
 title: "Chuột ATK chọn dòng nào: A9, F1, X1 hay Zero?"
 description: So sánh chuột ATK A9, F1, X1, Zero theo cỡ, cân nặng, cách cầm, kèm giá mới và cũ đang có tại Kẹo Gaming Gear Đà Nẵng, qua cầm thử được.
 date: 2026-12-28
+updated: 2026-12-31
 keyword: chuột atk
 ---
 Trả lời nhanh cho anh em đang chọn **chuột ATK**: tay nhỏ và thích nhẹ thì xem A9 Mini hoặc F1. Muốn con gọn, rất nhẹ, hai bên đối xứng thì xem Zero. Tay vừa tới lớn, hay cầm kẹp hoặc úp lòng bàn tay thì X1 là con đáng cầm thử trước. A9 cỡ thường nằm ở giữa, là lựa chọn an toàn nếu chưa biết mình hợp gì.
@@ -28,7 +29,7 @@ A9 có cả cỡ thường lẫn cỡ Mini, nên dễ chọn theo tay. Theo Back
 Giá đang có ở shop:
 
 - [A9 Ultra Max](/san-pham/atk-a9-ultra-max/): 950.000đ, hàng mới. Đây là đường rẻ nhất để có một con A9 mới.
-- A9 Air: 1.100.000đ, cũ đủ hộp.
+- A9 Air: 1.000.000đ, cũ đủ hộp.
 - [A9 Mini Ultimate](/san-pham/atk-a9-mini-ultimate-2/): 1.200.000đ, hàng mới.
 - A9 Mini Ultimate + và A9 Ultimate +: cùng 1.300.000đ, hàng mới.
 
@@ -40,7 +41,7 @@ F1 hợp anh em thích chuột nhỏ gọn để xoay cổ tay nhanh. Shop đang
 
 - [F1 Ultimate v2](/san-pham/atk-f1-ultimate-v2/) cũ đủ hộp: 950.000đ.
 - F1 Ultimate v2 Trắng newseal (mới, nguyên seal): 1.150.000đ.
-- F1 Extreme v2 cũ đủ hộp: 1.050.000đ.
+- F1 Extreme v2 cũ đủ hộp: 1.000.000đ.
 - F1 Ultimate v3 newseal: 1.250.000đ.
 
 Chênh nhau giữa bản cũ đủ hộp và bản newseal là 200.000đ. Không ngại đồ đã qua tay thì lấy bản cũ, phần tiền dư mua thêm pad.
@@ -50,8 +51,8 @@ Chênh nhau giữa bản cũ đủ hộp và bản newseal là 200.000đ. Không
 Theo trang ATK, X1 V2 là chuột đối xứng cho tay vừa đến lớn, hợp kiểu cầm claw và palm, có đầu thu 8K đi kèm trong hộp bản mới, pin 800mAh, kết nối dây, 2.4GHz và Bluetooth. Đổi lại nó nặng nhất nhóm, khoảng 55g. Con số này vẫn là nhẹ so với chuột phổ thông, nhưng nếu anh em đã quen chuột dưới 40g thì sẽ thấy khác.
 
 - [X1 Ultimate v2](/san-pham/atk-x1-ultimate-v2/): 950.000đ, cũ đủ hộp.
-- X1 Air+ Cam: 1.100.000đ, cũ đủ hộp.
-- X1 Ultimate v1: 650.000đ cũ đủ hộp, hoặc 600.000đ bản không hộp. Số đo ở trên là của V2, đừng lấy áp cho v1.
+- X1 Air+ Cam: 1.000.000đ, cũ đủ hộp.
+- X1 Ultimate v1: 650.000đ, cũ đủ hộp. Số đo ở trên là của V2, đừng lấy áp cho v1.
 
 Ngân sách eo hẹp thì v1 là cách vào dòng X1 rẻ nhất ở shop.
 
@@ -65,10 +66,10 @@ Hợp với ai: anh em chơi game bắn súng, thích chuột nhẹ, dáng đơn
 
 1. **Dưới 700.000đ:** X1 Ultimate v1 cũ.
 2. **950.000đ:** A9 Ultra Max (mới), F1 Ultimate v2 (cũ) hoặc X1 Ultimate v2 (cũ). Ba dáng khác nhau cùng một giá, nên đây là tầm đáng qua cầm so nhất.
-3. **1.000.000đ đến 1.150.000đ:** Zero, F1 Extreme v2, A9 Air, X1 Air+ cũ.
+3. **1.000.000đ đến 1.050.000đ:** Zero, F1 Extreme v2, A9 Air, X1 Air+ cũ.
 4. **1.200.000đ đến 1.300.000đ:** A9 Mini Ultimate, A9 Ultimate + hàng mới, F1 Ultimate v3 newseal.
 
-Giá và tình trạng lấy từ bảng hàng của shop ngày 28/12/2026. Hàng cũ thường chỉ còn một, hai con, nên xem lại trên trang món trước khi qua. Các mẫu khác như Ghost, Phantom nằm ở trang [chuột và gear ATK](/hang/atk/).
+Giá và tình trạng lấy từ bảng hàng của shop ngày 31/12/2026. Hàng cũ thường chỉ còn một, hai con, nên xem lại trên trang món trước khi qua. Mẫu khác như Phantom nằm ở trang [chuột và gear ATK](/hang/atk/).
 
 ## Mua chuột ATK cũ nhớ kiểm gì
 
