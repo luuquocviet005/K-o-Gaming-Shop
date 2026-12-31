@@ -36,6 +36,7 @@
 - `src/components/tam-lot.tsx`: `DauTrang` (đầu trang danh mục, hãng, bài viết, chính sách, liên hệ), `PhimKeo`, `SwitchRoi`. Trang mới lấy `DauTrang`, đừng dựng tiêu đề riêng.
 - Trang sản phẩm và trang đã bán đặt ảnh trên lót; phím và switch nằm ở mép dưới, không đè lên ảnh, giá hay nút mua.
 - Ảnh trên lót và trên ô danh mục trang chủ do `monTrungBay` chọn: còn hàng, có ảnh, giá cao trước.
+- Trang trí nhỏ: `KeoGoi`, `KeBay` (cùng file), lớp `bang-dinh`. Khung ảnh có `overflow-hidden` nên băng dính phải nằm ngoài khung.
 - `tam-lot` tự đặt `position: relative`; muốn đặt tuyệt đối thì viết `!absolute`.
 
 ## Nút nổi

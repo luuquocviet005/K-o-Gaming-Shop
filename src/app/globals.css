@@ -314,6 +314,20 @@ body {
   }
 }
 
+/* Miếng băng dính giấy dán giữa mép trên tấm ảnh, hai đầu xé răng cưa */
+@utility bang-dinh {
+  position: absolute;
+  z-index: 10;
+  top: -0.8rem;
+  left: 50%;
+  width: 6rem;
+  height: 1.6rem;
+  transform: translateX(-50%) rotate(-3deg);
+  background-color: color-mix(in srgb, var(--vi-caramel-nen) 88%, transparent);
+  clip-path: polygon(0 0, 100% 0, 96% 20%, 100% 40%, 96% 60%, 100% 80%, 96% 100%, 0 100%, 4% 80%, 0 60%, 4% 40%, 0 20%);
+  pointer-events: none;
+}
+
 /* Nút bấm có chiều sâu: bóng cứng bên dưới, bấm thì lún xuống */
 @utility nut-nhan {
   box-shadow: 0 4px 0 0 var(--primary-hover);

@@ -8,7 +8,7 @@ import {
 import { formatVND } from "@/lib/format";
 import { site } from "@/lib/site";
 import { Breadcrumbs } from "@/components/breadcrumbs";
-import { PhimKeo } from "@/components/tam-lot";
+import { KeBay, KeoGoi, PhimKeo } from "@/components/tam-lot";
 import { ProductCard } from "@/components/product-card";
 import { ProductMedia } from "@/components/product-art";
 import { ArrowRightIcon, ZaloIcon, PhoneIcon, FacebookIcon } from "@/components/icons";
@@ -47,6 +47,8 @@ export function TrangDaBan({ product }: { product: SoldProduct }) {
 
       <div className="mt-6 grid gap-10 lg:grid-cols-2 lg:gap-14">
         <div className="tam-lot self-start px-5 pb-16 pt-6 sm:px-9 sm:pb-20 sm:pt-9">
+        <div className="relative">
+        <span aria-hidden className="bang-dinh" />
         <div className="relative overflow-hidden rounded-2xl border-2 border-fg bg-surface p-8 shadow-[5px_6px_0_0_var(--border-strong)]">
           <div className="mx-auto aspect-square w-full max-w-md opacity-45 grayscale">
             <ProductMedia product={product} sizes="(min-width: 1024px) 30rem, 90vw" />
@@ -54,6 +56,7 @@ export function TrangDaBan({ product }: { product: SoldProduct }) {
           <span className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 rotate-[-8deg] rounded-lg border-2 border-fg bg-bg px-6 py-3 font-display text-2xl font-extrabold uppercase tracking-wider text-fg">
             Đã bán
           </span>
+        </div>
         </div>
         <PhimKeo className="absolute -bottom-3 left-8 w-32 sm:left-10 sm:w-40" />
         </div>
@@ -134,12 +137,14 @@ export function TrangDaBan({ product }: { product: SoldProduct }) {
         <section className="mt-16">
           <h2 className="font-display text-2xl font-extrabold tracking-tight text-fg sm:text-3xl">
             Món tương tự đang còn hàng
+            <KeoGoi className="ml-3 w-9 -rotate-12 align-middle" />
           </h2>
           <div className="mt-7 grid grid-cols-2 items-start gap-4 lg:grid-cols-4">
             {thayThe.map((p) => (
               <ProductCard key={p.id} product={toCard(p)} />
             ))}
           </div>
+          <KeBay className="mt-10" />
         </section>
       )}
     </div>

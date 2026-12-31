@@ -15,7 +15,7 @@ import type { Product } from "@/lib/products";
 import { site } from "@/lib/site";
 import { ProductCard } from "@/components/product-card";
 import { BanXap } from "@/components/ban-xap";
-import { PhimKeo, SwitchRoi } from "@/components/tam-lot";
+import { KeoGoi, PhimKeo, SwitchRoi } from "@/components/tam-lot";
 import { banThuNho } from "@/components/product-art";
 import {
   ArrowRightIcon,
@@ -408,6 +408,7 @@ function SectionHead({
       <div>
         <h2 className="font-display text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl">
           {title}
+          <KeoGoi className="ml-3 w-9 -rotate-12 align-middle sm:w-11" />
         </h2>
         {subtitle && <p className="mt-2 text-sm text-fg-muted sm:text-base">{subtitle}</p>}
       </div>

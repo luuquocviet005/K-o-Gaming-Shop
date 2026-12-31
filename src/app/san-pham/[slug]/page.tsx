@@ -17,7 +17,7 @@ import { site, ANH_CHIA_SE, anhDayDu, anhChiaSeSanPham } from "@/lib/site";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { BaiVietNhacToi } from "@/components/bai-viet-nhac-toi";
 import { ThuVienAnh } from "@/components/thu-vien-anh";
-import { PhimKeo, SwitchRoi } from "@/components/tam-lot";
+import { KeBay, KeoGoi, PhimKeo, SwitchRoi } from "@/components/tam-lot";
 import { ProductCard } from "@/components/product-card";
 import { ProductPurchase } from "@/components/product-purchase";
 import { ChiTietMon, NhanTinhTrang, PhanLoaiProvider } from "@/components/phan-loai";
@@ -266,6 +266,7 @@ export default async function ProductPage(props: Props) {
               </div>
 
               <ThuVienAnh product={product} />
+              <span aria-hidden className="bang-dinh" />
             </div>
             <PhimKeo className="absolute -bottom-3 left-8 w-32 sm:left-10 sm:w-40" />
             <SwitchRoi className="absolute bottom-3 right-10 w-8 rotate-12 sm:w-9" />
@@ -344,6 +345,7 @@ export default async function ProductPage(props: Props) {
         <section className="mt-16">
           <h2 className="font-display text-2xl font-extrabold tracking-tight text-fg sm:text-3xl">
             Món khác cùng nhóm
+            <KeoGoi className="ml-3 w-9 -rotate-12 align-middle" />
           </h2>
           {/* Số cột theo đúng số món: hàng cùng nhóm có khi chỉ còn 2-3 món, để 4 cột
               thì lưới chừa một ô trống bên phải. Class phải viết nguyên văn để Tailwind
@@ -361,7 +363,7 @@ export default async function ProductPage(props: Props) {
               <ProductCard key={p.id} product={toCard(p)} />
             ))}
           </div>
-          <div aria-hidden className="mt-3 h-3 rounded-full bg-surface-3 shadow-[0_4px_0_0_var(--border)]" />
+          <KeBay className="mt-10" />
         </section>
       )}
 

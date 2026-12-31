@@ -72,6 +72,44 @@ export function SwitchRoi({ className = "" }: { className?: string }) {
   );
 }
 
+const VI_KEO = {
+  dau: "var(--primary)",
+  bacha: "var(--vi-bacha-nen)",
+  caramel: "var(--vi-caramel-nen)",
+};
+
+/** Viên kẹo gói giấy: chấm nhỏ cạnh tiêu đề khối và trên mặt kệ */
+export function KeoGoi({ vi = "dau", className = "" }: { vi?: keyof typeof VI_KEO; className?: string }) {
+  return (
+    <svg
+      viewBox="0 0 48 28"
+      aria-hidden="true"
+      focusable="false"
+      fill={VI_KEO[vi]}
+      stroke="var(--fg)"
+      strokeWidth="2"
+      strokeLinejoin="round"
+      strokeLinecap="round"
+      className={`pointer-events-none inline-block shrink-0 ${className}`}
+    >
+      <path d="M14 14 3 6l2 8-2 8zM34 14l11-8-2 8 2 8z" />
+      <circle cx="24" cy="14" r="11" />
+      <path d="M18 7c4 3 4 10 0 14M27 4c4 5 4 15 0 20" fill="none" />
+    </svg>
+  );
+}
+
+/** Kệ bày hàng có hai viên kẹo để quên trên mặt kệ */
+export function KeBay({ className = "" }: { className?: string }) {
+  return (
+    <div aria-hidden className={`relative ${className}`}>
+      <KeoGoi vi="caramel" className="absolute bottom-full right-24 w-8 -rotate-6" />
+      <KeoGoi vi="bacha" className="absolute bottom-full right-12 w-9 rotate-6" />
+      <div className="h-3 rounded-full bg-surface-3 shadow-[0_4px_0_0_var(--border)]" />
+    </div>
+  );
+}
+
 /** Ba tấm ảnh xếp lệch bên phải đầu trang; tấm giữa hạ xuống cho giống xếp tay */
 const VI_TRI = [
   { cls: "mt-1", goc: "-5deg" },

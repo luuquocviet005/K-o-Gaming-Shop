@@ -116,7 +116,7 @@ Bo góc vừa: thẻ và phiếu `0.75rem`, nút lọc và nhãn dạng viên th
 - Chỉ dùng dữ liệu có thật: hãng, tình trạng, nơi có hàng, số lượng, nhóm. **Chưa có ngày kiểm hay độ mòn** vì Sheet chưa có cột; không bịa.
 
 ### Tấm lót chuột
-Mặt hồng in chữ thập, viền mực, đường chỉ may trong mép, bóng cứng. Là mặt bàn của tiệm: mỗi trang tối đa một tấm, nằm ở đầu trang hoặc dưới ảnh món. Đi cùng ba phím K-Ẹ-O; không rải thêm hình vẽ khác.
+Mặt hồng in chữ thập, viền mực, đường chỉ may trong mép, bóng cứng. Là mặt bàn của tiệm: mỗi trang tối đa một tấm, nằm ở đầu trang hoặc dưới ảnh món. Đi cùng ba phím K-Ẹ-O. Điểm xuyết nhẹ, mỗi chỗ một món: viên kẹo gói cạnh tiêu đề khối và trên kệ, băng dính trên ảnh món, linh vật ló sau phiếu tình trạng. Không đặt gần giá và nút mua.
 
 ### Thẻ sản phẩm
 - Viền mực, `rounded-xl`, bóng đổ cứng. Giá là tem hồng dâu chữ đơn cách. Ghi chú "Lưu ý" là khối nền hồng nhạt bo tròn (không dùng viền dày một bên).

@@ -6,6 +6,7 @@
 - Trang chủ: tấm lót, phím K-Ẹ-O, switch, ảnh hàng thật trên ô danh mục.
 - Trang sản phẩm và trang đã bán: ảnh đặt trên tấm lót, giá thành tem, khung viền mực.
 - Danh mục, tất cả sản phẩm, hãng, bài viết, chính sách, liên hệ, giỏ hàng: đầu trang cùng kiểu.
+- Thêm trang trí nhẹ theo ý chủ shop: viên kẹo gói, băng dính, linh vật ló sau phiếu tình trạng.
 - Chụp 11 trang ở 1440px và 390px, sáng và tối: không tràn ngang.
 
 ## Còn dở / cần chủ shop quyết
