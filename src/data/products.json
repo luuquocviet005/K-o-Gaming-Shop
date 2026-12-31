@@ -22,7 +22,7 @@
       "short": "Tai nghe",
       "icon": "tai-nghe",
       "blurb": "Tai nghe chụp tai, in-ear và soundcard.",
-      "soLuong": 12
+      "soLuong": 11
     },
     {
       "slug": "pad-chuot",
@@ -1224,38 +1224,6 @@
         }
       ],
       "anh": "/products/razer-barracuda-x-2022/den/01.webp?v=ff7ab67f"
-    },
-    {
-      "id": "sony-pulse-3d-wireless",
-      "slug": "sony-pulse-3d-wireless",
-      "ten": "Pulse 3D Wireless",
-      "hang": "Sony",
-      "danhMuc": "tai-nghe",
-      "gia": 1200000,
-      "tinhTrang": "Cũ · đủ hộp",
-      "nhomTinhTrang": "cu",
-      "diaDiem": "Đà Nẵng",
-      "soLuong": 1,
-      "anh": "/products/sony-pulse-3d-wireless/01.webp?v=e274b0d6",
-      "mau": "#b45309",
-      "phanLoai": [
-        {
-          "id": "den",
-          "ten": "Đen",
-          "gia": 1200000,
-          "tinhTrang": "Cũ · đủ hộp",
-          "nhomTinhTrang": "cu",
-          "soLuong": 1,
-          "anh": "/products/sony-pulse-3d-wireless/01.webp?v=e274b0d6",
-          "anhs": [
-            "/products/sony-pulse-3d-wireless/01.webp?v=e274b0d6",
-            "/products/sony-pulse-3d-wireless/02.webp?v=c8a64c9f",
-            "/products/sony-pulse-3d-wireless/03.webp?v=b460ea34",
-            "/products/sony-pulse-3d-wireless/04.webp?v=80ef6fee",
-            "/products/sony-pulse-3d-wireless/05.webp?v=113b2894"
-          ]
-        }
-      ]
     },
     {
       "id": "sony-inzone-e9-ier-g900-2",
