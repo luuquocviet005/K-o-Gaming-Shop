@@ -1,13 +1,13 @@
 ---
 title: "Tai nghe gaming Đà Nẵng: chọn mới, cũ chuẩn giá"
-description: Mua tai nghe gaming Đà Nẵng từ 400k tại Kẹo Gaming Gear: 12 món HyperX, Razer, Sony, ATK mới và cũ, qua nghe thử trước khi trả tiền, bảo hành 1 tháng.
+description: Mua tai nghe gaming Đà Nẵng từ 400k tại Kẹo Gaming Gear: 13 món HyperX, Razer, Sony, ATK mới và cũ, qua nghe thử trước khi trả tiền, bảo hành 1 tháng.
 date: 2026-12-17
-updated: 2026-12-28
+updated: 2026-12-31
 keyword: tai nghe gaming đà nẵng
 ---
-Đang tìm **tai nghe gaming Đà Nẵng** mà muốn đeo thử trước khi mua? Kẹo Gaming Gear hiện có 12 món trong mục tai nghe, từ 5 hãng (HyperX, Razer, Sony, ATK, Akko), gồm tai nghe chụp tai, tai nghe nhét tai và soundcard rời, giá từ 400.000đ đến 1.800.000đ. Anh em ở Đà Nẵng qua shop đeo thử, nghe thử, nói thử mic rồi mới trả tiền, mọi món đều bảo hành 1 tháng.
+Đang tìm **tai nghe gaming Đà Nẵng** mà muốn đeo thử trước khi mua? Kẹo Gaming Gear hiện có 13 món trong mục tai nghe, từ 6 hãng (HyperX, Razer, Sony, ATK, Akko, Simgot), gồm tai nghe chụp tai, tai nghe nhét tai và soundcard rời, giá từ 400.000đ đến 1.800.000đ. Anh em ở Đà Nẵng qua shop đeo thử, nghe thử, nói thử mic rồi mới trả tiền, mọi món đều bảo hành 1 tháng.
 
-Giá và số lượng trong bài lấy từ [danh mục tai nghe gaming](/danh-muc/tai-nghe/) ngày 28/12/2026. Hàng cũ thường chỉ có 1 chiếc, nên giá mới nhất và món còn hay hết luôn nằm trên trang từng món.
+Giá và số lượng trong bài lấy từ [danh mục tai nghe gaming](/danh-muc/tai-nghe/) ngày 31/12/2026. Hàng cũ thường chỉ có 1 chiếc, nên giá mới nhất và món còn hay hết luôn nằm trên trang từng món.
 
 ## Chụp tai hay nhét tai: chọn kiểu trước, chọn giá sau
 
@@ -33,11 +33,12 @@ Không chắc kiểu nào hợp mình thì cứ qua shop đeo thử cả hai ki�
 
 Đây là tầm giá có nhiều tai nghe cũ đáng tiền nhất ở shop:
 
-- **Razer Barracuda X 2022 (800.000đ, cũ không hộp, còn 18 chiếc: Đen 8, Trắng 10):** tai nghe chụp tai không dây của [Razer](/hang/razer/), là món tai nghe được tìm và bấm vào nhiều nhất trên web của shop. Số lượng còn nhiều nên anh em qua chọn được màu và chọn chiếc ưng ý. Xem tại [Razer Barracuda X 2022](/san-pham/razer-barracuda-x-2022/).
+- **Razer Barracuda X 2022 (800.000đ, cũ không hộp, còn 17 chiếc: Đen 7, Trắng 10):** tai nghe chụp tai không dây của [Razer](/hang/razer/), là món tai nghe được tìm và bấm vào nhiều nhất trên web của shop. Số lượng còn nhiều nên anh em qua chọn được màu và chọn chiếc ưng ý. Xem tại [Razer Barracuda X 2022](/san-pham/razer-barracuda-x-2022/).
 - **Sony Pulse 3D Wireless (1.200.000đ, cũ đủ hộp, màu Đen, còn 1 chiếc):** tai nghe không dây của Sony làm cho PS5, hợp anh em chơi máy console.
 
-### Từ 1.400.000đ trở lên: hàng mới và tai nghe in-ear cao cấp
+### Từ 1.300.000đ trở lên: hàng mới và tai nghe in-ear cao cấp
 
+- **Simgot EW300 HBB (1.300.000đ, cũ đủ hộp, còn 1 chiếc):** tai nghe nhét tai của Simgot, xem ảnh thật tại [Simgot EW300 HBB](/san-pham/simgot-ew300-hbb/).
 - **HyperX Cloud 2 (mới nguyên seal):** bản Trắng 1.400.000đ còn 8 chiếc, bản Đỏ 1.400.000đ đang hết. Xem tại [HyperX Cloud 2](/san-pham/hyperx-cloud-2/).
 - **Razer Moray (1.700.000đ, mới nguyên seal, còn 2 chiếc):** tai nghe nhét tai của Razer.
 - **Sony INZONE E9 (IER-G900) (1.800.000đ, cũ đủ hộp, còn 1 chiếc):** tai nghe nhét tai của Sony, còn bảo hành tới 11/11/2027, ngoài bảo hành 1 tháng của shop.
