@@ -22,7 +22,7 @@
       "short": "Tai nghe",
       "icon": "tai-nghe",
       "blurb": "Tai nghe chụp tai, in-ear và soundcard.",
-      "soLuong": 13
+      "soLuong": 12
     },
     {
       "slug": "pad-chuot",
@@ -924,7 +924,7 @@
       "tinhTrang": "Cũ · đủ hộp",
       "nhomTinhTrang": "cu",
       "diaDiem": "Đà Nẵng",
-      "soLuong": 2,
+      "soLuong": 1,
       "anh": "/products/wooting-80he/01.webp?v=c3af0bb0",
       "anhs": [
         "/products/wooting-80he/01.webp?v=c3af0bb0",
@@ -1127,20 +1127,6 @@
       "anh": "/products/hyperx-earbuds-2/den/01.webp?v=b21cea9d"
     },
     {
-      "id": "hyperx-soundcard-cloud-2",
-      "slug": "hyperx-soundcard-cloud-2",
-      "ten": "Soundcard cloud 2",
-      "hang": "HyperX",
-      "danhMuc": "tai-nghe",
-      "gia": 400000,
-      "tinhTrang": "Nobox",
-      "nhomTinhTrang": "khac",
-      "diaDiem": "Đà Nẵng",
-      "soLuong": 1,
-      "anh": "/products/hyperx-soundcard-cloud-2/01.webp?v=4a9f8f47",
-      "mau": "#c2185b"
-    },
-    {
       "id": "hyperx-earbuds-3",
       "slug": "hyperx-earbuds-3",
       "ten": "Earbuds 3",
@@ -1150,7 +1136,7 @@
       "tinhTrang": "Mới, nguyên seal",
       "nhomTinhTrang": "moi",
       "diaDiem": "Đà Nẵng",
-      "soLuong": 13,
+      "soLuong": 12,
       "mau": "#c2185b",
       "phanLoai": [
         {
@@ -1168,7 +1154,7 @@
           "gia": 650000,
           "tinhTrang": "Mới, nguyên seal",
           "nhomTinhTrang": "moi",
-          "soLuong": 5,
+          "soLuong": 4,
           "anh": "/products/hyperx-earbuds-3/den/01.webp?v=f2e55e60"
         }
       ],
@@ -1589,7 +1575,7 @@
       "tinhTrang": "Mới",
       "nhomTinhTrang": "moi",
       "diaDiem": "Đà Nẵng",
-      "soLuong": 2,
+      "soLuong": 1,
       "anh": "/products/atk-grip-atk/01.webp?v=d87d61bb",
       "anhs": [
         "/products/atk-grip-atk/01.webp?v=d87d61bb",
