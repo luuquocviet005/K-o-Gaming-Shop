@@ -233,6 +233,14 @@ export function hangNoiBat(limit = 8): Product[] {
   return [...dauBang, ...conLai].slice(0, limit);
 }
 
+/** Món còn hàng, có ảnh thật, giá cao trước: ảnh trưng ở đầu trang và ô danh mục */
+export function monTrungBay(ds: Product[], limit: number, boQua: Product[] = []): Product[] {
+  return ds
+    .filter((p) => p.anh && conHang(p) && !boQua.includes(p))
+    .sort((a, b) => b.gia - a.gia)
+    .slice(0, limit);
+}
+
 /** Hàng còn ít — mỗi món chỉ 1 cái thì mất là hết */
 export function hangDocNhat(limit = 8): Product[] {
   return products

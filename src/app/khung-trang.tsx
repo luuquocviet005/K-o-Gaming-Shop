@@ -157,7 +157,10 @@ export function KhungTrang({
 
         <CartProvider>
           <Header />
-          <main id="noi-dung">{children}</main>
+          <main id="noi-dung" className="relative">
+            <div aria-hidden="true" className="nen-cham pointer-events-none absolute inset-x-0 top-0 -z-10 h-[46rem]" />
+            {children}
+          </main>
           <Footer />
           <AiChatbox />
         </CartProvider>

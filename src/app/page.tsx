@@ -5,13 +5,18 @@ import {
   hangDocNhat,
   hangMoi,
   hangNoiBat,
+  monTrungBay,
   products,
+  productsByCategory,
   tatCaDiaDiem,
   toCard,
 } from "@/lib/products";
+import type { Product } from "@/lib/products";
 import { site } from "@/lib/site";
 import { ProductCard } from "@/components/product-card";
 import { BanXap } from "@/components/ban-xap";
+import { PhimKeo, SwitchRoi } from "@/components/tam-lot";
+import { banThuNho } from "@/components/product-art";
 import {
   ArrowRightIcon,
   CategoryIcon,
@@ -50,8 +55,6 @@ export default function HomePage() {
     <>
       {/* ═══════════════ 1 · HERO: BÀN GÓC MÁY ═══════════════ */}
       <section className="relative overflow-hidden border-b-2 border-border-strong">
-        <div aria-hidden className="nen-cham pointer-events-none absolute inset-0" />
-
         <div className="container-page relative grid items-center gap-8 py-10 lg:grid-cols-[1fr_1.1fr] lg:py-16">
           <div className="animate-rise lg:relative lg:z-30 lg:-mr-16">
             <h1 className="font-display text-[3.25rem] font-extrabold leading-[0.95] tracking-tight text-fg sm:text-7xl lg:text-[5.5rem]">
@@ -105,10 +108,10 @@ export default function HomePage() {
 
           {/* Mặt bàn: ba món xếp lệch, mascot ngồi góc */}
           <div className="relative mx-auto h-[23rem] w-full max-w-[34rem] sm:h-[32rem] lg:h-[40rem] lg:max-w-none">
-            <div
-              aria-hidden
-              className="absolute inset-x-[4%] inset-y-[6%] rounded-[3rem] bg-surface-3 opacity-70"
-            />
+            {/* !absolute: tam-lot tự đặt position: relative */}
+            <div aria-hidden className="tam-lot !absolute inset-x-[4%] inset-y-[6%]" />
+            <PhimKeo className="absolute bottom-[7%] left-[8%] w-[46%] sm:left-[21%] sm:w-[37%]" />
+            <SwitchRoi className="absolute bottom-[25%] left-[25%] hidden w-[6%] -rotate-[14deg] sm:block" />
             <BanXap items={ban} />
             {/* eslint-disable-next-line @next/next/no-img-element -- static export */}
             <img
@@ -128,11 +131,11 @@ export default function HomePage() {
 
         <ul className="hien-dan mt-8 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4 lg:grid-rows-2">
           <li className="col-span-2 lg:row-span-2">
-            <HuKeo danhMuc={dsDanhMuc[0]} mau={mauHu[0]} lon />
+            <HuKeo danhMuc={dsDanhMuc[0]} mau={mauHu[0]} boQua={ban} lon />
           </li>
           {dsDanhMuc.slice(1).map((c, i) => (
             <li key={c.slug}>
-              <HuKeo danhMuc={c} mau={mauHu[(i + 1) % mauHu.length]} />
+              <HuKeo danhMuc={c} mau={mauHu[(i + 1) % mauHu.length]} boQua={ban} />
             </li>
           ))}
         </ul>
@@ -325,12 +328,16 @@ export default function HomePage() {
 function HuKeo({
   danhMuc,
   mau,
+  boQua,
   lon = false,
 }: {
   danhMuc: (typeof categories)[number];
   mau: string;
+  /** Món đã nằm ở đầu trang chủ, khỏi trưng lại */
+  boQua: Product[];
   lon?: boolean;
 }) {
+  const anh = monTrungBay(productsByCategory(danhMuc.slug), lon ? 2 : 1, boQua);
   return (
     <Link
       href={`/danh-muc/${danhMuc.slug}/`}
@@ -339,6 +346,30 @@ function HuKeo({
       }`}
     >
       <CategoryIcon khoa={danhMuc.icon} width={lon ? 56 : 30} height={lon ? 56 : 30} />
+
+      {anh.map((p, i) => (
+        <span
+          key={p.id}
+          aria-hidden
+          className={`tem-dan pointer-events-none absolute rounded-lg border-2 border-fg bg-surface p-1 pb-2.5 shadow-[3px_4px_0_0_var(--border-strong)] transition-transform duration-200 group-hover:rotate-0 ${
+            lon
+              ? ["-top-3 right-3.5 z-10 w-24 sm:right-[5%] sm:top-[9%] sm:w-1/4", "-top-0.5 right-24 w-20 sm:right-[11%] sm:top-[42%] sm:w-[22%]"][i]
+              : "-top-2.5 right-2.5 w-16 sm:right-3.5 sm:top-[calc(50%-3rem)] sm:w-[5.4rem]"
+          }`}
+          style={{ "--goc": ["7deg", "-6deg"][i] } as CSSProperties}
+        >
+          {/* eslint-disable-next-line @next/next/no-img-element -- static export */}
+          <img
+            src={banThuNho(p.anh!) ?? p.anh!}
+            alt=""
+            width={128}
+            height={128}
+            loading="lazy"
+            decoding="async"
+            className="aspect-square w-full rounded-[3px] object-cover"
+          />
+        </span>
+      ))}
 
       <span className="block">
         <span

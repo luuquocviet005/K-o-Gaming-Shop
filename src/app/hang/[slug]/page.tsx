@@ -6,6 +6,7 @@ import {
   getTrangHang,
   gioiThieuNhom,
   hangNoiBat,
+  monTrungBay,
   tatCaTrangHang,
   tenLoaiHang,
   toCard,
@@ -15,6 +16,7 @@ import {
 import { site, ANH_CHIA_SE, anhDayDu, anhChiaSeSanPham } from "@/lib/site";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { BaiVietNhacToi } from "@/components/bai-viet-nhac-toi";
+import { DauTrang } from "@/components/tam-lot";
 import { ProductCard } from "@/components/product-card";
 
 export const dynamicParams = false;
@@ -98,18 +100,12 @@ export default async function TrangHangPage(props: Props) {
         ]}
       />
 
-      <header className="phieu mt-6 max-w-3xl p-6 sm:p-8">
-        <p className="font-mono text-xs font-semibold uppercase tracking-wider text-fg-subtle">
-          Hãng · {t.ten}
-        </p>
-        <h1 className="mt-2 font-display text-3xl font-extrabold tracking-tight text-fg sm:text-4xl">
-          {tieuDeHang(t)}
-        </h1>
-        <p className="mt-3 max-w-2xl border-t border-dashed border-border-strong pt-3 text-fg-muted">
+      <DauTrang nhan={`Hãng · ${t.ten}`} tieuDe={tieuDeHang(t)} mon={monTrungBay(t.dsMon, 3)}>
+        <p>
           {gioiThieu ||
             `Hàng ${t.ten} đang tạm hết. Tụi mình nhập thêm thường xuyên, nhắn shop để được báo khi có món mới.`}
         </p>
-      </header>
+      </DauTrang>
 
       {khoi.map(([dm, ds]) => (
         <section key={dm} className="mt-12">

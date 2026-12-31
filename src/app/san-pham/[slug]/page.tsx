@@ -17,6 +17,7 @@ import { site, ANH_CHIA_SE, anhDayDu, anhChiaSeSanPham } from "@/lib/site";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { BaiVietNhacToi } from "@/components/bai-viet-nhac-toi";
 import { ThuVienAnh } from "@/components/thu-vien-anh";
+import { PhimKeo, SwitchRoi } from "@/components/tam-lot";
 import { ProductCard } from "@/components/product-card";
 import { ProductPurchase } from "@/components/product-purchase";
 import { ChiTietMon, NhanTinhTrang, PhanLoaiProvider } from "@/components/phan-loai";
@@ -257,15 +258,20 @@ export default async function ProductPage(props: Props) {
       <div className="mt-6 grid grid-cols-1 gap-10 lg:grid-cols-2 lg:gap-14">
         {/* ── Ảnh ── */}
         <div className="lg:sticky lg:top-28 lg:self-start">
-          <div className="relative">
-            <div className="absolute left-6 top-6 z-10">
-              <NhanTinhTrang product={product} />
-            </div>
+          {/* Ảnh dán trên tấm lót như mặt bàn trang chủ; ba phím nằm ở mép dưới, dưới ảnh */}
+          <div className="tam-lot px-5 pb-16 pt-6 sm:px-9 sm:pb-20 sm:pt-9">
+            <div className="relative">
+              <div className="absolute left-4 top-4 z-10">
+                <NhanTinhTrang product={product} />
+              </div>
 
-            <ThuVienAnh product={product} />
+              <ThuVienAnh product={product} />
+            </div>
+            <PhimKeo className="absolute -bottom-3 left-8 w-32 sm:left-10 sm:w-40" />
+            <SwitchRoi className="absolute bottom-3 right-10 w-8 rotate-12 sm:w-9" />
           </div>
 
-          <ul className="mt-4 grid gap-2 sm:grid-cols-2">
+          <ul className="mt-8 grid gap-2 sm:grid-cols-2">
             <li className="flex items-center gap-2.5 rounded-lg border-2 border-fg bg-surface p-3.5 text-xs leading-snug text-fg-muted">
               <MapPinIcon width={19} height={19} className="shrink-0 text-primary" />
               Hàng ở {product.diaDiem}: qua test trực tiếp, ở tỉnh thì nhắn tụi mình gửi ảnh thật trước khi chốt
@@ -355,6 +361,7 @@ export default async function ProductPage(props: Props) {
               <ProductCard key={p.id} product={toCard(p)} />
             ))}
           </div>
+          <div aria-hidden className="mt-3 h-3 rounded-full bg-surface-3 shadow-[0_4px_0_0_var(--border)]" />
         </section>
       )}
 

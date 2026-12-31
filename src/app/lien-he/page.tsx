@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { site } from "@/lib/site";
 import { Breadcrumbs } from "@/components/breadcrumbs";
+import { DauTrang } from "@/components/tam-lot";
 import { ContactForm } from "@/components/contact-form";
 import {
   ClockIcon,
@@ -74,15 +75,12 @@ export default function ContactPage() {
     <div className="container-page py-8 lg:py-12">
       <Breadcrumbs items={[{ label: "Liên hệ" }]} />
 
-      <header className="mt-6 max-w-2xl">
-        <h1 className="font-display text-3xl font-extrabold tracking-tight text-fg sm:text-4xl">
-          Liên hệ với KẸO
-        </h1>
-        <p className="mt-3 text-fg-muted">
+      <DauTrang tieuDe="Liên hệ với KẸO">
+        <p>
           Cần tư vấn chọn gear, hỏi bảo hành, hay muốn báo giá số lượng lớn cho
           phòng net? Chọn kênh nào tiện nhất với bạn.
         </p>
-      </header>
+      </DauTrang>
 
       <div className="mt-10 grid grid-cols-1 gap-6 lg:grid-cols-[1fr_1.2fr] lg:gap-10">
         <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-1">

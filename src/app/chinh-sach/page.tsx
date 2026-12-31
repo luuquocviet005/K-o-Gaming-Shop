@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { site } from "@/lib/site";
 import { formatVND } from "@/lib/format";
 import { Breadcrumbs } from "@/components/breadcrumbs";
+import { DauTrang } from "@/components/tam-lot";
 
 export const metadata: Metadata = {
   title: "Chính sách mua bán",
@@ -106,11 +107,8 @@ export default function PolicyPage() {
     <div className="container-page py-8 lg:py-12">
       <Breadcrumbs items={[{ label: "Chính sách" }]} />
 
-      <header className="mt-6 max-w-2xl">
-        <h1 className="font-display text-3xl font-extrabold tracking-tight text-fg sm:text-4xl">
-          Chính sách mua bán
-        </h1>
-        <p className="mt-3 text-fg-muted">
+      <DauTrang tieuDe="Chính sách mua bán">
+        <p>
           Viết thẳng, không cài chữ nhỏ. Phần lớn hàng ở đây là đồ đã qua sử
           dụng, nên trang này nói rõ tụi mình làm được gì và không làm được gì.
           Có chỗ nào chưa rõ, nhắn{" "}
@@ -118,7 +116,7 @@ export default function PolicyPage() {
             href={site.social.zalo}
             target="_blank"
             rel="noopener noreferrer"
-            className="font-semibold text-primary-ink underline underline-offset-2"
+            className="font-semibold text-dai-dam-chu underline underline-offset-2"
           >
             Zalo
           </a>
@@ -127,20 +125,20 @@ export default function PolicyPage() {
             href={site.social.facebook}
             target="_blank"
             rel="noopener noreferrer"
-            className="font-semibold text-primary-ink underline underline-offset-2"
+            className="font-semibold text-dai-dam-chu underline underline-offset-2"
           >
             Facebook
           </a>{" "}
           hoặc gọi{" "}
           <a
             href={site.contact.phoneHref}
-            className="font-semibold text-primary-ink underline underline-offset-2"
+            className="font-semibold text-dai-dam-chu underline underline-offset-2"
           >
             {site.contact.phone}
           </a>
           .
         </p>
-      </header>
+      </DauTrang>
 
       <div className="mt-10 grid gap-8 lg:grid-cols-[15rem_1fr] lg:gap-12">
         <nav

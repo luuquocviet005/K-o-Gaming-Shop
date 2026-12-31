@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ngayVN, tatCaBaiViet } from "@/lib/bai-viet";
 import { Breadcrumbs } from "@/components/breadcrumbs";
+import { DauTrang } from "@/components/tam-lot";
 
 const dsBai = tatCaBaiViet();
 
@@ -19,14 +20,11 @@ export default function DanhSachBaiViet() {
     <div className="container-page py-8 lg:py-12">
       <Breadcrumbs items={[{ label: "Bài viết" }]} />
 
-      <header className="mt-6 max-w-2xl">
-        <h1 className="font-display text-3xl font-extrabold tracking-tight text-fg sm:text-4xl">
-          Bài viết về gaming gear
-        </h1>
-        <p className="mt-3 text-fg-muted">
+      <DauTrang tieuDe="Bài viết về gaming gear">
+        <p>
           Kinh nghiệm chọn và kiểm gear cũ, mới mà tụi mình gom được khi bán hàng.
         </p>
-      </header>
+      </DauTrang>
 
       {dsBai.length === 0 ? (
         <p className="mt-8 text-fg-muted">Chưa có bài viết nào.</p>
