@@ -56,8 +56,8 @@ function KhoiMua({ product, soDaBan }: { product: MonDangXem; soDaBan: number })
 
   return (
     <div className="mt-6">
-      <div className="flex flex-wrap items-baseline gap-3">
-        <span className="font-mono text-4xl font-semibold tracking-tight text-fg">
+      <div className="flex flex-wrap items-center gap-3">
+        <span className="rounded-xl border-2 border-fg bg-primary px-4 py-1.5 font-mono text-3xl font-bold tracking-tight text-on-primary shadow-[4px_5px_0_0_var(--border-strong)] sm:text-4xl">
           {formatGia(product)}
         </span>
         {product.donViGia && (
@@ -81,7 +81,7 @@ function KhoiMua({ product, soDaBan }: { product: MonDangXem; soDaBan: number })
 
       {/* Ghi chú tình trạng — đặt ngay dưới giá vì đây là thứ quyết định mua hay không */}
       {product.note && (
-        <div className="mt-4 rounded-lg border border-candy/30 bg-candy-soft px-4 py-3.5">
+        <div className="mt-4 rounded-xl border-2 border-fg bg-candy-soft px-4 py-3.5">
           <p className="text-xs font-bold uppercase tracking-wider text-candy-ink">
             Tình trạng thực tế
           </p>

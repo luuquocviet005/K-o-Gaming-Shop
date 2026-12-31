@@ -6,7 +6,7 @@ Hai nửa ở hai repo:
   chạy trên Render (`site.chatbot.api` trong `src/lib/site.ts`).
 
 ## Chạy thế nào
-- Mở khung chat (hoặc mở menu nút nổi trên di động) là gọi đánh thức Render:
+- Mở khung chat (hoặc mở menu nút nổi) là gọi đánh thức Render:
   bản miễn phí ngủ sau ~15 phút, dậy mất 50–60 giây. Chờ trả lời tối đa 65
   giây; quá 8 giây thì đổi dòng chờ thành "Trợ lý đang khởi động…".
 - Backend không trả lời → trình duyệt tự trả lời (`tra-loi-du-phong.ts`):
@@ -21,15 +21,10 @@ Hai nửa ở hai repo:
   Kịch bản trên Google Sheet, đổi tên ở đó là việc riêng.
 
 ## Nút liên hệ trên máy tính
-- Hai ô "Nhắn Zalo" và "Nhắn Messenger" (`LienHeMayTinh` trong `nut-noi.tsx`) luôn hiện
-  riêng ở máy tính (`lg`), nằm TRÊN nút chat. Chúng là phần tử đầu của cột trong
-  `index.tsx` nên khi khung chat mở ra chúng tự bị đẩy lên. Đừng bọc chúng trong
-  nhánh `open ? ... : ...`.
-- Máy tính ẩn hai nút Messenger/Zalo nhỏ ở đầu khung chat (`lg:hidden`) để khỏi trùng.
-  Di động giữ nguyên: menu bung từ nút tròn, đầu khung chat vẫn có hai nút đó.
-- Trang giỏ hàng (`gon` trong `index.tsx`): máy tính cũng chỉ có nút tròn và menu
-  như di động, không có hai ô riêng. Khối tóm tắt đơn đã có ba nút đặt hàng, cụm
-  nổi đầy đủ (cao 174px) đè lên chính các nút đó trên màn laptop.
+- Một nút nổi cho mọi cỡ màn (`NutNoi` trong `nut-noi.tsx`): bấm mới bung menu Chat AI /
+  Zalo / Messenger. Khung chat mở ra thì nút ẩn đi, hai nút Messenger/Zalo nhỏ nằm ở đầu khung.
+- Trang giỏ hàng (`gon` trong `index.tsx`): máy tính chỉ có nút tròn, không kèm chữ
+  "Nhắn shop", vì khối tóm tắt đơn đã có ba nút đặt hàng ở gần đó.
 
 ## Bẫy đã gặp
 - Trạng thái chat phải ở `useTroChuyen` (gọi từ `index.tsx`), không trong

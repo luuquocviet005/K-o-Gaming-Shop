@@ -64,6 +64,13 @@
   --dai-dam-chu: #2a1620;
   --dai-dam-mo: #5a1d38;
 
+  /* Tấm lót chuột: hoạ tiết in chìm, đường chỉ may, con switch rời. Nền tấm lót
+     là --dai-dam-nen, chữ đè lên dùng --dai-dam-chu / --dai-dam-mo. */
+  --lot-in: #f192b5;
+  --lot-chi: #a8506f;
+  --lot-truc-switch: #63c7a6;
+  --lot-de-switch: #4a2a3a;
+
   /* Nền mờ sau ảnh phóng to. CỐ Ý để tối ở CẢ hai giao diện: nền phóng to phải
      làm ảnh nổi lên, nên nó luôn tối bất kể trang đang sáng hay tối. Dùng
      var(--fg) thì ở giao diện tối nó hoá gần trắng, chói mắt. */
@@ -122,6 +129,11 @@
   --dai-dam-nen: #4a1d33;
   --dai-dam-chu: #ffe9f1;
   --dai-dam-mo: #f0b4cc;
+
+  --lot-in: #5e2a44;
+  --lot-chi: #f0b4cc;
+  --lot-truc-switch: #4fb192;
+  --lot-de-switch: #140b10;
 
   --warning: #fbbf24;
   --star: #fbbf24;
@@ -270,6 +282,50 @@ body {
   border-radius: 0.75rem;
   background: var(--surface);
   box-shadow: 4px 5px 0 0 var(--border-strong);
+}
+
+/* Tấm lót chuột: mặt hồng in chữ thập, viền mực, đường chỉ may chạy trong mép.
+   Hoạ tiết nằm lớp âm trong stacking context riêng nên nội dung luôn ở trên. */
+@utility tam-lot {
+  position: relative;
+  isolation: isolate;
+  border: 2px solid var(--fg);
+  border-radius: 1.75rem;
+  background-color: var(--dai-dam-nen);
+  box-shadow: 5px 6px 0 0 var(--border-strong);
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    background-color: var(--lot-in);
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Cpath d='M22 17v10M17 22h10' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E")
+      50% 50% / 44px;
+  }
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 8px;
+    z-index: -1;
+    border: 2px dashed var(--lot-chi);
+    border-radius: calc(1.75rem - 9px);
+    opacity: 0.6;
+  }
+}
+
+/* Miếng băng dính giấy dán giữa mép trên tấm ảnh, hai đầu xé răng cưa */
+@utility bang-dinh {
+  position: absolute;
+  z-index: 10;
+  top: -0.8rem;
+  left: 50%;
+  width: 6rem;
+  height: 1.6rem;
+  transform: translateX(-50%) rotate(-3deg);
+  background-color: color-mix(in srgb, var(--vi-caramel-nen) 88%, transparent);
+  clip-path: polygon(0 0, 100% 0, 96% 20%, 100% 40%, 96% 60%, 100% 80%, 96% 100%, 0 100%, 4% 80%, 0 60%, 4% 40%, 0 20%);
+  pointer-events: none;
 }
 
 /* Nút bấm có chiều sâu: bóng cứng bên dưới, bấm thì lún xuống */

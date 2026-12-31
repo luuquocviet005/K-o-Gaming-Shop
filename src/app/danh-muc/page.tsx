@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { categories, products, tatCaTrangHang, toCard } from "@/lib/products";
+import { categories, hangNoiBat, products, tatCaTrangHang, toCard } from "@/lib/products";
 import { Breadcrumbs } from "@/components/breadcrumbs";
+import { DauTrang } from "@/components/tam-lot";
 import { ProductBrowser } from "@/components/product-browser";
 import { CategoryIcon } from "@/components/icons";
 
@@ -18,17 +19,14 @@ export default function AllProductsPage() {
     <div className="container-page py-8 lg:py-12">
       <Breadcrumbs items={[{ label: "Tất cả sản phẩm" }]} />
 
-      <header className="mt-6">
-        <h1 className="font-display text-3xl font-extrabold tracking-tight text-fg sm:text-4xl">
-          Tất cả sản phẩm
-        </h1>
-        <p className="mt-2 max-w-2xl text-fg-muted">
+      <DauTrang tieuDe="Tất cả sản phẩm" mon={hangNoiBat(3)}>
+        <p>
           {products.length} món đang có sẵn. Dùng bộ lọc bên trái để chọn theo
           tình trạng, tầm giá, hãng hoặc khu vực đang giữ hàng.
         </p>
-      </header>
+      </DauTrang>
 
-      <nav aria-label="Lọc theo danh mục" className="mt-6">
+      <nav aria-label="Lọc theo danh mục" className="mt-10">
         <ul className="no-scrollbar flex gap-2 overflow-x-auto pb-1">
           <li>
             <span

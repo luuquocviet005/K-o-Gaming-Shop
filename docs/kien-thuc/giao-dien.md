@@ -30,15 +30,23 @@
   hiện (vd logo). Lighthouse và Chrome DevTools báo lỗi cả hai. Đừng làm mờ chữ
   bằng `opacity` trên nền màu: `contrast.mjs` không tính opacity nên không bắt được.
 
+## Tấm lót chuột (đồ trang trí chung)
+
+- Lớp `tam-lot` ở `globals.css` là mặt lót hồng có chỉ may; màu ở `--lot-*` và `--dai-dam-*`. Chữ đè lên lót dùng `text-dai-dam-chu` / `text-dai-dam-mo`, không dùng `text-fg-muted` hay `text-primary-ink`.
+- `src/components/tam-lot.tsx`: `DauTrang` (đầu trang danh mục, hãng, bài viết, chính sách, liên hệ), `PhimKeo`, `SwitchRoi`. Trang mới lấy `DauTrang`, đừng dựng tiêu đề riêng.
+- Trang sản phẩm và trang đã bán đặt ảnh trên lót; phím và switch nằm ở mép dưới, không đè lên ảnh, giá hay nút mua.
+- Ảnh trên lót và trên ô danh mục trang chủ do `monTrungBay` chọn: còn hàng, có ảnh, giá cao trước.
+- Trang trí nhỏ: `KeoGoi`, `KeBay` (cùng file), lớp `bang-dinh`. Khung ảnh có `overflow-hidden` nên băng dính phải nằm ngoài khung.
+- `tam-lot` tự đặt `position: relative`; muốn đặt tuyệt đối thì viết `!absolute`.
+
 ## Nút nổi
-- Di động: MỘT nút tròn 🍬, bấm bung Chat AI / Zalo / Messenger ("Hỏi về món
+- Mọi cỡ màn: MỘT nút 🍬, bấm bung Chat AI / Zalo / Messenger ("Hỏi về món
   này" trên trang sản phẩm, đặt sát ngón tay vì chủ shop rep Messenger nhanh
   nhất). Đừng thêm nút nổi riêng — nhiều nút chồng nhau che nút "Thêm vào giỏ".
 - Tên món (h1 trang sản phẩm và trang đã bán) có `pr-16` dưới cỡ `lg` để nút tròn
   không đè lên chữ. Đổi cỡ hay vị trí nút thì chỉnh theo.
-- Máy tính: nút "Chat tư vấn Kẹo AI", phía trên có hai ô Nhắn Zalo / Nhắn
-  Messenger riêng (chi tiết ở chatbot.md). Riêng trang giỏ hàng dùng nút tròn như
-  di động để khỏi che nút đặt hàng.
+- Máy tính: nút có thêm chữ "Nhắn shop" (chi tiết ở chatbot.md). Riêng trang giỏ
+  hàng dùng nút tròn như di động để khỏi che nút đặt hàng.
 - `html` và `body` cùng có `overflow-x: clip` (thiếu một trong hai là mất tác
   dụng): hiệu ứng transform (con dấu `dap-dau` phóng to 1,7
   lần trước khi cuộn tới) thò ra mép phải sẽ làm trang kéo lệch ngang được. Đừng

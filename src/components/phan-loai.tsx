@@ -189,7 +189,14 @@ export function ChiTietMon({ product, tenNhom }: { product: Product; tenNhom?: s
       )}
 
       {/* Phiếu tình trạng: chỉ dùng dữ liệu có thật trong Sheet, không bịa ngày kiểm hay độ mòn */}
-      <section className="mt-10 overflow-hidden rounded-xl border-2 border-fg bg-surface shadow-[5px_6px_0_0_var(--border-strong)]">
+      {/* Linh vật ló đầu sau phiếu. mt-20 đủ cao để không chạm khối phía trên. */}
+      <div aria-hidden className="pointer-events-none relative mt-20">
+        <span className="absolute bottom-0 right-6 block h-[4.4rem] w-[4.6rem] overflow-hidden">
+          {/* eslint-disable-next-line @next/next/no-img-element -- static export */}
+          <img src="/mascot.png" alt="" width={551} height={1200} loading="lazy" className="w-full" />
+        </span>
+      </div>
+      <section className="overflow-hidden rounded-xl border-2 border-fg bg-surface shadow-[5px_6px_0_0_var(--border-strong)]">
         <div className="flex items-center justify-between gap-4 border-b-2 border-dashed border-border-strong bg-surface-2 px-5 py-3">
           <h2 className="font-mono text-sm font-bold uppercase tracking-widest text-fg">
             Phiếu tình trạng

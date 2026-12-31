@@ -164,7 +164,7 @@ function ThuVienAnhNoi({ product }: { product: Product }) {
   // Chưa có ảnh thật thì vẽ hình minh hoạ như cũ
   if (anhs.length === 0) {
     return (
-      <div className="relative overflow-hidden rounded-lg border-2 border-fg bg-surface p-8">
+      <div className="relative overflow-hidden rounded-2xl border-2 border-fg bg-surface shadow-[5px_6px_0_0_var(--border-strong)] p-8">
         <div className="mx-auto aspect-square w-full max-w-md">
           <ProductMedia
             product={product}
@@ -197,7 +197,9 @@ function ThuVienAnhNoi({ product }: { product: Product }) {
 
   return (
     <>
-      <div className="relative overflow-hidden rounded-lg border-2 border-fg bg-surface">
+      <div className="relative overflow-hidden rounded-2xl border-2 border-fg bg-surface shadow-[5px_6px_0_0_var(--border-strong)]">
+        {/* Bọc riêng dải ảnh để mũi tên và dải chấm canh theo ảnh, không theo dòng chú thích */}
+        <div className="relative">
         <div
           ref={rangRef}
           onScroll={khiCuon}
@@ -268,11 +270,11 @@ function ThuVienAnhNoi({ product }: { product: Product }) {
             </p>
           </>
         )}
+        </div>
+        <p className="border-t-2 border-dashed border-border-strong px-4 py-2.5 text-center text-xs text-fg-muted">
+          Bấm vào ảnh để phóng to
+        </p>
       </div>
-
-      <p className="mt-2 text-center text-xs text-fg-subtle">
-        Bấm vào ảnh để phóng to
-      </p>
 
       {/* ─────────────── Khung phóng to ─────────────── */}
       {phongTo !== null &&

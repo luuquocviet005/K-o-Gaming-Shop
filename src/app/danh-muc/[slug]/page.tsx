@@ -2,10 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { TU_VAN_DANH_MUC } from "@/lib/tu-van-danh-muc";
-import { categories, getCategory, gioiThieuNhom, productsByCategory, toCard } from "@/lib/products";
+import { categories, getCategory, gioiThieuNhom, monTrungBay, productsByCategory, toCard } from "@/lib/products";
 import { site, ANH_CHIA_SE, anhDayDu, anhChiaSeSanPham } from "@/lib/site";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { BaiVietNhacToi } from "@/components/bai-viet-nhac-toi";
+import { DauTrang } from "@/components/tam-lot";
 import { ProductBrowser } from "@/components/product-browser";
 import { CategoryIcon } from "@/components/icons";
 
@@ -80,25 +81,12 @@ export default async function CategoryPage(props: Props) {
         ]}
       />
 
-      {/* Icon đứng cùng dòng với tiêu đề, không bọc trong ô vuông riêng: ô icon trên
-          đầu tiêu đề là khuôn thẻ tính năng AI, đọc ra là hàng mẫu chứ không phải shop. */}
-      <header className="mt-6">
-        <div className="flex items-center gap-3">
-          <CategoryIcon
-            khoa={category.icon}
-            width={30}
-            height={30}
-            className="shrink-0 text-primary-ink"
-          />
-          <h1 className="font-display text-3xl font-extrabold tracking-tight text-fg sm:text-4xl">
-            {category.name}
-          </h1>
-        </div>
-        <p className="mt-2 max-w-[58ch] text-fg-muted">{category.blurb}</p>
-        {gioiThieu && <p className="mt-1.5 max-w-[58ch] text-sm text-fg-muted">{gioiThieu}</p>}
-      </header>
+      <DauTrang tieuDe={category.name} mon={monTrungBay(dsMon, 3)}>
+        <p>{category.blurb}</p>
+        {gioiThieu && <p className="text-sm">{gioiThieu}</p>}
+      </DauTrang>
 
-      <nav aria-label="Đổi danh mục" className="mt-6">
+      <nav aria-label="Đổi danh mục" className="mt-10">
         <ul className="no-scrollbar flex gap-2 overflow-x-auto pb-1">
           <li>
             <Link
