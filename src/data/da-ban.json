@@ -1,6 +1,42 @@
 {
   "daBan": [
     {
+      "slug": "akko-air-01",
+      "ten": "Air 01",
+      "hang": "Akko",
+      "danhMuc": "ban-phim",
+      "gia": 1500000,
+      "tinhTrang": "Mới",
+      "nhomTinhTrang": "moi",
+      "anh": "/products/akko-air-01/01.webp?v=684c03c5",
+      "mau": "#0f172a",
+      "banLuc": "2027-01-01"
+    },
+    {
+      "slug": "fgg-mad60-v2",
+      "ten": "Mad60 v2",
+      "hang": "FGG",
+      "danhMuc": "ban-phim",
+      "gia": 500000,
+      "tinhTrang": "New + 2nd",
+      "nhomTinhTrang": "khac",
+      "anh": "/products/fgg-mad60-v2/trang/01.webp?v=e09abec9",
+      "mau": "#0f172a",
+      "banLuc": "2027-01-01"
+    },
+    {
+      "slug": "simgot-ew300-hbb",
+      "ten": "EW300 HBB",
+      "hang": "Simgot",
+      "danhMuc": "tai-nghe",
+      "gia": 1300000,
+      "tinhTrang": "Cũ · đủ hộp",
+      "nhomTinhTrang": "cu",
+      "anh": "/products/simgot-ew300-hbb/01.webp?v=b45dd8af",
+      "mau": "#dc2626",
+      "banLuc": "2027-01-01"
+    },
+    {
       "slug": "atk-x1-ultimate-v1",
       "ten": "X1 Ultimate v1",
       "hang": "ATK",
