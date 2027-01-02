@@ -6,7 +6,7 @@
       "short": "Chuột",
       "icon": "chuot",
       "blurb": "Chuột gaming hàng cũ và hàng mới — mô tả đúng tình trạng, không tô hồng.",
-      "soLuong": 19
+      "soLuong": 22
     },
     {
       "slug": "ban-phim",
@@ -14,7 +14,7 @@
       "short": "Bàn phím",
       "icon": "ban-phim",
       "blurb": "Bàn phím cơ, bàn phím HE, kit và case rời.",
-      "soLuong": 16
+      "soLuong": 18
     },
     {
       "slug": "tai-nghe",
@@ -594,6 +594,95 @@
       "anh": "/products/atk-f1-ultimate-v3-newseal/hong/01.webp?v=362db4e5"
     },
     {
+      "id": "razer-deathadder-v3-pro",
+      "slug": "razer-deathadder-v3-pro",
+      "ten": "DeathAdder V3 Pro",
+      "hang": "Razer",
+      "danhMuc": "chuot",
+      "gia": 1100000,
+      "tinhTrang": "Cũ · đủ hộp",
+      "nhomTinhTrang": "cu",
+      "diaDiem": "Đà Nẵng",
+      "soLuong": 1,
+      "mau": "#4338ca",
+      "phanLoai": [
+        {
+          "id": "den",
+          "ten": "Đen",
+          "gia": 1100000,
+          "tinhTrang": "Cũ · đủ hộp",
+          "nhomTinhTrang": "cu",
+          "soLuong": 1,
+          "anh": "/products/razer-deathadder-v3-pro/den/01.webp?v=b6603e90",
+          "anhs": [
+            "/products/razer-deathadder-v3-pro/den/01.webp?v=b6603e90",
+            "/products/razer-deathadder-v3-pro/den/02.webp?v=ff3942f0",
+            "/products/razer-deathadder-v3-pro/den/03.webp?v=0d70ee94",
+            "/products/razer-deathadder-v3-pro/den/04.webp?v=39de43ee",
+            "/products/razer-deathadder-v3-pro/den/05.webp?v=325a418b",
+            "/products/razer-deathadder-v3-pro/den/06.webp?v=24c564f9",
+            "/products/razer-deathadder-v3-pro/den/07.webp?v=769e44d5"
+          ]
+        }
+      ],
+      "anh": "/products/razer-deathadder-v3-pro/den/01.webp?v=b6603e90"
+    },
+    {
+      "id": "vxe-r1s",
+      "slug": "vxe-r1s",
+      "ten": "R1S",
+      "hang": "VXE",
+      "danhMuc": "chuot",
+      "gia": 300000,
+      "tinhTrang": "Cũ · đủ hộp",
+      "nhomTinhTrang": "cu",
+      "diaDiem": "Đà Nẵng",
+      "soLuong": 1,
+      "mau": "#7c3aed",
+      "phanLoai": [
+        {
+          "id": "trang",
+          "ten": "Trắng",
+          "gia": 300000,
+          "tinhTrang": "Cũ · đủ hộp",
+          "nhomTinhTrang": "cu",
+          "soLuong": 1,
+          "anh": "/products/vxe-r1s/trang/01.webp?v=4456349f",
+          "anhs": [
+            "/products/vxe-r1s/trang/01.webp?v=4456349f",
+            "/products/vxe-r1s/trang/02.webp?v=dbc3260d",
+            "/products/vxe-r1s/trang/03.webp?v=ab0e2561"
+          ]
+        }
+      ],
+      "anh": "/products/vxe-r1s/trang/01.webp?v=4456349f"
+    },
+    {
+      "id": "atk-a9-mini",
+      "slug": "atk-a9-mini",
+      "ten": "A9 Mini +",
+      "hang": "ATK",
+      "danhMuc": "chuot",
+      "gia": 900000,
+      "tinhTrang": "Cũ · đủ hộp",
+      "nhomTinhTrang": "cu",
+      "diaDiem": "Đà Nẵng",
+      "soLuong": 1,
+      "mau": "#4338ca",
+      "phanLoai": [
+        {
+          "id": "hong",
+          "ten": "Hồng",
+          "gia": 900000,
+          "tinhTrang": "Cũ · đủ hộp",
+          "nhomTinhTrang": "cu",
+          "soLuong": 1,
+          "anh": "/products/atk-a9-mini/hong/01.webp?v=024e3021"
+        }
+      ],
+      "anh": "/products/atk-a9-mini/hong/01.webp?v=024e3021"
+    },
+    {
       "id": "atk-kit-edge60-ban-test-0-01",
       "slug": "atk-kit-edge60-ban-test-0-01",
       "ten": "Kit EDGE60 bản test ( 0.01 )",
@@ -980,6 +1069,65 @@
         }
       ],
       "anh": "/products/gravastar-v60/hong/01.webp?v=03c612dd"
+    },
+    {
+      "id": "atas-k81",
+      "slug": "atas-k81",
+      "ten": "K81",
+      "hang": "Atas",
+      "danhMuc": "ban-phim",
+      "gia": 450000,
+      "tinhTrang": "Cũ · không hộp",
+      "nhomTinhTrang": "cu",
+      "diaDiem": "Đà Nẵng",
+      "soLuong": 1,
+      "mau": "#dc2626",
+      "phanLoai": [
+        {
+          "id": "den",
+          "ten": "Đen",
+          "gia": 450000,
+          "tinhTrang": "Cũ · không hộp",
+          "nhomTinhTrang": "cu",
+          "soLuong": 1,
+          "anh": "/products/atas-k81/den/01.webp?v=99606543",
+          "anhs": [
+            "/products/atas-k81/den/01.webp?v=99606543",
+            "/products/atas-k81/den/02.webp?v=9c770b4f"
+          ]
+        }
+      ],
+      "anh": "/products/atas-k81/den/01.webp?v=99606543"
+    },
+    {
+      "id": "leobog-hi8-nobox",
+      "slug": "leobog-hi8-nobox",
+      "ten": "Hi8 nobox",
+      "hang": "Leobog",
+      "danhMuc": "ban-phim",
+      "gia": 550000,
+      "tinhTrang": "Cũ · không hộp",
+      "nhomTinhTrang": "cu",
+      "diaDiem": "Đà Nẵng",
+      "soLuong": 1,
+      "mau": "#4338ca",
+      "phanLoai": [
+        {
+          "id": "trang",
+          "ten": "Trắng",
+          "gia": 550000,
+          "tinhTrang": "Cũ · không hộp",
+          "nhomTinhTrang": "cu",
+          "soLuong": 1,
+          "anh": "/products/leobog-hi8-nobox/trang/01.webp?v=7a3e205e",
+          "anhs": [
+            "/products/leobog-hi8-nobox/trang/01.webp?v=7a3e205e",
+            "/products/leobog-hi8-nobox/trang/02.webp?v=6fd62190",
+            "/products/leobog-hi8-nobox/trang/03.webp?v=b16da6aa"
+          ]
+        }
+      ],
+      "anh": "/products/leobog-hi8-nobox/trang/01.webp?v=7a3e205e"
     },
     {
       "id": "akko-s9-ultra",
