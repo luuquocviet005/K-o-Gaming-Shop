@@ -95,7 +95,7 @@
       "tinhTrang": "Cũ · đủ hộp",
       "nhomTinhTrang": "cu",
       "diaDiem": "Đà Nẵng",
-      "soLuong": 5,
+      "soLuong": 4,
       "mau": "#4338ca",
       "phanLoai": [
         {
@@ -110,15 +110,6 @@
             "/products/atk-f1-ultimate-v2/hong/01.webp?v=eece385f",
             "/products/atk-f1-ultimate-v2/hong/02.webp?v=5acbdf96"
           ]
-        },
-        {
-          "id": "den",
-          "ten": "Đen",
-          "gia": 950000,
-          "tinhTrang": "Cũ · đủ hộp",
-          "nhomTinhTrang": "cu",
-          "soLuong": 1,
-          "anh": "/products/atk-f1-ultimate-v2/den/01.webp?v=21c541ab"
         },
         {
           "id": "trang-newseal",
